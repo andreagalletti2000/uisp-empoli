@@ -1,7 +1,7 @@
 {
  "stagione": "2026/27",
  "campionato": "Campionato Nazionale Calcio a 11 UISP Empoli Valdelsa",
- "aggiornato": "2026-12-05T09:02:19+00:00",
+ "aggiornato": "2026-12-05T09:09:35+00:00",
  "comunicato": {
   "numero": 27,
   "data": "2026-12-04",
@@ -1753,7 +1753,7 @@
      "ospite_id": "laserra"
     },
     {
-     "giornata": 1,
+     "giornata": 8,
      "data": "2026-11-07",
      "ora": "14:30",
      "casa": "Massarella 1974",
@@ -1764,7 +1764,7 @@
      "ospite_id": "valdorme"
     },
     {
-     "giornata": 1,
+     "giornata": 8,
      "data": "2026-11-07",
      "ora": "14:30",
      "casa": "Virtus Tavarnelle",
@@ -1775,7 +1775,7 @@
      "ospite_id": "boccacciocalcio"
     },
     {
-     "giornata": 1,
+     "giornata": 8,
      "data": "2026-11-07",
      "ora": "14:30",
      "casa": "La Serra",
@@ -1786,7 +1786,7 @@
      "ospite_id": "lebotteghe"
     },
     {
-     "giornata": 1,
+     "giornata": 8,
      "data": "2026-11-07",
      "ora": "15:00",
      "casa": "Sovigliana",
@@ -1797,7 +1797,7 @@
      "ospite_id": "pizzeriamaronigssciano"
     },
     {
-     "giornata": 1,
+     "giornata": 8,
      "data": "2026-11-08",
      "ora": "10:15",
      "casa": "4 Mori Empoli",
@@ -1808,7 +1808,7 @@
      "ospite_id": "usaptoscanalamiere"
     },
     {
-     "giornata": 1,
+     "giornata": 8,
      "data": "2026-11-09",
      "ora": "21:30",
      "casa": "Casotti Calcio",
