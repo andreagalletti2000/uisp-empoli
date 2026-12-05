@@ -79,6 +79,51 @@ def main():
     print('comunicati nuovi:', nuovi)
 
 
+def sistema_giornate(ris):
+    """Se l'OCR ha letto male il numero di una giornata (es. 8 letto come 1), le partite finiscono
+    in una giornata che si è giocata settimane prima: le si sposta nella giornata mancante giusta."""
+    gg = lambda d: dt.date.fromisoformat(d).toordinal()
+    per = {}
+    for r in ris:
+        if r.get('giornata'):
+            per.setdefault(r['giornata'], []).append(r)
+    if len(per) < 3:
+        return
+    def gruppi_date(lista):
+        g = []
+        for r in sorted(lista, key=lambda r: r['data']):
+            if g and gg(r['data']) - gg(g[-1][-1]['data']) <= 12:
+                g[-1].append(r)
+            else:
+                g.append([r])
+        return g
+    centro = {}
+    for n, l in per.items():
+        g = gruppi_date(l)
+        if len(g) == 1:
+            centro[n] = sum(gg(r['data']) for r in l) / len(l)
+    mancanti = [n for n in range(1, max(per) + 1) if n not in per]
+    for n, l in per.items():
+        g = gruppi_date(l)
+        if len(g) < 2:
+            continue
+        vicini = [centro[k] for k in (n - 1, n + 1) if k in centro]
+        if not vicini:
+            continue
+        rif = sum(vicini) / len(vicini)
+        g.sort(key=lambda c: abs(sum(gg(r['data']) for r in c) / len(c) - rif))
+        for c in g[1:]:
+            d = sum(gg(r['data']) for r in c) / len(c)
+            for m in mancanti:
+                prima = [v for k, v in centro.items() if k < m]
+                dopo = [v for k, v in centro.items() if k > m]
+                if prima and dopo and max(prima) < d < min(dopo):
+                    for r in c:
+                        r['giornata'] = m
+                    mancanti.remove(m)
+                    centro[m] = d
+                    break
+
 def costruisci(tutti):
     letti = []
     for c in tutti:
@@ -136,6 +181,7 @@ def costruisci(tutti):
     for g in sorted(attivi):
         Z = gironi[g]
         ris = sorted(Z.get('_ris', {}).values(), key=lambda r: (r['data'], r['ora']))
+        sistema_giornate(ris)
         giocate = {(r['casa'], r['ospite']) for r in ris}
         pro = sorted((p for k, p in Z.get('_pro', {}).items() if k not in giocate and p['data'] >= oggi),
                      key=lambda p: (p['data'], p['ora']))
