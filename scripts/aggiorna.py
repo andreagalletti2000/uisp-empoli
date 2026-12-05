@@ -127,9 +127,13 @@ def costruisci(tutti):
                 for k, p in Z.get('_pro', {}).items():
                     if ocr.chiave(k[0])[:10] in x['chiave'] and ocr.chiave(k[1])[:10] in x['chiave']:
                         p['data'], p['ora'] = x['data'], x['ora']
+    # solo i gironi della fase in corso: quelli con una classifica negli ultimi comunicati
+    # (i gironi della fase preliminare, finiti da settimane, restano fuori)
+    ultimo_cu = max((Z.get('classifica_cu') or 0) for Z in gironi.values()) if gironi else 0
+    attivi = [g for g, Z in gironi.items() if Z.get('classifica') and (Z.get('classifica_cu') or 0) >= ultimo_cu - 4]
     squadre = {}
     out_g = {}
-    for g in sorted(gironi):
+    for g in sorted(attivi):
         Z = gironi[g]
         ris = sorted(Z.get('_ris', {}).values(), key=lambda r: (r['data'], r['ora']))
         giocate = {(r['casa'], r['ospite']) for r in ris}
