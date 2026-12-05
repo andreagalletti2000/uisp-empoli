@@ -1,7 +1,7 @@
 {
  "stagione": "2026/27",
  "campionato": "Campionato Nazionale Calcio a 11 UISP Empoli Valdelsa",
- "aggiornato": "2026-12-05T08:21:21+00:00",
+ "aggiornato": "2026-12-05T08:26:32+00:00",
  "comunicato": {
   "numero": 27,
   "data": "2026-12-04",
@@ -9,13 +9,6 @@
  },
  "fonte": "https://www.uisp.it/empoli/calcio/comunicati-ufficiali-calcio-202627",
  "gironi": {
-  "1": {
-   "nome": "Girone 1",
-   "classifica": [],
-   "classifica_cu": null,
-   "risultati": [],
-   "prossimi": []
-  },
   "1A": {
    "nome": "Girone 1A",
    "classifica": [
@@ -1053,13 +1046,6 @@
      "ospite_id": "unionevaldelsa"
     }
    ]
-  },
-  "2": {
-   "nome": "Girone 2",
-   "classifica": [],
-   "classifica_cu": null,
-   "risultati": [],
-   "prossimi": []
   },
   "2A": {
    "nome": "Girone 2A",
@@ -3109,518 +3095,6 @@
     }
    ],
    "prossimi": []
-  },
-  "A": {
-   "nome": "Girone A",
-   "classifica": [
-    {
-     "pos": 1,
-     "punti": 6,
-     "giocate": 2,
-     "vinte": 2,
-     "pari": 0,
-     "perse": 0,
-     "gf": 9,
-     "gs": 0,
-     "dr": 9,
-     "disciplina": 22,
-     "squadra": "Malmantile United",
-     "id": "malmantileunited"
-    },
-    {
-     "pos": 2,
-     "punti": 3,
-     "giocate": 2,
-     "vinte": 1,
-     "pari": 0,
-     "perse": 1,
-     "gf": 3,
-     "gs": 5,
-     "dr": -2,
-     "disciplina": 2,
-     "squadra": "Atletico Team",
-     "id": "atleticoteam"
-    },
-    {
-     "pos": 3,
-     "punti": 0,
-     "giocate": 2,
-     "vinte": 0,
-     "pari": 0,
-     "perse": 2,
-     "gf": 0,
-     "gs": 7,
-     "dr": -7,
-     "disciplina": 10,
-     "squadra": "Lamporecchio Calcio",
-     "id": "lamporecchiocalcio"
-    }
-   ],
-   "classifica_cu": 10,
-   "risultati": [
-    {
-     "giornata": 1,
-     "data": "2026-09-18",
-     "ora": "21:15",
-     "casa": "Atletico Team",
-     "ospite": "Lamporecchio Calcio",
-     "gc": 3,
-     "go": 0,
-     "casa_id": "atleticoteam",
-     "ospite_id": "lamporecchiocalcio"
-    },
-    {
-     "giornata": 2,
-     "data": "2026-09-28",
-     "ora": "21:30",
-     "casa": "Lamporecchio Calcio",
-     "ospite": "Malmantile United",
-     "gc": 0,
-     "go": 4,
-     "casa_id": "lamporecchiocalcio",
-     "ospite_id": "malmantileunited"
-    },
-    {
-     "giornata": 3,
-     "data": "2026-10-05",
-     "ora": "21:30",
-     "casa": "Malmantile United",
-     "ospite": "Atletico Team",
-     "gc": 5,
-     "go": 0,
-     "casa_id": "malmantileunited",
-     "ospite_id": "atleticoteam"
-    }
-   ],
-   "prossimi": []
-  },
-  "B": {
-   "nome": "Girone B",
-   "classifica": [
-    {
-     "pos": 1,
-     "punti": 3,
-     "giocate": 1,
-     "vinte": 1,
-     "pari": 0,
-     "perse": 0,
-     "gf": 3,
-     "gs": 0,
-     "dr": 3,
-     "disciplina": 2,
-     "squadra": "Vinci Calcio",
-     "id": "vincicalcio"
-    },
-    {
-     "pos": 2,
-     "punti": 3,
-     "giocate": 2,
-     "vinte": 1,
-     "pari": 0,
-     "perse": 1,
-     "gf": 2,
-     "gs": 3,
-     "dr": -1,
-     "disciplina": 3,
-     "squadra": "Sporting Cerbaia",
-     "id": "sportingcerbaia"
-    },
-    {
-     "pos": 3,
-     "punti": 0,
-     "giocate": 1,
-     "vinte": 0,
-     "pari": 0,
-     "perse": 1,
-     "gf": 0,
-     "gs": 2,
-     "dr": -2,
-     "disciplina": 3,
-     "squadra": "Spicchiese",
-     "id": "spicchiese"
-    }
-   ],
-   "classifica_cu": 8,
-   "risultati": [
-    {
-     "giornata": 1,
-     "data": "2026-09-19",
-     "ora": "15:00",
-     "casa": "Spicchiese",
-     "ospite": "Sporting Cerbaia",
-     "gc": 0,
-     "go": 2,
-     "casa_id": "spicchiese",
-     "ospite_id": "sportingcerbaia"
-    },
-    {
-     "giornata": 2,
-     "data": "2026-09-28",
-     "ora": "21:30",
-     "casa": "Sporting Cerbaia",
-     "ospite": "Vinci Calcio",
-     "gc": 0,
-     "go": 3,
-     "casa_id": "sportingcerbaia",
-     "ospite_id": "vincicalcio"
-    },
-    {
-     "giornata": 3,
-     "data": "2026-10-02",
-     "ora": "21:15",
-     "casa": "Vinci Calcio",
-     "ospite": "Spicchiese",
-     "gc": 3,
-     "go": 1,
-     "casa_id": "vincicalcio",
-     "ospite_id": "spicchiese"
-    }
-   ],
-   "prossimi": []
-  },
-  "C": {
-   "nome": "Girone C",
-   "classifica": [
-    {
-     "pos": 1,
-     "punti": 4,
-     "giocate": 2,
-     "vinte": 1,
-     "pari": 1,
-     "perse": 0,
-     "gf": 4,
-     "gs": 1,
-     "dr": 3,
-     "disciplina": 6,
-     "squadra": "San Pancrazio Luc",
-     "id": "sanpancrazioluc"
-    },
-    {
-     "pos": 2,
-     "punti": 2,
-     "giocate": 2,
-     "vinte": 0,
-     "pari": 2,
-     "perse": 0,
-     "gf": 2,
-     "gs": 2,
-     "dr": 0,
-     "disciplina": 3,
-     "squadra": "San Quirico",
-     "id": "sanquirico"
-    },
-    {
-     "pos": 3,
-     "punti": 1,
-     "giocate": 2,
-     "vinte": 0,
-     "pari": 1,
-     "perse": 1,
-     "gf": 1,
-     "gs": 4,
-     "dr": -3,
-     "disciplina": 2,
-     "squadra": "Polisportiva Certaldo",
-     "id": "polisportivacertaldo"
-    }
-   ],
-   "classifica_cu": 10,
-   "risultati": [
-    {
-     "giornata": 1,
-     "data": "2026-09-18",
-     "ora": "21:15",
-     "casa": "San Pancrazio Luc",
-     "ospite": "Polisportiva Certaldo",
-     "gc": 3,
-     "go": 0,
-     "casa_id": "sanpancrazioluc",
-     "ospite_id": "polisportivacertaldo"
-    }
-   ],
-   "prossimi": []
-  },
-  "D": {
-   "nome": "Girone D",
-   "classifica": [
-    {
-     "pos": 1,
-     "punti": 6,
-     "giocate": 2,
-     "vinte": 2,
-     "pari": 0,
-     "perse": 0,
-     "gf": 6,
-     "gs": 0,
-     "dr": 6,
-     "disciplina": 1,
-     "squadra": "Montaione",
-     "id": "montaione"
-    },
-    {
-     "pos": 2,
-     "punti": 3,
-     "giocate": 2,
-     "vinte": 1,
-     "pari": 0,
-     "perse": 1,
-     "gf": 2,
-     "gs": 5,
-     "dr": -3,
-     "disciplina": 1,
-     "squadra": "Monterappoli",
-     "id": "monterappoli"
-    },
-    {
-     "pos": 3,
-     "punti": 0,
-     "giocate": 2,
-     "vinte": 0,
-     "pari": 0,
-     "perse": 2,
-     "gf": 1,
-     "gs": 4,
-     "dr": -3,
-     "disciplina": 0,
-     "squadra": "I Giglio",
-     "id": "igiglio"
-    }
-   ],
-   "classifica_cu": 10,
-   "risultati": [
-    {
-     "giornata": 1,
-     "data": "2026-09-18",
-     "ora": "21:00",
-     "casa": "I Giglio",
-     "ospite": "Montaione",
-     "gc": 0,
-     "go": 2,
-     "casa_id": "igiglio",
-     "ospite_id": "montaione"
-    },
-    {
-     "giornata": 2,
-     "data": "2026-09-26",
-     "ora": "15:00",
-     "casa": "Monterappoli",
-     "ospite": "I Giglio",
-     "gc": 2,
-     "go": 1,
-     "casa_id": "monterappoli",
-     "ospite_id": "igiglio"
-    },
-    {
-     "giornata": 3,
-     "data": "2026-10-02",
-     "ora": "21:15",
-     "casa": "Montaione",
-     "ospite": "Monterappoli",
-     "gc": 4,
-     "go": 0,
-     "casa_id": "montaione",
-     "ospite_id": "monterappoli"
-    }
-   ],
-   "prossimi": []
-  },
-  "E": {
-   "nome": "Girone E",
-   "classifica": [
-    {
-     "pos": 1,
-     "punti": 6,
-     "giocate": 2,
-     "vinte": 2,
-     "pari": 0,
-     "perse": 0,
-     "gf": 7,
-     "gs": 0,
-     "dr": 7,
-     "disciplina": 4,
-     "squadra": "Ortimino",
-     "id": "ortimino"
-    },
-    {
-     "pos": 2,
-     "punti": 1,
-     "giocate": 2,
-     "vinte": 0,
-     "pari": 1,
-     "perse": 1,
-     "gf": 0,
-     "gs": 2,
-     "dr": -2,
-     "disciplina": 4,
-     "squadra": "Piaggione Villanova",
-     "id": "piaggionevillanova"
-    },
-    {
-     "pos": 3,
-     "punti": 1,
-     "giocate": 2,
-     "vinte": 0,
-     "pari": 1,
-     "perse": 1,
-     "gf": 0,
-     "gs": 5,
-     "dr": -5,
-     "disciplina": 5,
-     "squadra": "Brusciana 1964",
-     "id": "brusciana1964"
-    }
-   ],
-   "classifica_cu": 10,
-   "risultati": [
-    {
-     "giornata": 1,
-     "data": "2026-09-21",
-     "ora": "21:30",
-     "casa": "Piaggione Villanova",
-     "ospite": "Brusciana 1964",
-     "gc": 0,
-     "go": 0,
-     "casa_id": "piaggionevillanova",
-     "ospite_id": "brusciana1964"
-    },
-    {
-     "giornata": 2,
-     "data": "2026-09-26",
-     "ora": "14:30",
-     "casa": "Brusciana 1964",
-     "ospite": "Ortimino",
-     "gc": 0,
-     "go": 5,
-     "casa_id": "brusciana1964",
-     "ospite_id": "ortimino"
-    },
-    {
-     "giornata": 3,
-     "data": "2026-10-02",
-     "ora": "21:30",
-     "casa": "Ortimino",
-     "ospite": "Piaggione Villanova",
-     "gc": 2,
-     "go": 0,
-     "casa_id": "ortimino",
-     "ospite_id": "piaggionevillanova"
-    }
-   ],
-   "prossimi": []
-  },
-  "F": {
-   "nome": "Girone F",
-   "classifica": [
-    {
-     "pos": 1,
-     "punti": 4,
-     "giocate": 2,
-     "vinte": 1,
-     "pari": 1,
-     "perse": 0,
-     "gf": 5,
-     "gs": 2,
-     "dr": 3,
-     "disciplina": 4,
-     "squadra": "Corniola Calcio",
-     "id": "corniolacalcio"
-    },
-    {
-     "pos": 2,
-     "punti": 2,
-     "giocate": 2,
-     "vinte": 0,
-     "pari": 2,
-     "perse": 0,
-     "gf": 2,
-     "gs": 2,
-     "dr": 0,
-     "disciplina": 4,
-     "squadra": "Vico D'Elsa",
-     "id": "vicodelsa"
-    },
-    {
-     "pos": 3,
-     "punti": 1,
-     "giocate": 2,
-     "vinte": 0,
-     "pari": 1,
-     "perse": 1,
-     "gf": 0,
-     "gs": 3,
-     "dr": -3,
-     "disciplina": 9,
-     "squadra": "I Gambassi Vecchio",
-     "id": "igambassivecchio"
-    }
-   ],
-   "classifica_cu": 10,
-   "risultati": [
-    {
-     "giornata": 1,
-     "data": "2026-09-19",
-     "ora": "15:00",
-     "casa": "Corniola Calcio",
-     "ospite": "I Gambassi Vecchio",
-     "gc": 3,
-     "go": 0,
-     "casa_id": "corniolacalcio",
-     "ospite_id": "igambassivecchio"
-    },
-    {
-     "giornata": 2,
-     "data": "2026-09-28",
-     "ora": "21:00",
-     "casa": "I Gambassi Vecchio",
-     "ospite": "Vico D'Elsa",
-     "gc": 0,
-     "go": 0,
-     "casa_id": "igambassivecchio",
-     "ospite_id": "vicodelsa"
-    },
-    {
-     "giornata": 3,
-     "data": "2026-10-02",
-     "ora": "21:00",
-     "casa": "Vico D'Elsa",
-     "ospite": "Corniola Calcio",
-     "gc": 2,
-     "go": 2,
-     "casa_id": "vicodelsa",
-     "ospite_id": "corniolacalcio"
-    }
-   ],
-   "prossimi": []
-  },
-  "G": {
-   "nome": "Girone G",
-   "classifica": [],
-   "classifica_cu": null,
-   "risultati": [
-    {
-     "giornata": 1,
-     "data": "2026-09-19",
-     "ora": "14:30",
-     "casa": "YBPD United",
-     "ospite": "Arci San Casciano",
-     "gc": 1,
-     "go": 1,
-     "casa_id": "ybpdunited",
-     "ospite_id": "arcisancasciano"
-    },
-    {
-     "giornata": 3,
-     "data": "2026-10-03",
-     "ora": "15:00",
-     "casa": "Arci Cerreto Guidi",
-     "ospite": "YBPD United",
-     "gc": 2,
-     "go": 1,
-     "casa_id": "arcicerretoguidi",
-     "ospite_id": "ybpdunited"
-    }
-   ],
-   "prossimi": []
   }
  },
  "squadre": {
@@ -3762,42 +3236,42 @@
   "malmantileunited": {
    "nome": "Malmantile United",
    "ufficiale": "MALMANTILE UNITED",
-   "girone": "A"
+   "girone": "3A"
   },
   "montaione": {
    "nome": "Montaione",
    "ufficiale": "MONTAIONE FC",
-   "girone": "D"
+   "girone": "3A"
   },
   "vincicalcio": {
    "nome": "Vinci Calcio",
    "ufficiale": "ASD VINCI CALCIO",
-   "girone": "B"
+   "girone": "3A"
   },
   "vicodelsa": {
    "nome": "Vico D'Elsa",
    "ufficiale": "GS VICO D ELSA ASD",
-   "girone": "F"
+   "girone": "3A"
   },
   "igambassivecchio": {
    "nome": "I Gambassi Vecchio",
    "ufficiale": "I GAMBASSI VECCHIO",
-   "girone": "F"
+   "girone": "3A"
   },
   "spicchiese": {
    "nome": "Spicchiese",
    "ufficiale": "ASD US SPICCHIESE",
-   "girone": "B"
+   "girone": "3A"
   },
   "igiglio": {
    "nome": "I Giglio",
    "ufficiale": "I GIGLIO",
-   "girone": "D"
+   "girone": "3A"
   },
   "sportingcerbaia": {
    "nome": "Sporting Cerbaia",
    "ufficiale": "SPORTING CERBAIA",
-   "girone": "B"
+   "girone": "3A"
   },
   "ybpdunited": {
    "nome": "YBPD United",
@@ -3812,37 +3286,37 @@
   "atleticoteam": {
    "nome": "Atletico Team",
    "ufficiale": "ASD ATLETICO TEAM",
-   "girone": "A"
+   "girone": "3A"
   },
   "corniolacalcio": {
    "nome": "Corniola Calcio",
    "ufficiale": "CORNIOLA CALCIO",
-   "girone": "F"
+   "girone": "3B"
   },
   "polisportivacertaldo": {
    "nome": "Polisportiva Certaldo",
    "ufficiale": "POLISPORTIVA CERTALDO",
-   "girone": "C"
+   "girone": "3B"
   },
   "lamporecchiocalcio": {
    "nome": "Lamporecchio Calcio",
    "ufficiale": "LAMPORECCHIO CALCIO",
-   "girone": "A"
+   "girone": "3B"
   },
   "sanquirico": {
    "nome": "San Quirico",
    "ufficiale": "ASD SAN QUIRICO",
-   "girone": "C"
+   "girone": "3B"
   },
   "ortimino": {
    "nome": "Ortimino",
    "ufficiale": "ASD GS ORTIMINO",
-   "girone": "E"
+   "girone": "3B"
   },
   "piaggionevillanova": {
    "nome": "Piaggione Villanova",
    "ufficiale": "PIAGGIONE VILLANOVA",
-   "girone": "E"
+   "girone": "3B"
   },
   "arcicerretoguidi": {
    "nome": "Arci Cerreto Guidi",
@@ -3852,17 +3326,17 @@
   "monterappoli": {
    "nome": "Monterappoli",
    "ufficiale": "F.C. MONTERAPPOLI",
-   "girone": "D"
+   "girone": "3B"
   },
   "brusciana1964": {
    "nome": "Brusciana 1964",
    "ufficiale": "POL. BRUSCIANA 1964",
-   "girone": "E"
+   "girone": "3B"
   },
   "sanpancrazioluc": {
    "nome": "San Pancrazio Luc",
    "ufficiale": "ASD SAN PANCRAZIO LUC",
-   "girone": "C"
+   "girone": "3B"
   }
  }
 }
