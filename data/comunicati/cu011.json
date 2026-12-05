@@ -1,0 +1,111 @@
+{
+ "numero": 11,
+ "data": "2026-10-09",
+ "gironi": {
+  "1A": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-10-09",
+     "ora": "21:00",
+     "chiave": "C11SINTETICOSMARIACOMPUTERGROSSMONTESPERTOLI50025CAPPELLIALESSIO"
+    },
+    {
+     "data": "2026-10-10",
+     "ora": "15:00",
+     "chiave": "C1COMUNALEVITOLINIVITOLINICALCIOASDACDLECERBAIEDISISTOANGELO"
+    },
+    {
+     "data": "2026-10-10",
+     "ora": "15:00",
+     "chiave": "C11MASSARELLAACFERRUZZAASDCASTELNUOVODELSACAMPIGLIMASSIMILIANO"
+    },
+    {
+     "data": "2026-10-12",
+     "ora": "21:15",
+     "chiave": "C11LEBOTTEGHEASDGAVENACALCIO1972ASDREALISOLALASSIMASSIMO"
+    },
+    {
+     "data": "3026-10-12",
+     "ora": "21:15",
+     "chiave": "CI1COMUNALECAMBIANOASDMARTIGNANACASACULTURALESMBLIPPISIMONE"
+    },
+    {
+     "data": "2026-10-12",
+     "ora": "21:30",
+     "chiave": "CL1MONTELUPOGRAZIANIASDLIMITESEUSSCALESELASCALAILLESERCIUDANIEL"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "2A": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-10-10",
+     "ora": "14:30",
+     "chiave": "CI1LEBOTTEGHEASDLEBOTTEGHEPOLMASSARELLA1974CAPARRINIANDREA"
+    },
+    {
+     "data": "2026-10-10",
+     "ora": "14:30",
+     "chiave": "C11PETROIOASDSOVIGLIANAUSVALDORMESAVASTACARMELO"
+    },
+    {
+     "data": "2026-10-10",
+     "ora": "15:00",
+     "chiave": "SCOMUNALELEONARDOVIRTUSTAVARNELLEASDAPDSANGIMIGNANOCACIALLISERGIO"
+    },
+    {
+     "data": "2026-10-11",
+     "ora": "10:13",
+     "chiave": "CI1POZZALE4MORIEMPOLIPIZZERIAMARONIGSSCIANOFRANCIONIFABIO"
+    },
+    {
+     "data": "2026-10-11",
+     "ora": "10:15",
+     "chiave": "CISTAGGIAUSAPTOSCANALAMIERECASOTTICALCIOBONGIOVANNIALESSANDRO"
+    },
+    {
+     "data": "2026-10-12",
+     "ora": "21:30",
+     "chiave": "C11LASERRAASDMOLINESEGSBOCCACCIOCALCIOASDGJYZELISOKOL"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "3A": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-10-09",
+     "ora": "21:15",
+     "chiave": "C11MONTAIONEMONTAIONEFCIGIGLIOMANNOZZILANZIO"
+    },
+    {
+     "data": "2026-10-09",
+     "ora": "21:30",
+     "chiave": "CLICOMUNALEVINCIASDVINCICALCIOASDATLETICOTEAMNATALEMAURO"
+    },
+    {
+     "data": "2026-10-10",
+     "ora": "14:30",
+     "chiave": "C11LASCALAYBPDUNITEDMALMANTILEUNITEDROMANELLISALVATORE"
+    },
+    {
+     "data": "2026-10-12",
+     "ora": "21:15",
+     "chiave": "C11PAGNANAASDUSSPICCHIESEIGAMBASSIVECCHIOMORELLIANDREA"
+    }
+   ],
+   "gol_tornano": null
+  }
+ },
+ "url": "https://www.uisp.it/empoli/aree/calcio/files/C.U.%20N%C2%B0%2011%20DEL%2009-10-2026.pdf"
+}

@@ -1,0 +1,179 @@
+{
+ "numero": 7,
+ "data": "2026-09-25",
+ "gironi": {
+  "1A": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-09-25",
+     "ora": "21:30",
+     "chiave": "C11MONTELUPOGRAZIANIASDLIMITESEASDREALISOLALIPPISIMONE"
+    },
+    {
+     "data": "2026-09-26",
+     "ora": "15:00",
+     "chiave": "C11COMUNALEVITOLINIVITOLINICALCIOASDCOMPUTERGROSSLASSIMASSIMO"
+    },
+    {
+     "data": "2026-09-26",
+     "ora": "15:00",
+     "chiave": "C11MASSARELLAACFERRUZZAMONTESPERTOLI50025RINALDICLAUDIO"
+    },
+    {
+     "data": "2026-09-28",
+     "ora": "21:15",
+     "chiave": "C11LEBOTTEGHEASDGAVENACALCIO1972POLFIBBIANAASDFRANCIONIFABIO"
+    },
+    {
+     "data": "2026-09-28",
+     "ora": "21:15",
+     "chiave": "C11COMUNALECAMBIANOASDMARTIGNANAUNIONEVALDELSAMASOTTIFABIO"
+    },
+    {
+     "data": "2026-09-28",
+     "ora": "21:15",
+     "chiave": "C11LASCALAUSSCALESELASCALAASDLECERBAIECANNIZZAROFEDFRICO"
+    },
+    {
+     "data": "2026-09-28",
+     "ora": "21:15",
+     "chiave": "C11CASTELNUOVODELSAASDCASTELNUOVODELSACASACULTURALESMBSAVASTACARMELO"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "2A": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-09-25",
+     "ora": "21:00",
+     "chiave": "CIIGAMBASSIGSBOCCACCIOCALCIOASDAPDSANGIMIGNANOILIESERGIDANIEL"
+    },
+    {
+     "data": "2026-09-26",
+     "ora": "14:30",
+     "chiave": "C11LASERRAASDLASERRAASDMOLINESEBONGIOVANNIALESSANDRO"
+    },
+    {
+     "data": "2026-09-26",
+     "ora": "15:00",
+     "chiave": "C11POZZALEUSVALDORME4MORIEMPOLICAPARRINIANDREA"
+    },
+    {
+     "data": "2026-09-26",
+     "ora": "15:30",
+     "chiave": "COMUNALELEONARDOVIRTUSTAVARNELLEASDUSAPTOSCANALAMIEREFIASCHISIMONE"
+    },
+    {
+     "data": "2026-09-27",
+     "ora": "10:30",
+     "chiave": "C11PETROIOASDSOVIGLIANAASDLEBOTTEGHEDISISTOANGELO"
+    },
+    {
+     "data": "2026-09-28",
+     "ora": "21:15",
+     "chiave": "11CAMPOSUSSIDIARIOCASOTTICALCIOPIZZERIAMARONIGSSCIANOCACIALLISERGIO"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "A": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-09-28",
+     "ora": "21:30",
+     "chiave": "1FORACERBAIALAMPORECCHIOCALCIOMALMANTILEUNITEDCAPPELLIALESSIO"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "B": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-09-28",
+     "ora": "21:30",
+     "chiave": "11CAMPOSPORTIVOSPORTINGCERBAIAASDVINCICALCIOSEMERAROFRANCESCO"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "C": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-09-26",
+     "ora": "15:30",
+     "chiave": "11SANQUIRICOINASDSANQUIRICOASDSANPANCRAZIOLUCMORELLIANDREA"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "D": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-09-26",
+     "ora": "15:00",
+     "chiave": "FRAFCMONTERAPPOLIIGIGLIOBULLERIALESSIO"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "E": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-09-26",
+     "ora": "14:30",
+     "chiave": "C11LASCALAPOLBRUSCIANA1964ASDGSORTIMINONATALEMAURO"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "F": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-09-28",
+     "ora": "21:00",
+     "chiave": "C11GAMBASSIIGAMBASSIVECCHIOGSVICODELSAASDMANNOZZILANZIO"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "G": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-09-28",
+     "ora": "21:30",
+     "chiave": "11SANCENOVALDIARCISANCASCIANOASDARCICERRETOGUIDIFABBRIZZIMASSIMO"
+    }
+   ],
+   "gol_tornano": null
+  }
+ },
+ "url": "https://www.uisp.it/empoli/aree/calcio/files/C.U.%20N%C2%B0%207%20DEL%2025-09-2026.pdf"
+}

@@ -1,0 +1,1070 @@
+{
+ "numero": 22,
+ "data": "2026-11-18",
+ "gironi": {
+  "1A": {
+   "risultati": [
+    {
+     "giornata": 9,
+     "data": "2026-11-13",
+     "ora": "21:30",
+     "casa": "ASD LIMITESE",
+     "ospite": "ACD LE CERBAIE",
+     "gc": 2,
+     "go": 0
+    },
+    {
+     "giornata": 9,
+     "data": "2026-11-14",
+     "ora": "14:30",
+     "casa": "POL. FIBBIANA ASD",
+     "ospite": "ASD CASTELNUOVO D ELSA",
+     "gc": 1,
+     "go": 0
+    },
+    {
+     "giornata": 9,
+     "data": "2026-11-16",
+     "ora": "21:15",
+     "casa": "CASA CULTURALE SMB",
+     "ospite": "US SCALESE-LA SCALA",
+     "gc": 2,
+     "go": 1
+    },
+    {
+     "giornata": 9,
+     "data": "2026-11-16",
+     "ora": "21:15",
+     "casa": "ASD MARTIGNANA",
+     "ospite": "MONTESPERTOLI 50025",
+     "gc": 0,
+     "go": 1
+    }
+   ],
+   "classifica": [
+    {
+     "pos": 1,
+     "squadra": "AC FERRUZZA",
+     "punti": 20,
+     "giocate": 9,
+     "vinte": 6,
+     "pari": 2,
+     "perse": 1,
+     "gf": 19,
+     "gs": 7,
+     "dr": 12,
+     "disciplina": 30,
+     "verificata": true
+    },
+    {
+     "pos": 2,
+     "squadra": "CASA CULTURALE SMB",
+     "punti": 18,
+     "giocate": 9,
+     "vinte": 5,
+     "pari": 3,
+     "perse": 1,
+     "gf": 13,
+     "gs": 5,
+     "dr": 8,
+     "disciplina": 17,
+     "verificata": true
+    },
+    {
+     "pos": 3,
+     "squadra": "COMPUTER GROSS",
+     "punti": 17,
+     "giocate": 8,
+     "vinte": 5,
+     "pari": 2,
+     "perse": 1,
+     "gf": 14,
+     "gs": 6,
+     "dr": 8,
+     "disciplina": 12,
+     "verificata": true
+    },
+    {
+     "pos": 4,
+     "squadra": "ASD LIMITESE",
+     "punti": 15,
+     "giocate": 9,
+     "vinte": 4,
+     "pari": 3,
+     "perse": 2,
+     "gf": 12,
+     "gs": 8,
+     "dr": 4,
+     "disciplina": 32,
+     "verificata": true
+    },
+    {
+     "pos": 5,
+     "squadra": "MONTESPERTOLI 50025",
+     "punti": 14,
+     "giocate": 9,
+     "vinte": 4,
+     "pari": 2,
+     "perse": 3,
+     "gf": 11,
+     "gs": 11,
+     "dr": 0,
+     "disciplina": 23,
+     "verificata": true
+    },
+    {
+     "pos": 6,
+     "squadra": "ASD GAVENA CALCIO 1972",
+     "punti": 14,
+     "giocate": 8,
+     "vinte": 4,
+     "pari": 2,
+     "perse": 2,
+     "gf": 13,
+     "gs": 10,
+     "dr": 3,
+     "disciplina": 27,
+     "verificata": true
+    },
+    {
+     "pos": 7,
+     "squadra": "ASD CASTELNUOVO D ELSA",
+     "punti": 12,
+     "giocate": 9,
+     "vinte": 3,
+     "pari": 3,
+     "perse": 3,
+     "gf": 6,
+     "gs": 6,
+     "dr": 0,
+     "disciplina": 106,
+     "verificata": true
+    },
+    {
+     "pos": 8,
+     "squadra": "ASD REAL ISOLA",
+     "punti": 11,
+     "giocate": 9,
+     "vinte": 3,
+     "pari": 2,
+     "perse": 4,
+     "gf": 15,
+     "gs": 11,
+     "dr": 4,
+     "disciplina": 28,
+     "verificata": true
+    },
+    {
+     "pos": 9,
+     "squadra": "VITOLINI CALCIO ASD",
+     "punti": 10,
+     "giocate": 9,
+     "vinte": 2,
+     "pari": 4,
+     "perse": 3,
+     "gf": 11,
+     "gs": 11,
+     "dr": 0,
+     "disciplina": 33,
+     "verificata": true
+    },
+    {
+     "pos": 10,
+     "squadra": "POL. FIBBIANA ASD",
+     "punti": 10,
+     "giocate": 9,
+     "vinte": 3,
+     "pari": 1,
+     "perse": 5,
+     "gf": 4,
+     "gs": 14,
+     "dr": -10,
+     "disciplina": 14,
+     "verificata": true
+    },
+    {
+     "pos": 11,
+     "squadra": "ASD MARTIGNANA",
+     "punti": 9,
+     "giocate": 9,
+     "vinte": 2,
+     "pari": 3,
+     "perse": 4,
+     "gf": 10,
+     "gs": 15,
+     "dr": -5,
+     "disciplina": 22,
+     "verificata": true
+    },
+    {
+     "pos": 12,
+     "squadra": "US SCALESE-LA SCALA",
+     "punti": 7,
+     "giocate": 9,
+     "vinte": 1,
+     "pari": 4,
+     "perse": 4,
+     "gf": 5,
+     "gs": 11,
+     "dr": -6,
+     "disciplina": 16,
+     "verificata": true
+    },
+    {
+     "pos": 13,
+     "squadra": "UNIONE VALDELSA",
+     "punti": 6,
+     "giocate": 9,
+     "vinte": 0,
+     "pari": 6,
+     "perse": 3,
+     "gf": 5,
+     "gs": 9,
+     "dr": -4,
+     "disciplina": 23,
+     "verificata": true
+    },
+    {
+     "pos": 14,
+     "squadra": "ACD LE CERBAIE",
+     "punti": 4,
+     "giocate": 9,
+     "vinte": 1,
+     "pari": 1,
+     "perse": 7,
+     "gf": 7,
+     "gs": 21,
+     "dr": -14,
+     "disciplina": 23,
+     "verificata": true
+    }
+   ],
+   "prossimi": [
+    {
+     "giornata": 10,
+     "data": "2026-11-20",
+     "ora": "21:30",
+     "campo": "Fontanella",
+     "casa": "UNIONE VALDELSA",
+     "ospite": "COMPUTER GROSS"
+    },
+    {
+     "giornata": 10,
+     "data": "2026-11-21",
+     "ora": "14:30",
+     "campo": "La Scala",
+     "casa": "US SCALESE-LA SCALA",
+     "ospite": "POL. FIBBIANA ASD"
+    },
+    {
+     "giornata": 10,
+     "data": "2026-11-23",
+     "ora": "21:15",
+     "campo": "Stadio Pagni",
+     "casa": "CASA CULTURALE SMB",
+     "ospite": "AC FERRUZZA"
+    },
+    {
+     "giornata": 10,
+     "data": "2026-11-23",
+     "ora": "21:15",
+     "campo": "San Donato",
+     "casa": "ASD REAL ISOLA",
+     "ospite": "VITOLINI CALCIO ASD"
+    },
+    {
+     "giornata": 10,
+     "data": "2026-11-23",
+     "ora": "21:15",
+     "campo": "Castelnuovo D'Elsa",
+     "casa": "ASD CASTELNUOVO D ELSA",
+     "ospite": "ASD LIMITESE"
+    },
+    {
+     "giornata": 10,
+     "data": "2026-11-23",
+     "ora": "21:30",
+     "campo": "Stabbia",
+     "casa": "ACD LE CERBAIE",
+     "ospite": "ASD MARTIGNANA"
+    },
+    {
+     "giornata": 10,
+     "data": "2026-11-23",
+     "ora": "21:30",
+     "campo": "Baccaiano",
+     "casa": "MONTESPERTOLI 50025",
+     "ospite": "ASD GAVENA CALCIO 1972"
+    }
+   ],
+   "gol_tornano": true
+  },
+  "2A": {
+   "risultati": [
+    {
+     "giornata": 9,
+     "data": "2026-11-14",
+     "ora": "14:30",
+     "casa": "ASD LA SERRA",
+     "ospite": "POL. MASSARELLA 1974",
+     "gc": 4,
+     "go": 0
+    },
+    {
+     "giornata": 9,
+     "data": "2026-11-14",
+     "ora": "14:30",
+     "casa": "ASD LE BOTTEGHE",
+     "ospite": "4 MORI EMPOLI",
+     "gc": 5,
+     "go": 1
+    },
+    {
+     "giornata": 9,
+     "data": "2026-11-15",
+     "ora": "10:15",
+     "casa": "USAP TOSCANA LAMIERE",
+     "ospite": "GS BOCCACCIO CALCIO ASD",
+     "gc": 0,
+     "go": 0
+    },
+    {
+     "giornata": 9,
+     "data": "2026-11-16",
+     "ora": "21:15",
+     "casa": "APD SAN GIMIGNANO",
+     "ospite": "ASD MOLINESE",
+     "gc": 8,
+     "go": 1
+    },
+    {
+     "giornata": 9,
+     "data": "2026-11-16",
+     "ora": "21:15",
+     "casa": "US VALDORME",
+     "ospite": "CASOTTI CALCIO",
+     "gc": 0,
+     "go": 2
+    },
+    {
+     "giornata": 9,
+     "data": "2026-11-16",
+     "ora": "21:15",
+     "casa": "PIZZERIA MARONI GS SCIANO",
+     "ospite": "VIRTUS TAVARNELLE ASD",
+     "gc": 2,
+     "go": 0
+    }
+   ],
+   "classifica": [
+    {
+     "pos": 1,
+     "squadra": "4 MORI EMPOLI",
+     "punti": 19,
+     "giocate": 8,
+     "vinte": 6,
+     "pari": 1,
+     "perse": 1,
+     "gf": 16,
+     "gs": 10,
+     "dr": 6,
+     "disciplina": 69,
+     "verificata": true
+    },
+    {
+     "pos": 2,
+     "squadra": "GS BOCCACCIO CALCIO ASD",
+     "punti": 17,
+     "giocate": 8,
+     "vinte": 5,
+     "pari": 2,
+     "perse": 1,
+     "gf": 13,
+     "gs": 5,
+     "dr": 8,
+     "disciplina": 35,
+     "verificata": true
+    },
+    {
+     "pos": 3,
+     "squadra": "CASOTTI CALCIO",
+     "punti": 17,
+     "giocate": 8,
+     "vinte": 5,
+     "pari": 2,
+     "perse": 1,
+     "gf": 14,
+     "gs": 6,
+     "dr": 8,
+     "disciplina": 30,
+     "verificata": true
+    },
+    {
+     "pos": 4,
+     "squadra": "ASD LE BOTTEGHE",
+     "punti": 16,
+     "giocate": 9,
+     "vinte": 4,
+     "pari": 4,
+     "perse": 1,
+     "gf": 17,
+     "gs": 8,
+     "dr": 9,
+     "disciplina": 43,
+     "verificata": true
+    },
+    {
+     "pos": 5,
+     "squadra": "USAP TOSCANA LAMIERE",
+     "punti": 15,
+     "giocate": 9,
+     "vinte": 4,
+     "pari": 3,
+     "perse": 2,
+     "gf": 12,
+     "gs": 11,
+     "dr": 1,
+     "disciplina": 22,
+     "verificata": true
+    },
+    {
+     "pos": 6,
+     "squadra": "PIZZERIA MARONI GS SCIANO",
+     "punti": 14,
+     "giocate": 8,
+     "vinte": 4,
+     "pari": 2,
+     "perse": 2,
+     "gf": 13,
+     "gs": 7,
+     "dr": 6,
+     "disciplina": 29,
+     "verificata": true
+    },
+    {
+     "pos": 7,
+     "squadra": "ASD LA SERRA",
+     "punti": 13,
+     "giocate": 8,
+     "vinte": 3,
+     "pari": 4,
+     "perse": 1,
+     "gf": 12,
+     "gs": 6,
+     "dr": 6,
+     "disciplina": 40,
+     "verificata": true
+    },
+    {
+     "pos": 8,
+     "squadra": "ASD SOVIGLIANA",
+     "punti": 13,
+     "giocate": 8,
+     "vinte": 3,
+     "pari": 4,
+     "perse": 1,
+     "gf": 11,
+     "gs": 6,
+     "dr": 5,
+     "disciplina": 93,
+     "verificata": true
+    },
+    {
+     "pos": 9,
+     "squadra": "APD SAN GIMIGNANO",
+     "punti": 7,
+     "giocate": 9,
+     "vinte": 2,
+     "pari": 1,
+     "perse": 6,
+     "gf": 14,
+     "gs": 17,
+     "dr": -3,
+     "disciplina": 33,
+     "verificata": true
+    },
+    {
+     "pos": 10,
+     "squadra": "POL. MASSARELLA 1974",
+     "punti": 7,
+     "giocate": 8,
+     "vinte": 1,
+     "pari": 4,
+     "perse": 3,
+     "gf": 5,
+     "gs": 11,
+     "dr": -6,
+     "disciplina": 29,
+     "verificata": true
+    },
+    {
+     "pos": 11,
+     "squadra": "VIRTUS TAVARNELLE ASD",
+     "punti": 5,
+     "giocate": 9,
+     "vinte": 1,
+     "pari": 2,
+     "perse": 6,
+     "gf": 9,
+     "gs": 19,
+     "dr": -10,
+     "disciplina": 34,
+     "verificata": true
+    },
+    {
+     "pos": 12,
+     "squadra": "US VALDORME",
+     "punti": 3,
+     "giocate": 8,
+     "vinte": 0,
+     "pari": 3,
+     "perse": 5,
+     "gf": 6,
+     "gs": 15,
+     "dr": -9,
+     "disciplina": 27,
+     "verificata": true
+    },
+    {
+     "pos": 13,
+     "squadra": "ASD MOLINESE",
+     "punti": 0,
+     "giocate": 8,
+     "vinte": 0,
+     "pari": 0,
+     "perse": 8,
+     "gf": 2,
+     "gs": 23,
+     "dr": -21,
+     "disciplina": 15,
+     "verificata": true
+    }
+   ],
+   "prossimi": [
+    {
+     "giornata": 10,
+     "data": "2026-11-20",
+     "ora": "21:15",
+     "campo": "Gimignano-Loc. Santa Lucia",
+     "casa": "APD SAN GIMIGNANO",
+     "ospite": "US VALDORME"
+    },
+    {
+     "giornata": 10,
+     "data": "2026-11-21",
+     "ora": "14:15",
+     "campo": "Massarella",
+     "casa": "POL. MASSARELLA 1974",
+     "ospite": "4 MORI EMPOLI"
+    },
+    {
+     "giornata": 10,
+     "data": "2026-11-21",
+     "ora": "14:30",
+     "campo": "La Serra",
+     "casa": "ASD MOLINESE",
+     "ospite": "ASD SOVIGLIANA"
+    },
+    {
+     "giornata": 10,
+     "data": "2026-11-21",
+     "ora": "14:30",
+     "campo": "Staggia",
+     "casa": "USAP TOSCANA LAMIERE",
+     "ospite": "PIZZERIA MARONI GS SCIANO"
+    },
+    {
+     "giornata": 10,
+     "data": "2026-11-21",
+     "ora": "14:30",
+     "campo": "Le Botteghe",
+     "casa": "ASD LE BOTTEGHE",
+     "ospite": "GS BOCCACCIO CALCIO ASD"
+    },
+    {
+     "giornata": 10,
+     "data": "2026-11-23",
+     "ora": "21:15",
+     "campo": "\"Nuovo Marconcini\"",
+     "casa": "CASOTTI CALCIO",
+     "ospite": "ASD LA SERRA"
+    }
+   ],
+   "gol_tornano": true
+  },
+  "3A": {
+   "risultati": [
+    {
+     "giornata": 6,
+     "data": "2026-11-13",
+     "ora": "21:15",
+     "casa": "I GAMBASSI VECCHIO",
+     "ospite": "I GIGLIO",
+     "gc": 5,
+     "go": 1
+    },
+    {
+     "giornata": 6,
+     "data": "2026-11-14",
+     "ora": "14:30",
+     "casa": "ASD US SPICCHIESE",
+     "ospite": "ASD ATLETICO TEAM",
+     "gc": 3,
+     "go": 1
+    },
+    {
+     "giornata": 6,
+     "data": "2026-11-14",
+     "ora": "15:00",
+     "casa": "YBPD UNITED",
+     "ospite": "MONTAIONE FC",
+     "gc": 0,
+     "go": 1
+    },
+    {
+     "giornata": 6,
+     "data": "2026-11-16",
+     "ora": "21:30",
+     "casa": "MALMANTILE UNITED",
+     "ospite": "ARCI SAN CASCIANO",
+     "gc": 2,
+     "go": 1
+    }
+   ],
+   "classifica": [
+    {
+     "pos": 1,
+     "squadra": "MALMANTILE UNITED",
+     "punti": 15,
+     "giocate": 6,
+     "vinte": 5,
+     "pari": 0,
+     "perse": 1,
+     "gf": 9,
+     "gs": 6,
+     "dr": 3,
+     "disciplina": 9,
+     "verificata": true
+    },
+    {
+     "pos": 2,
+     "squadra": "MONTAIONE FC",
+     "punti": 13,
+     "giocate": 5,
+     "vinte": 4,
+     "pari": 1,
+     "perse": 0,
+     "gf": 11,
+     "gs": 4,
+     "dr": 7,
+     "disciplina": 59,
+     "verificata": true
+    },
+    {
+     "pos": 3,
+     "squadra": "I GAMBASSI VECCHIO",
+     "punti": 12,
+     "giocate": 6,
+     "vinte": 4,
+     "pari": 0,
+     "perse": 2,
+     "gf": 14,
+     "gs": 7,
+     "dr": 7,
+     "disciplina": 26,
+     "verificata": true
+    },
+    {
+     "pos": 4,
+     "squadra": "ASD VINCI CALCIO",
+     "punti": 10,
+     "giocate": 5,
+     "vinte": 3,
+     "pari": 1,
+     "perse": 1,
+     "gf": 7,
+     "gs": 3,
+     "dr": 4,
+     "disciplina": 12,
+     "verificata": true
+    },
+    {
+     "pos": 5,
+     "squadra": "GS VICO D ELSA ASD",
+     "punti": 10,
+     "giocate": 5,
+     "vinte": 3,
+     "pari": 1,
+     "perse": 1,
+     "gf": 10,
+     "gs": 7,
+     "dr": 3,
+     "disciplina": 13,
+     "verificata": true
+    },
+    {
+     "pos": 6,
+     "squadra": "ASD US SPICCHIESE",
+     "punti": 7,
+     "giocate": 6,
+     "vinte": 2,
+     "pari": 1,
+     "perse": 3,
+     "gf": 10,
+     "gs": 11,
+     "dr": -1,
+     "disciplina": 22,
+     "verificata": true
+    },
+    {
+     "pos": 7,
+     "squadra": "I GIGLIO",
+     "punti": 6,
+     "giocate": 5,
+     "vinte": 2,
+     "pari": 0,
+     "perse": 3,
+     "gf": 10,
+     "gs": 16,
+     "dr": -6,
+     "disciplina": 11,
+     "verificata": true
+    },
+    {
+     "pos": 8,
+     "squadra": "SPORTINGCERBAIA",
+     "punti": 5,
+     "giocate": 6,
+     "vinte": 1,
+     "pari": 2,
+     "perse": 3,
+     "gf": 9,
+     "gs": 13,
+     "dr": -4,
+     "disciplina": 27,
+     "verificata": true
+    },
+    {
+     "pos": 9,
+     "squadra": "YBPD UNITED",
+     "punti": 4,
+     "giocate": 6,
+     "vinte": 1,
+     "pari": 1,
+     "perse": 4,
+     "gf": 4,
+     "gs": 6,
+     "dr": -2,
+     "disciplina": 17,
+     "verificata": true
+    },
+    {
+     "pos": 10,
+     "squadra": "ARCI SAN CASCIANO",
+     "punti": 4,
+     "giocate": 5,
+     "vinte": 1,
+     "pari": 1,
+     "perse": 3,
+     "gf": 5,
+     "gs": 7,
+     "dr": -2,
+     "disciplina": 27,
+     "verificata": true
+    },
+    {
+     "pos": 11,
+     "squadra": "ASD ATLETICO TEAM",
+     "punti": 0,
+     "giocate": 5,
+     "vinte": 0,
+     "pari": 0,
+     "perse": 5,
+     "gf": 1,
+     "gs": 10,
+     "dr": -9,
+     "disciplina": 14,
+     "verificata": true
+    }
+   ],
+   "prossimi": [
+    {
+     "giornata": 7,
+     "data": "2026-11-20",
+     "ora": "21:00",
+     "campo": "San Pierino",
+     "casa": "ASD ATLETICO TEAM",
+     "ospite": "GS VICO D ELSA ASD"
+    },
+    {
+     "giornata": 7,
+     "data": "2026-11-20",
+     "ora": "21:15",
+     "campo": "Gambassi",
+     "casa": "I GAMBASSI VECCHIO",
+     "ospite": "ASD VINCI CALCIO"
+    },
+    {
+     "giornata": 7,
+     "data": "2026-11-20",
+     "ora": "21:15",
+     "campo": "Comunale Cambiano",
+     "casa": "I GIGLIO",
+     "ospite": "MALMANTILE UNITED"
+    },
+    {
+     "giornata": 7,
+     "data": "2026-11-21",
+     "ora": "14:30",
+     "campo": "911 Cameo Sportivo",
+     "casa": "ASD US SPICCHIESE",
+     "ospite": "MONTAIONE FC"
+    },
+    {
+     "giornata": 7,
+     "data": "2026-11-23",
+     "ora": "21:30",
+     "campo": "%-San Casciano Val Di",
+     "casa": "ARCI SAN CASCIANO",
+     "ospite": "YBPD UNITED"
+    }
+   ],
+   "gol_tornano": true
+  },
+  "3B": {
+   "risultati": [
+    {
+     "giornata": 5,
+     "data": "2026-11-13",
+     "ora": "21:15",
+     "casa": "F.C. MONTERAPPOLI",
+     "ospite": "PIAGGIONE VILLANOVA",
+     "gc": 2,
+     "go": 4
+    },
+    {
+     "giornata": 5,
+     "data": "2026-11-13",
+     "ora": "21:30",
+     "casa": "ASD GS ORTIMINO",
+     "ospite": "ASD SAN PANCRAZIO LUC",
+     "gc": 2,
+     "go": 2
+    },
+    {
+     "giornata": 5,
+     "data": "2026-11-14",
+     "ora": "15:00",
+     "casa": "ASD SAN QUIRICO",
+     "ospite": "CORNIOLA CALCIO",
+     "gc": 1,
+     "go": 1
+    },
+    {
+     "giornata": 5,
+     "data": "2026-11-16",
+     "ora": "21:00",
+     "casa": "ASD ARCI CERRETO GUIDI",
+     "ospite": "POL. BRUSCIANA 1964",
+     "gc": 3,
+     "go": 0
+    },
+    {
+     "giornata": 5,
+     "data": "2026-11-16",
+     "ora": "21:30",
+     "casa": "LAMPORECCHIO CALCIO",
+     "ospite": "POLISPORTIVA CERTALDO",
+     "gc": 1,
+     "go": 3
+    }
+   ],
+   "classifica": [
+    {
+     "pos": 1,
+     "squadra": "CORNIOLA CALCIO",
+     "punti": 11,
+     "giocate": 5,
+     "vinte": 3,
+     "pari": 2,
+     "perse": 0,
+     "gf": 9,
+     "gs": 3,
+     "dr": 6,
+     "disciplina": 12,
+     "verificata": true
+    },
+    {
+     "pos": 2,
+     "squadra": "ASD SAN QUIRICO",
+     "punti": 10,
+     "giocate": 5,
+     "vinte": 3,
+     "pari": 1,
+     "perse": 1,
+     "gf": 8,
+     "gs": 5,
+     "dr": 3,
+     "disciplina": 4,
+     "verificata": true
+    },
+    {
+     "pos": 3,
+     "squadra": "ASD GS ORTIMINO",
+     "punti": 9,
+     "giocate": 5,
+     "vinte": 2,
+     "pari": 3,
+     "perse": 0,
+     "gf": 8,
+     "gs": 5,
+     "dr": 3,
+     "disciplina": 50,
+     "verificata": true
+    },
+    {
+     "pos": 4,
+     "squadra": "PIAGGIONE VILLANOVA",
+     "punti": 8,
+     "giocate": 5,
+     "vinte": 2,
+     "pari": 2,
+     "perse": 1,
+     "gf": 10,
+     "gs": 7,
+     "dr": 3,
+     "disciplina": 18,
+     "verificata": true
+    },
+    {
+     "pos": 5,
+     "squadra": "LAMPORECCHIO CALCIO",
+     "punti": 8,
+     "giocate": 5,
+     "vinte": 2,
+     "pari": 2,
+     "perse": 1,
+     "gf": 6,
+     "gs": 6,
+     "dr": 0,
+     "disciplina": 29,
+     "verificata": true
+    },
+    {
+     "pos": 6,
+     "squadra": "POLISPORTIVA CERTALDO",
+     "punti": 7,
+     "giocate": 5,
+     "vinte": 2,
+     "pari": 1,
+     "perse": 2,
+     "gf": 9,
+     "gs": 9,
+     "dr": 0,
+     "disciplina": 12,
+     "verificata": true
+    },
+    {
+     "pos": 7,
+     "squadra": "POL. BRUSCIANA 1964",
+     "punti": 4,
+     "giocate": 5,
+     "vinte": 1,
+     "pari": 1,
+     "perse": 3,
+     "gf": 6,
+     "gs": 10,
+     "dr": -4,
+     "disciplina": 9,
+     "verificata": true
+    },
+    {
+     "pos": 8,
+     "squadra": "ASD SAN PANCRAZIO LUC",
+     "punti": 4,
+     "giocate": 5,
+     "vinte": 1,
+     "pari": 1,
+     "perse": 3,
+     "gf": 5,
+     "gs": 10,
+     "dr": -5,
+     "disciplina": 13,
+     "verificata": true
+    },
+    {
+     "pos": 9,
+     "squadra": "ASD ARCI CERRETO GUIDI",
+     "punti": 4,
+     "giocate": 5,
+     "vinte": 1,
+     "pari": 1,
+     "perse": 3,
+     "gf": 8,
+     "gs": 9,
+     "dr": -1,
+     "disciplina": 6,
+     "verificata": true
+    },
+    {
+     "pos": 10,
+     "squadra": "F.C. MONTERAPPOLI",
+     "punti": 3,
+     "giocate": 5,
+     "vinte": 1,
+     "pari": 0,
+     "perse": 4,
+     "gf": 7,
+     "gs": 12,
+     "dr": -5,
+     "disciplina": 15,
+     "verificata": true
+    }
+   ],
+   "prossimi": [
+    {
+     "giornata": 6,
+     "data": "2026-11-20",
+     "ora": "21:15",
+     "campo": "Sussidiario Certaldo",
+     "casa": "POLISPORTIVA CERTALDO",
+     "ospite": "ASD SAN PANCRAZIO LUC"
+    },
+    {
+     "giornata": 6,
+     "data": "2026-11-20",
+     "ora": "21:30",
+     "campo": "Comunale Vinci",
+     "casa": "POL. BRUSCIANA 1964",
+     "ospite": "LAMPORECCHIO CALCIO"
+    },
+    {
+     "giornata": 6,
+     "data": "2026-11-21",
+     "ora": "15:00",
+     "campo": "San Ouirico In",
+     "casa": "ASD SAN QUIRICO",
+     "ospite": "ASD GS ORTIMINO"
+    },
+    {
+     "giornata": 6,
+     "data": "2026-11-23",
+     "ora": "21:15",
+     "campo": "Comunale Cambiano",
+     "casa": "CORNIOLA CALCIO",
+     "ospite": "F.C. MONTERAPPOLI"
+    },
+    {
+     "giornata": 6,
+     "data": "2026-11-23",
+     "ora": "21:30",
+     "campo": "Villanova",
+     "casa": "PIAGGIONE VILLANOVA",
+     "ospite": "ASD ARCI CERRETO GUIDI"
+    }
+   ],
+   "gol_tornano": true
+  }
+ },
+ "url": "https://www.uisp.it/empoli/aree/calcio/files/C.U.%20N%C2%B0%2022%20DEL%2018-11-2026.pdf"
+}

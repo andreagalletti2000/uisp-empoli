@@ -1,0 +1,154 @@
+{
+ "numero": 13,
+ "data": "2026-10-16",
+ "gironi": {
+  "1A": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-10-16",
+     "ora": "21:30",
+     "chiave": "C11MONTELUPOGRAZIANIASDLIMITESEACFERRUZZADISISTOANGELO"
+    },
+    {
+     "data": "2026-10-17",
+     "ora": "14:30",
+     "chiave": "C11LASCALAUSSCALESELASCALAASDMARTIGNANACAPARRINIANDREA"
+    },
+    {
+     "data": "2026-10-17",
+     "ora": "15:00",
+     "chiave": "C11COMUNALETURBONEPOLFIBBIANAASDMONTESPERTOLI50025LASSIMASSIMO"
+    },
+    {
+     "data": "2026-10-17",
+     "ora": "15:00",
+     "chiave": "C11STABBIAACDLECERBAIECOMPUTERGROSSCAMPIGLIMASSIMILIANO"
+    },
+    {
+     "data": "2026-10-19",
+     "ora": "21:15",
+     "chiave": "C11SANDONATOASDREALISOLAUNIONEVALDELSACANNIZZAROFEDERICO"
+    },
+    {
+     "data": "2026-10-19",
+     "ora": "21:15",
+     "chiave": "C11LASCALACASACULTURALESMBASDGAVENACALCIO1972RINALDICLAUDIO"
+    },
+    {
+     "data": "2026-10-19",
+     "ora": "21:15",
+     "chiave": "C11CASTELNUOVODELSAASDCASTELNUOVODELSAVITOLINICALCIOASDMORELLIANDREA"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "2A": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-10-16",
+     "ora": "21:00",
+     "chiave": "C11GAMBASSIGSBOCCACCIOCALCIOASDPIZZERIAMARONIGSSCIANOBONGIOVANNIALESSANDRO"
+    },
+    {
+     "data": "2026-10-17",
+     "ora": "14:00",
+     "chiave": "C11MASSARELLAPOLMASSARELLA1974ASDMOLINESESAVASTACARMELO"
+    },
+    {
+     "data": "2026-10-17",
+     "ora": "14:30",
+     "chiave": "C11LASERRAASDLASERRAASDSOVIGLIANAFRANCIONIFABIO"
+    },
+    {
+     "data": "2026-10-19",
+     "ora": "21:15",
+     "chiave": "GIMIGNANOLOCSANTAAPDSANGIMIGNANOUSAPTOSCANALAMIERECAPPELLIALESSIO"
+    },
+    {
+     "data": "2026-10-19",
+     "ora": "21:15",
+     "chiave": "C11POZZALEUSVALDORMEVIRTUSTAVARNELLEASDGJYZELISOKOL"
+    },
+    {
+     "data": "2026-10-19",
+     "ora": "21:30",
+     "chiave": "UGALLICAMPOINERBACASOTTICALCIOASDLEBOTTEGHELIPPISIMONE"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "3A": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-10-16",
+     "ora": "21:15",
+     "chiave": "CILCOMUNALECAMBIANOIGIGLIOARCISANCASCIANORINALDICLAUDIO"
+    },
+    {
+     "data": "2026-10-16",
+     "ora": "21:30",
+     "chiave": "C11COMUNALEVINCIASDVINCICALCIOMONTAIONEFCFIASCHISIMONE"
+    },
+    {
+     "data": "2026-10-17",
+     "ora": "15:30",
+     "chiave": "C11PETROIOASDUSSPICCHIESEMALMANTILEUNITEDMANNOZZILANZIO"
+    },
+    {
+     "data": "2026-10-19",
+     "ora": "21:15",
+     "chiave": "C11GAMBASSIIGAMBASSIVECCHIOGSVICODELSAASDFABBRIZZIMASSIMO"
+    },
+    {
+     "data": "2026-10-19",
+     "ora": "21:30",
+     "chiave": "11CAMPOSFORTIVOSPORTINGCERBAIAYBPDUNITEDILIESERGIUDANIEL"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "3B": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-10-16",
+     "ora": "21:15",
+     "chiave": "011SANPANCRAZIOASDSANPANCRAZIOLUCASDARCICERRETOGUIDILIPPISIMONE"
+    },
+    {
+     "data": "2026-10-16",
+     "ora": "21:30",
+     "chiave": "C11BACCAIANOASDGSORTIMINOPIAGGIONEVILLANOVABULLERIALESSIO"
+    },
+    {
+     "data": "2026-10-17",
+     "ora": "15:00",
+     "chiave": "COMUNALECORNIOLACALCIOLAMPORECCHIOCALCIONATALEMAURO"
+    },
+    {
+     "data": "2026-10-17",
+     "ora": "15:00",
+     "chiave": "C11COMUNALEVITOLINIPOLBRUSCIANA1964POLISPORTIVACERTALDOSEMERAROFRANCESCO"
+    },
+    {
+     "data": "2026-10-17",
+     "ora": "15:00",
+     "chiave": "E11ISHIASDSANQUIRICOFCMONTERAPPOLIROMANELLISALVATORE"
+    }
+   ],
+   "gol_tornano": null
+  }
+ },
+ "url": "https://www.uisp.it/empoli/aree/calcio/files/C.U.%20N%C2%B0%2013%20DEL%2016-10-2026.pdf"
+}

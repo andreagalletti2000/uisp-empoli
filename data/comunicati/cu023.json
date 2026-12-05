@@ -1,0 +1,149 @@
+{
+ "numero": 23,
+ "data": "2026-11-20",
+ "gironi": {
+  "1A": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-11-20",
+     "ora": "21:30",
+     "chiave": "C11FONTANELLAUNIONEVALDELSACOMPUTERGROSSMANNOZZILANZIO"
+    },
+    {
+     "data": "2026-11-21",
+     "ora": "14:30",
+     "chiave": "C11LASCALAUSSCALESFLASCALAPOLFIBBIANAASDILIESERGIUDANIEL"
+    },
+    {
+     "data": "2026-11-23",
+     "ora": "21:15",
+     "chiave": "OICASACULTURALESMBACFERRUZZACAPARRINIANDREA"
+    },
+    {
+     "data": "2026-11-23",
+     "ora": "21:15",
+     "chiave": "C11SANDONATOASDREALISOLAVITOLINICALCIOASDCANNIZZAROFEDERICO"
+    },
+    {
+     "data": "2026-11-23",
+     "ora": "21:15",
+     "chiave": "C11CASTELNUOVODELSAASDCASTELNUOVODELSAASDLIMITESECAPPELLIALESSIO"
+    },
+    {
+     "data": "2026-11-23",
+     "ora": "21:30",
+     "chiave": "C11STABBIAACDLECERBAIEASDMARTIGNANAGIYZELISOKOL"
+    },
+    {
+     "data": "2026-11-23",
+     "ora": "21:30",
+     "chiave": "C11COMUNALEMARCONCINIMONTESPERTOLI50025ASDGAVENACALCIO1972DISISTOANGELO"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "2A": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-11-20",
+     "ora": "21:15",
+     "chiave": "SINTETICOSANGIMIGNANOAPDSANGIMIGNANOUSVALDORMEDISISTOANGELO"
+    },
+    {
+     "data": "2026-11-21",
+     "ora": "14:15",
+     "chiave": "C11MASSARELLAPOLMASSARELLA19744MORIEMPOLIFABBRIZZIMASSIMO"
+    },
+    {
+     "data": "2026-11-21",
+     "ora": "14:30",
+     "chiave": "C11LASERRAASDMOLINESEASDSOVIGLIANAROMANELLISALVATORE"
+    },
+    {
+     "data": "2026-11-21",
+     "ora": "14:30",
+     "chiave": "C11STAGGIAUSAPTOSCANALAMIEREPIZZERIAMARONIGSSCIANORINALDICLAUDIO"
+    },
+    {
+     "data": "2026-11-21",
+     "ora": "14:30",
+     "chiave": "C11LEBOTTEGHEASDLEBOTTEGHEGSBOCCACCIOCALCIOASDCOCCHINIFEDERICO"
+    },
+    {
+     "data": "2026-11-23",
+     "ora": "21:15",
+     "chiave": "CAMROFORTNOCASOTTICALCIOASDLASERRASEMERAROFRANCESCO"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "3A": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-11-20",
+     "ora": "21:00",
+     "chiave": "CIISANPIERINOASDATLETICOTEAMGSVICODELSAASDFABBRIZZIMASSIMO"
+    },
+    {
+     "data": "2026-11-20",
+     "ora": "21:15",
+     "chiave": "C11GAMBASSIIGAMBASSIVECCHIOASDVINCICALCIOCANNIZZAROFEDERICO"
+    },
+    {
+     "data": "2026-11-20",
+     "ora": "21:15",
+     "chiave": "C11COMUNALECAMBIANOIGIGLIOMALMANTILEUNITEDBULLERIALESSIO"
+    },
+    {
+     "data": "2026-11-21",
+     "ora": "14:30",
+     "chiave": "VOASDUSSPICCHIESEMONTAIONEFCCAMPIGLIMASSIMILIANO"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "3B": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-11-20",
+     "ora": "21:15",
+     "chiave": "CIISUSSIDIARIOCERIALDOPOLISPORTIVACERTALDOASDSANPANCRAZIOLUCSEMERAROFRANCESCO"
+    },
+    {
+     "data": "2026-11-20",
+     "ora": "21:30",
+     "chiave": "C11COMUNALEVINCIPOLBRUSCIANA1964LAMPORECCHIOCALCIONATALEMAURO"
+    },
+    {
+     "data": "2026-11-21",
+     "ora": "15:00",
+     "chiave": "11SANTOLNRICOINASDSANQUIRICOASDGSORTIMINOFIASCHISIMONE"
+    },
+    {
+     "data": "2026-11-23",
+     "ora": "21:15",
+     "chiave": "C11COMUNALECAMBIANOCORNIOLACALCIOFCMONTERAPPOLICAMPIGLIMASSIMILIANO"
+    },
+    {
+     "data": "2026-11-23",
+     "ora": "21:30",
+     "chiave": "C11MONTELUPOGRAZIANIPIAGGIONEVILLANOVAASDARCICERRETOGUIDIRINALDICLAUDIO"
+    }
+   ],
+   "gol_tornano": null
+  }
+ },
+ "url": "https://www.uisp.it/empoli/aree/calcio/files/C.U.%20N%C2%B0%2023%20DEL%2020-11-2026.pdf"
+}

@@ -1,0 +1,179 @@
+{
+ "numero": 9,
+ "data": "2026-10-02",
+ "gironi": {
+  "1A": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-10-02",
+     "ora": "21:30",
+     "chiave": "C11SANDONATOASDREALISOLAASDMARTIGNANARINALDICLAUDIO"
+    },
+    {
+     "data": "2026-10-02",
+     "ora": "21:30",
+     "chiave": "C11STABBIAACDLECERBAIEACFERRUZZAILIESERGIUDANIEL"
+    },
+    {
+     "data": "2026-10-02",
+     "ora": "21:30",
+     "chiave": "C11MONTELUPOGRAZIANIASDLIMITESECASACULTURALESMBCAPARRINIANDREA"
+    },
+    {
+     "data": "2026-10-03",
+     "ora": "15:00",
+     "chiave": "C11CASTELNUOVODELSAASDCASTELNUOVODELSAUSSCALESELASCALALASSIMASSIMO"
+    },
+    {
+     "data": "2026-10-03",
+     "ora": "15:30",
+     "chiave": "C11COMUNALETURBONEPOLFIBBIANAASDCOMPUTERGROSSDISISTOANGELO"
+    },
+    {
+     "data": "2026-10-05",
+     "ora": "21:30",
+     "chiave": "C11FONTANELLAUNIONEVALDELSAASDGAVENACALCIO1972MORELLIANDREA"
+    },
+    {
+     "data": "2026-10-05",
+     "ora": "21:30",
+     "chiave": "C11BACCAIANOMONTESPERTOLI50025VITOLINICALCIOASDFRANCIONIFABIO"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "2A": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-10-02",
+     "ora": "21:00",
+     "chiave": "C11GAMBASSIGSBOCCACCIOCALCIOASD4MORIEMPOLICANNIZZAROFEDERICO"
+    },
+    {
+     "data": "2026-10-02",
+     "ora": "21:30",
+     "chiave": "C11SUSSIDIARIOCERTALDOPIZZERIAMARONIGSSCIANOASDLASERRASEMERAROFRANCESCO"
+    },
+    {
+     "data": "2026-10-03",
+     "ora": "15:00",
+     "chiave": "C11MASSARELLAPOLMASSARELLA1974USAPTOSCANALAMIERENATALEMAURO"
+    },
+    {
+     "data": "2026-10-05",
+     "ora": "21:15",
+     "chiave": "C11LASERRAASDMOLINESEASDLEBOTTEGHECAMPIGLIMASSIMILIANO"
+    },
+    {
+     "data": "2026-10-05",
+     "ora": "21:15",
+     "chiave": "CAMPOSPORTIVOLEPORAIACASOTTICALCIOVIRTUSTAVARNELLEASDCAPPELLIALESSIO"
+    },
+    {
+     "data": "2026-10-05",
+     "ora": "21:15",
+     "chiave": "GIMIGNANOLOCSANTAAPDSANGIMIGNANOASDSOVIGLIANALIPPISIMONE"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "A": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-10-05",
+     "ora": "21:30",
+     "chiave": "TEMALMANTILEUNITEDASDATLETICOTEAMFIASCHISIMONE"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "B": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-10-02",
+     "ora": "21:15",
+     "chiave": "C11COMUNALEVINCIASDVINCICALCIOASDUSSPICCHIESEMASOTIIFABIO"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "C": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-10-05",
+     "ora": "21:30",
+     "chiave": "C11SUSSIDIARIOCERTALDOPOLISPORTIVACERTALDOASDSANQUIRICOGJYZELISOKOL"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "D": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-10-02",
+     "ora": "21:15",
+     "chiave": "CIIMONTAIONEMONTAIONEFCFCMONTERAPPOLIROMANELLISALVATORE"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "E": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-10-02",
+     "ora": "21:30",
+     "chiave": "CIIBACCAIANOASDGSORTIMINOPIAGGIONEVILLANOVABULLERIALESSIO"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "F": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-10-02",
+     "ora": "21:00",
+     "chiave": "CIISTADIOMFRATINIGSVICODELSAASDCORNIOLACALCIOBONGIOVANNIALESSANDRO"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "G": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-10-03",
+     "ora": "15:00",
+     "chiave": "CILLAZZERETTOASDARCICERRETOGUIDIYBPDUNITEDSAVASTACARMELO"
+    }
+   ],
+   "gol_tornano": null
+  }
+ },
+ "url": "https://www.uisp.it/empoli/aree/calcio/files/C.U.%20N%C2%B0%209%20DEL%2002-10-2026.pdf"
+}

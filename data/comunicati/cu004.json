@@ -1,0 +1,230 @@
+{
+ "numero": 4,
+ "data": "2026-09-16",
+ "gironi": {
+  "1A": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [
+    {
+     "giornata": 1,
+     "data": "2026-09-19",
+     "ora": "15:00",
+     "campo": "Stabbia",
+     "casa": "ASD LE CERBAIE",
+     "ospite": "CASA CULTURALE SMB"
+    },
+    {
+     "giornata": 1,
+     "data": "2026-09-19",
+     "ora": "15:30",
+     "campo": "Comunale Turbone",
+     "casa": "POL. FIBBIANA ASD",
+     "ospite": "VITOLINI CALCIO ASD"
+    },
+    {
+     "giornata": 1,
+     "data": "2026-09-21",
+     "ora": "21:00",
+     "campo": "Sintetico S.Maria",
+     "casa": "COMPUTER GROSS",
+     "ospite": "AC FERRUZZA"
+    },
+    {
+     "giornata": 1,
+     "data": "2026-09-21",
+     "ora": "21:15",
+     "campo": "San Donato",
+     "casa": "ASD REAL ISOLA",
+     "ospite": "ASD CASTELNUOVO D ELSA"
+    },
+    {
+     "giornata": 1,
+     "data": "2026-09-21",
+     "ora": "21:30",
+     "campo": "Stabbia",
+     "casa": "ASD GAVENA CALCIO 1972",
+     "ospite": "ASD MARTIGNANA"
+    },
+    {
+     "giornata": 1,
+     "data": "2026-09-21",
+     "ora": "21:30",
+     "campo": "Fontanella",
+     "casa": "UNIONE VALDELSA",
+     "ospite": "ASD LIMITESE"
+    },
+    {
+     "giornata": 1,
+     "data": "2026-09-21",
+     "ora": "21:30",
+     "campo": "Baccaiano",
+     "casa": "MONTESPERTOLI 50025",
+     "ospite": "US SCALESE-LA SCALA"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "2A": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [
+    {
+     "giornata": 1,
+     "data": "2026-09-18",
+     "ora": "21:00",
+     "campo": "Gambassi",
+     "casa": "GS BOCCACCIO CALCIO ASD",
+     "ospite": "US VALDORME"
+    },
+    {
+     "giornata": 1,
+     "data": "2026-09-19",
+     "ora": "14:30",
+     "campo": "Le Botteghe",
+     "casa": "ASD LE BOTTEGHE",
+     "ospite": "VIRTUS TAVARNELLE ASD"
+    },
+    {
+     "giornata": 1,
+     "data": "2026-09-19",
+     "ora": "15:00",
+     "campo": "La Serra",
+     "casa": "ASD MOLINESE",
+     "ospite": "USAP TOSCANA LAMIERE"
+    },
+    {
+     "giornata": 1,
+     "data": "2026-09-19",
+     "ora": "15:00",
+     "campo": "Massarella",
+     "casa": "POL. MASSARELLA 1974",
+     "ospite": "ASD SOVIGLIANA"
+    },
+    {
+     "giornata": 1,
+     "data": "2026-09-21",
+     "ora": "21:15",
+     "campo": "Pozzale",
+     "casa": "4 MORI EMPOLI",
+     "ospite": "ASD LA SERRA"
+    },
+    {
+     "giornata": 1,
+     "data": "2026-09-21",
+     "ora": "21:30",
+     "campo": "Sussidiario Certaldo",
+     "casa": "PIZZERIA MARONI GS SCIANO",
+     "ospite": "APD SAN GIMIGNANO"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "A": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [
+    {
+     "giornata": 1,
+     "data": "2026-09-18",
+     "ora": "21:30",
+     "campo": "San Pierino",
+     "casa": "ASD ATLETICO TEAM",
+     "ospite": "LAMPORECCHIO CALCIO"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "B": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [
+    {
+     "giornata": 1,
+     "data": "2026-09-19",
+     "ora": "15:00",
+     "campo": "Petroio",
+     "casa": "ASD US SPICCHIESE",
+     "ospite": "SPORTING CERBAIA"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "C": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [
+    {
+     "giornata": 1,
+     "data": "2026-09-18",
+     "ora": "21:15",
+     "campo": "Lucignano",
+     "casa": "ASD SAN PANCRAZIO",
+     "ospite": "LUC POLISPORTIVA CERTALDO"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "D": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [
+    {
+     "giornata": 1,
+     "data": "2026-09-18",
+     "ora": "21:00",
+     "campo": "€11 - Comunale Cambiano",
+     "casa": "I GIGLIO",
+     "ospite": "MONTAIONE FC"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "E": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [
+    {
+     "giornata": 1,
+     "data": "2026-09-21",
+     "ora": "21:30",
+     "campo": "Villanova C11 - Comunale",
+     "casa": "ASD CA",
+     "ospite": "POL. BRUSCIANA 1964"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "F": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [
+    {
+     "giornata": 1,
+     "data": "2026-09-19",
+     "ora": "15:00",
+     "campo": "Monterappoli",
+     "casa": "CORNIOLA CALCIO",
+     "ospite": "I GAMBASSI VECCHIO"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "G": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [
+    {
+     "giornata": 1,
+     "data": "2026-09-19",
+     "ora": "14:30",
+     "campo": "La Scala",
+     "casa": "YBPD UNITED",
+     "ospite": "ARCI SAN CASCIANO"
+    }
+   ],
+   "gol_tornano": null
+  }
+ },
+ "url": "https://www.uisp.it/empoli/aree/calcio/files/C.U.%20N%C2%B0%204%20DEL%2016-09-2026.pdf"
+}

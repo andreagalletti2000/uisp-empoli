@@ -1,0 +1,149 @@
+{
+ "numero": 19,
+ "data": "2026-11-06",
+ "gironi": {
+  "1A": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-11-06",
+     "ora": "21:00",
+     "chiave": "CI1SINTETICOSMARIACOMPUTERGROSSASDMARTIGNANABONGIOVANNIALESSANDRO"
+    },
+    {
+     "data": "2026-11-06",
+     "ora": "21:15",
+     "chiave": "C11CASTELNUOVODELSAASDCASTELNUOVODELSAACDLECERBAIEDISISTOANGELO"
+    },
+    {
+     "data": "2026-11-06",
+     "ora": "21:30",
+     "chiave": "C11FONTANELLAUNIONEVALDELSAACFERRUZZARINALDICLAUDIO"
+    },
+    {
+     "data": "2026-11-07",
+     "ora": "14:30",
+     "chiave": "C11LASCALAUSSCALESELASCALAASDREALISOLAFRANCIONIFABIO"
+    },
+    {
+     "data": "2026-11-07",
+     "ora": "15:00",
+     "chiave": "C11COMUNALETURBONEPOLFIBBIANAASDCASACULTURALESMBCAMPIGLIMASSIMILIANO"
+    },
+    {
+     "data": "2026-11-09",
+     "ora": "21:15",
+     "chiave": "C11STABBIAASDGAVENACALCIO1972VITOLINICALCIOASDCAPARRINIANDREA"
+    },
+    {
+     "data": "2026-11-09",
+     "ora": "21:30",
+     "chiave": "C11BACCAIANOMONTESPERTOLI50025ASDLIMITESEFIASCHISIMONE"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "2A": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-11-07",
+     "ora": "14:30",
+     "chiave": "C11MASSARELLAPOLMASSARELLA1974USVALDORMENATALEMAURO"
+    },
+    {
+     "data": "2026-11-07",
+     "ora": "14:30",
+     "chiave": "11COMUNALELEONARDOVIRTUSTAVARNELLEASDGSBOCCACCIOCALCIOASDFABBRIZZIMASSIMO"
+    },
+    {
+     "data": "2026-11-07",
+     "ora": "14:30",
+     "chiave": "C11LASERRAASDLASERRAASDLEBOTTEGHELASSIMASSIMO"
+    },
+    {
+     "data": "2026-11-07",
+     "ora": "15:00",
+     "chiave": "C11PETROIOASDSOVIGLIANAPIZZERIAMARONIGSSCIANOCAPPELLIALESSIO"
+    },
+    {
+     "data": "2026-11-08",
+     "ora": "10:15",
+     "chiave": "C11POZZALE4MORIEMPOLIUSAPTOSCANALAMIEREMANNOZZILANZIO"
+    },
+    {
+     "data": "2026-11-09",
+     "ora": "21:30",
+     "chiave": "UGALLICAMPOINERBACASOTTICALCIOAPDSANGIMIGNANOMORELLIANDREA"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "3A": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-11-06",
+     "ora": "21:00",
+     "chiave": "C11SANPIERINOASDATLETICOTEAMYBPDUNITEDROMANELLISALVATORE"
+    },
+    {
+     "data": "2026-11-06",
+     "ora": "21:15",
+     "chiave": "C11MONTAIONEMONTAIONEFCMALMANTILEUNITEDSEMERAROFRANCESCO"
+    },
+    {
+     "data": "2026-11-07",
+     "ora": "15:00",
+     "chiave": "C11COMUNALEVICODELSAGSVICODELSAASDASDUSSPICCHIESECOCCHINIFEDERICO"
+    },
+    {
+     "data": "2026-11-09",
+     "ora": "21:15",
+     "chiave": "C11COMUNALEVINCIASDVINCICALCIOSPORTINGCERBAIACACIALLISERGIO"
+    },
+    {
+     "data": "2026-11-09",
+     "ora": "21:30",
+     "chiave": "SANCASCIANOVALDIARCISANCASCIANOIGAMBASSIVECCHIOBULLERIALESSIO"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "3B": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-11-06",
+     "ora": "21:15",
+     "chiave": "CICOMONOLECORNIOLACALCIOPIAGGIONEVILLANOVAILIESERGIUDANIEL"
+    },
+    {
+     "data": "2026-11-06",
+     "ora": "21:15",
+     "chiave": "C11SUSSIDIARIOCERTALDOPOLISPORTIVACERTALDOASDARCICERRETOGUIDIMANNOZZILANZIO"
+    },
+    {
+     "data": "2026-11-09",
+     "ora": "21:30",
+     "chiave": "C11PONTEAELSAPOLBRUSCIANA1964FCMONTERAPPOLIRINALDICLAUDIO"
+    },
+    {
+     "data": "2026-11-09",
+     "ora": "21:30",
+     "chiave": "COMMCCERBAIALAMPORECCHIOCALCIOASDGSORTIMINOLIPPISIMONE"
+    }
+   ],
+   "gol_tornano": null
+  }
+ },
+ "url": "https://www.uisp.it/empoli/aree/calcio/files/C.U.%20N%C2%B0%2019%20DEL%2006-11-2026.pdf"
+}

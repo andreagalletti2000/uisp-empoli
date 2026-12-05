@@ -1,0 +1,179 @@
+{
+ "numero": 5,
+ "data": "2026-09-18",
+ "gironi": {
+  "A": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-09-18",
+     "ora": "21:15",
+     "chiave": "C11SANPIERINOASDATLETICOTEAMLAMPORECCHIOCALCIOSEMERAROFRANCESCO"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "B": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-09-19",
+     "ora": "15:00",
+     "chiave": "C11PETROIOASDUSSPICCHIESESPORTINGCERBAIADISISTOANGELO"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "C": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-09-18",
+     "ora": "21:15",
+     "chiave": "ANA10ASDSANPANCRAZIOLUCPOLISPORTIVACERTALDOFABBRIZZIMASSIMO"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "D": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-09-18",
+     "ora": "21:00",
+     "chiave": "CI1COMUNALECAMBIANOIGIGLIOMONTAIONEFCCANNIZZAROFEDERICO"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "E": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-09-21",
+     "ora": "21:30",
+     "chiave": "C11VILLANOVAASDPIAOTANOVAPOLBRUSCIANA1964GJYZELISOKOL"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "F": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-09-19",
+     "ora": "15:00",
+     "chiave": "CONTARECORNIOLACALCIOIGAMBASSIVECCHIOROMANELLISALVATORE"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "G": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-09-19",
+     "ora": "14:30",
+     "chiave": "C11LASCALAYBPDUNITEDARCISANCASCIANONATALEMAURO"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "1A": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-09-19",
+     "ora": "15:00",
+     "chiave": "CI1STABBIAASDLECERBAIECASACULTURALESMBFRANCIONIFABIO"
+    },
+    {
+     "data": "2026-09-19",
+     "ora": "15:30",
+     "chiave": "C11COMUNALETURBONEPOLFIBBIANAASDVITOLINICALCIOASDBONGIOVANNIALESSANDRO"
+    },
+    {
+     "data": "2026-09-21",
+     "ora": "21:00",
+     "chiave": "C11SINTETICOSMARIACOMPUTERGROSSACFERRUZZALIPPISIMONE"
+    },
+    {
+     "data": "2026-09-21",
+     "ora": "21:15",
+     "chiave": "C11SANDONATOASDREALISOLAASDCASTELNUOVODELSADISISTOANGELO"
+    },
+    {
+     "data": "2026-09-21",
+     "ora": "21:30",
+     "chiave": "C11STABBIAASDGAVENACALCIO1972ASDMARTIGNANACEITOMMASO"
+    },
+    {
+     "data": "2026-09-21",
+     "ora": "21:30",
+     "chiave": "C11FONTANELLAUNIONEVALDELSAASDLIMITESELASSIMASSIMO"
+    },
+    {
+     "data": "2026-09-21",
+     "ora": "21:30",
+     "chiave": "C11BACCAIANOMONTESPERTOLI50025USSCALESELASCALAMORELLIANDREA"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "2A": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-09-18",
+     "ora": "21:00",
+     "chiave": "CI1GAMBASSIGSBOCCACCIOCALCIOASDUSVALDORMEMASOTTIFABIO"
+    },
+    {
+     "data": "2026-09-19",
+     "ora": "14:30",
+     "chiave": "C11LEBOTTEGHEASDLEBOTTEGHEVIRTUSTAVARNELLEASDLASSIMASSIMO"
+    },
+    {
+     "data": "2026-09-19",
+     "ora": "15:00",
+     "chiave": "C11LASERRAASDMOLINESEUSAPTOSCANALAMIEREILIESERGIUDANIEL"
+    },
+    {
+     "data": "2026-09-19",
+     "ora": "15:00",
+     "chiave": "C11MASSARELLAPOLMASSARELLA1974ASDSOVIGLIANARINALDICLAUDIO"
+    },
+    {
+     "data": "2026-09-21",
+     "ora": "21:15",
+     "chiave": "C11POZZALE4MORIEMPOLIASDLASERRACAPPELLIALESSIO"
+    },
+    {
+     "data": "2026-09-21",
+     "ora": "21:30",
+     "chiave": "C11SUSSIDIARIOCERTALDOPIZZERIAMARONIGSSCIANOAPDSANGIMIGNANOFIASCHISIMONE"
+    }
+   ],
+   "gol_tornano": null
+  }
+ },
+ "url": "https://www.uisp.it/empoli/aree/calcio/files/C.U.%20N%C2%B0%205%20DEL%2018-09-2026.pdf"
+}

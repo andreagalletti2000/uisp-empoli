@@ -1,0 +1,3868 @@
+{
+ "stagione": "2026/27",
+ "campionato": "Campionato Nazionale Calcio a 11 UISP Empoli Valdelsa",
+ "aggiornato": "2026-12-05T08:21:21+00:00",
+ "comunicato": {
+  "numero": 27,
+  "data": "2026-12-04",
+  "url": "https://www.uisp.it/empoli/aree/calcio/files/C.U.%20N%C2%B0%2027%20DEL%2004-12-2026.pdf"
+ },
+ "fonte": "https://www.uisp.it/empoli/calcio/comunicati-ufficiali-calcio-202627",
+ "gironi": {
+  "1": {
+   "nome": "Girone 1",
+   "classifica": [],
+   "classifica_cu": null,
+   "risultati": [],
+   "prossimi": []
+  },
+  "1A": {
+   "nome": "Girone 1A",
+   "classifica": [
+    {
+     "pos": 1,
+     "punti": 26,
+     "giocate": 11,
+     "vinte": 8,
+     "pari": 2,
+     "perse": 1,
+     "gf": 19,
+     "gs": 7,
+     "dr": 12,
+     "disciplina": 17,
+     "squadra": "Computer Gross",
+     "id": "computergross"
+    },
+    {
+     "pos": 2,
+     "punti": 24,
+     "giocate": 11,
+     "vinte": 7,
+     "pari": 3,
+     "perse": 1,
+     "gf": 21,
+     "gs": 7,
+     "dr": 14,
+     "disciplina": 30,
+     "squadra": "Ferruzza",
+     "id": "ferruzza"
+    },
+    {
+     "pos": 3,
+     "punti": 19,
+     "giocate": 11,
+     "vinte": 5,
+     "pari": 4,
+     "perse": 2,
+     "gf": 13,
+     "gs": 8,
+     "dr": 5,
+     "disciplina": 26,
+     "squadra": "Casa Culturale SMB",
+     "id": "casaculturalesmb"
+    },
+    {
+     "pos": 4,
+     "punti": 18,
+     "giocate": 11,
+     "vinte": 5,
+     "pari": 3,
+     "perse": 3,
+     "gf": 16,
+     "gs": 12,
+     "dr": 4,
+     "disciplina": 33,
+     "squadra": "Montespertoli 50025",
+     "id": "montespertoli50025"
+    },
+    {
+     "pos": 5,
+     "punti": 17,
+     "giocate": 11,
+     "vinte": 4,
+     "pari": 5,
+     "perse": 2,
+     "gf": 12,
+     "gs": 8,
+     "dr": 4,
+     "disciplina": 40,
+     "squadra": "Limitese",
+     "id": "limitese"
+    },
+    {
+     "pos": 6,
+     "punti": 16,
+     "giocate": 11,
+     "vinte": 4,
+     "pari": 4,
+     "perse": 3,
+     "gf": 16,
+     "gs": 12,
+     "dr": 4,
+     "disciplina": 43,
+     "squadra": "Vitolini Calcio",
+     "id": "vitolinicalcio"
+    },
+    {
+     "pos": 7,
+     "punti": 15,
+     "giocate": 11,
+     "vinte": 4,
+     "pari": 3,
+     "perse": 4,
+     "gf": 15,
+     "gs": 17,
+     "dr": -2,
+     "disciplina": 36,
+     "squadra": "Gavena Calcio 1972",
+     "id": "gavenacalcio1972"
+    },
+    {
+     "pos": 8,
+     "punti": 13,
+     "giocate": 11,
+     "vinte": 3,
+     "pari": 4,
+     "perse": 4,
+     "gf": 9,
+     "gs": 10,
+     "dr": -1,
+     "disciplina": 109,
+     "squadra": "Castelnuovo D'Elsa",
+     "id": "castelnuovodelsa"
+    },
+    {
+     "pos": 9,
+     "punti": 12,
+     "giocate": 11,
+     "vinte": 3,
+     "pari": 3,
+     "perse": 5,
+     "gf": 15,
+     "gs": 20,
+     "dr": -5,
+     "disciplina": 27,
+     "squadra": "Martignana",
+     "id": "martignana"
+    },
+    {
+     "pos": 10,
+     "punti": 11,
+     "giocate": 11,
+     "vinte": 3,
+     "pari": 2,
+     "perse": 6,
+     "gf": 4,
+     "gs": 15,
+     "dr": -11,
+     "disciplina": 22,
+     "squadra": "Fibbiana",
+     "id": "fibbiana"
+    },
+    {
+     "pos": 11,
+     "punti": 11,
+     "giocate": 11,
+     "vinte": 3,
+     "pari": 2,
+     "perse": 6,
+     "gf": 16,
+     "gs": 15,
+     "dr": 1,
+     "disciplina": 62,
+     "squadra": "Real Isola",
+     "id": "realisola"
+    },
+    {
+     "pos": 12,
+     "punti": 10,
+     "giocate": 11,
+     "vinte": 2,
+     "pari": 4,
+     "perse": 5,
+     "gf": 6,
+     "gs": 13,
+     "dr": -7,
+     "disciplina": 28,
+     "squadra": "Scalese-La Scala",
+     "id": "scaleselascala"
+    },
+    {
+     "pos": 13,
+     "punti": 8,
+     "giocate": 11,
+     "vinte": 2,
+     "pari": 2,
+     "perse": 7,
+     "gf": 10,
+     "gs": 23,
+     "dr": -13,
+     "disciplina": 27,
+     "squadra": "Le Cerbaie",
+     "id": "lecerbaie"
+    },
+    {
+     "pos": 14,
+     "punti": 7,
+     "giocate": 11,
+     "vinte": 0,
+     "pari": 7,
+     "perse": 4,
+     "gf": 6,
+     "gs": 11,
+     "dr": -5,
+     "disciplina": 89,
+     "squadra": "Unione Valdelsa",
+     "id": "unionevaldelsa"
+    }
+   ],
+   "classifica_cu": 26,
+   "risultati": [
+    {
+     "giornata": 1,
+     "data": "2026-09-19",
+     "ora": "15:00",
+     "casa": "Le Cerbaie",
+     "ospite": "Casa Culturale SMB",
+     "gc": 0,
+     "go": 1,
+     "casa_id": "lecerbaie",
+     "ospite_id": "casaculturalesmb"
+    },
+    {
+     "giornata": 1,
+     "data": "2026-09-19",
+     "ora": "15:30",
+     "casa": "Fibbiana",
+     "ospite": "Vitolini Calcio",
+     "gc": 1,
+     "go": 0,
+     "casa_id": "fibbiana",
+     "ospite_id": "vitolinicalcio"
+    },
+    {
+     "giornata": 1,
+     "data": "2026-09-21",
+     "ora": "21:00",
+     "casa": "Computer Gross",
+     "ospite": "Ferruzza",
+     "gc": 1,
+     "go": 2,
+     "casa_id": "computergross",
+     "ospite_id": "ferruzza"
+    },
+    {
+     "giornata": 1,
+     "data": "2026-09-21",
+     "ora": "21:15",
+     "casa": "Real Isola",
+     "ospite": "Castelnuovo D'Elsa",
+     "gc": 0,
+     "go": 1,
+     "casa_id": "realisola",
+     "ospite_id": "castelnuovodelsa"
+    },
+    {
+     "giornata": 1,
+     "data": "2026-09-21",
+     "ora": "21:30",
+     "casa": "Gavena Calcio 1972",
+     "ospite": "Martignana",
+     "gc": 3,
+     "go": 1,
+     "casa_id": "gavenacalcio1972",
+     "ospite_id": "martignana"
+    },
+    {
+     "giornata": 1,
+     "data": "2026-09-21",
+     "ora": "21:30",
+     "casa": "Unione Valdelsa",
+     "ospite": "Limitese",
+     "gc": 1,
+     "go": 1,
+     "casa_id": "unionevaldelsa",
+     "ospite_id": "limitese"
+    },
+    {
+     "giornata": 1,
+     "data": "2026-09-21",
+     "ora": "21:30",
+     "casa": "Montespertoli 50025",
+     "ospite": "Scalese-La Scala",
+     "gc": 1,
+     "go": 0,
+     "casa_id": "montespertoli50025",
+     "ospite_id": "scaleselascala"
+    },
+    {
+     "giornata": 2,
+     "data": "2026-09-25",
+     "ora": "21:30",
+     "casa": "Limitese",
+     "ospite": "Real Isola",
+     "gc": 2,
+     "go": 0,
+     "casa_id": "limitese",
+     "ospite_id": "realisola"
+    },
+    {
+     "giornata": 2,
+     "data": "2026-09-26",
+     "ora": "15:00",
+     "casa": "Ferruzza",
+     "ospite": "Montespertoli 50025",
+     "gc": 3,
+     "go": 2,
+     "casa_id": "ferruzza",
+     "ospite_id": "montespertoli50025"
+    },
+    {
+     "giornata": 2,
+     "data": "2026-09-28",
+     "ora": "21:15",
+     "casa": "Gavena Calcio 1972",
+     "ospite": "Fibbiana",
+     "gc": 3,
+     "go": 1,
+     "casa_id": "gavenacalcio1972",
+     "ospite_id": "fibbiana"
+    },
+    {
+     "giornata": 2,
+     "data": "2026-09-28",
+     "ora": "21:15",
+     "casa": "Martignana",
+     "ospite": "Unione Valdelsa",
+     "gc": 2,
+     "go": 1,
+     "casa_id": "martignana",
+     "ospite_id": "unionevaldelsa"
+    },
+    {
+     "giornata": 2,
+     "data": "2026-09-28",
+     "ora": "21:15",
+     "casa": "Scalese-La Scala",
+     "ospite": "Le Cerbaie",
+     "gc": 1,
+     "go": 1,
+     "casa_id": "scaleselascala",
+     "ospite_id": "lecerbaie"
+    },
+    {
+     "giornata": 3,
+     "data": "2026-10-02",
+     "ora": "21:30",
+     "casa": "Real Isola",
+     "ospite": "Martignana",
+     "gc": 2,
+     "go": 2,
+     "casa_id": "realisola",
+     "ospite_id": "martignana"
+    },
+    {
+     "giornata": 3,
+     "data": "2026-10-02",
+     "ora": "21:30",
+     "casa": "Le Cerbaie",
+     "ospite": "Ferruzza",
+     "gc": 1,
+     "go": 5,
+     "casa_id": "lecerbaie",
+     "ospite_id": "ferruzza"
+    },
+    {
+     "giornata": 3,
+     "data": "2026-10-03",
+     "ora": "15:00",
+     "casa": "Castelnuovo D'Elsa",
+     "ospite": "Scalese-La Scala",
+     "gc": 1,
+     "go": 0,
+     "casa_id": "castelnuovodelsa",
+     "ospite_id": "scaleselascala"
+    },
+    {
+     "giornata": 3,
+     "data": "2026-10-03",
+     "ora": "15:30",
+     "casa": "Fibbiana",
+     "ospite": "Computer Gross",
+     "gc": 0,
+     "go": 2,
+     "casa_id": "fibbiana",
+     "ospite_id": "computergross"
+    },
+    {
+     "giornata": 3,
+     "data": "2026-10-05",
+     "ora": "21:30",
+     "casa": "Unione Valdelsa",
+     "ospite": "Gavena Calcio 1972",
+     "gc": 2,
+     "go": 2,
+     "casa_id": "unionevaldelsa",
+     "ospite_id": "gavenacalcio1972"
+    },
+    {
+     "giornata": 3,
+     "data": "2026-10-05",
+     "ora": "21:30",
+     "casa": "Montespertoli 50025",
+     "ospite": "Vitolini Calcio",
+     "gc": 3,
+     "go": 2,
+     "casa_id": "montespertoli50025",
+     "ospite_id": "vitolinicalcio"
+    },
+    {
+     "giornata": 4,
+     "data": "2026-10-09",
+     "ora": "21:00",
+     "casa": "Computer Gross",
+     "ospite": "Montespertoli 50025",
+     "gc": 2,
+     "go": 1,
+     "casa_id": "computergross",
+     "ospite_id": "montespertoli50025"
+    },
+    {
+     "giornata": 4,
+     "data": "2026-10-09",
+     "ora": "21:30",
+     "casa": "Unione Valdelsa",
+     "ospite": "Fibbiana",
+     "gc": 0,
+     "go": 1,
+     "casa_id": "unionevaldelsa",
+     "ospite_id": "fibbiana"
+    },
+    {
+     "giornata": 4,
+     "data": "2026-10-10",
+     "ora": "15:00",
+     "casa": "Vitolini Calcio",
+     "ospite": "Le Cerbaie",
+     "gc": 3,
+     "go": 0,
+     "casa_id": "vitolinicalcio",
+     "ospite_id": "lecerbaie"
+    },
+    {
+     "giornata": 4,
+     "data": "2026-10-10",
+     "ora": "15:00",
+     "casa": "Ferruzza",
+     "ospite": "Castelnuovo D'Elsa",
+     "gc": 1,
+     "go": 0,
+     "casa_id": "ferruzza",
+     "ospite_id": "castelnuovodelsa"
+    },
+    {
+     "giornata": 4,
+     "data": "2026-10-12",
+     "ora": "21:15",
+     "casa": "Gavena Calcio 1972",
+     "ospite": "Real Isola",
+     "gc": 2,
+     "go": 0,
+     "casa_id": "gavenacalcio1972",
+     "ospite_id": "realisola"
+    },
+    {
+     "giornata": 4,
+     "data": "2026-10-12",
+     "ora": "21:15",
+     "casa": "Martignana",
+     "ospite": "Casa Culturale SMB",
+     "gc": 1,
+     "go": 0,
+     "casa_id": "martignana",
+     "ospite_id": "casaculturalesmb"
+    },
+    {
+     "giornata": 4,
+     "data": "2026-10-12",
+     "ora": "21:30",
+     "casa": "Limitese",
+     "ospite": "Scalese-La Scala",
+     "gc": 1,
+     "go": 2,
+     "casa_id": "limitese",
+     "ospite_id": "scaleselascala"
+    },
+    {
+     "giornata": 5,
+     "data": "2026-10-16",
+     "ora": "21:30",
+     "casa": "Limitese",
+     "ospite": "Ferruzza",
+     "gc": 1,
+     "go": 0,
+     "casa_id": "limitese",
+     "ospite_id": "ferruzza"
+    },
+    {
+     "giornata": 5,
+     "data": "2026-10-17",
+     "ora": "14:30",
+     "casa": "Scalese-La Scala",
+     "ospite": "Martignana",
+     "gc": 1,
+     "go": 1,
+     "casa_id": "scaleselascala",
+     "ospite_id": "martignana"
+    },
+    {
+     "giornata": 5,
+     "data": "2026-10-17",
+     "ora": "15:00",
+     "casa": "Fibbiana",
+     "ospite": "Montespertoli 50025",
+     "gc": 0,
+     "go": 0,
+     "casa_id": "fibbiana",
+     "ospite_id": "montespertoli50025"
+    },
+    {
+     "giornata": 5,
+     "data": "2026-10-17",
+     "ora": "15:00",
+     "casa": "Le Cerbaie",
+     "ospite": "Computer Gross",
+     "gc": 0,
+     "go": 3,
+     "casa_id": "lecerbaie",
+     "ospite_id": "computergross"
+    },
+    {
+     "giornata": 5,
+     "data": "2026-10-19",
+     "ora": "21:15",
+     "casa": "Real Isola",
+     "ospite": "Unione Valdelsa",
+     "gc": 2,
+     "go": 0,
+     "casa_id": "realisola",
+     "ospite_id": "unionevaldelsa"
+    },
+    {
+     "giornata": 5,
+     "data": "2026-10-19",
+     "ora": "21:15",
+     "casa": "Casa Culturale SMB",
+     "ospite": "Gavena Calcio 1972",
+     "gc": 2,
+     "go": 0,
+     "casa_id": "casaculturalesmb",
+     "ospite_id": "gavenacalcio1972"
+    },
+    {
+     "giornata": 5,
+     "data": "2026-10-19",
+     "ora": "21:15",
+     "casa": "Castelnuovo D'Elsa",
+     "ospite": "Vitolini Calcio",
+     "gc": 0,
+     "go": 0,
+     "casa_id": "castelnuovodelsa",
+     "ospite_id": "vitolinicalcio"
+    },
+    {
+     "giornata": 6,
+     "data": "2026-10-23",
+     "ora": "21:00",
+     "casa": "Computer Gross",
+     "ospite": "Castelnuovo D'Elsa",
+     "gc": 1,
+     "go": 0,
+     "casa_id": "computergross",
+     "ospite_id": "castelnuovodelsa"
+    },
+    {
+     "giornata": 6,
+     "data": "2026-10-23",
+     "ora": "21:30",
+     "casa": "Real Isola",
+     "ospite": "Fibbiana",
+     "gc": 5,
+     "go": 0,
+     "casa_id": "realisola",
+     "ospite_id": "fibbiana"
+    },
+    {
+     "giornata": 6,
+     "data": "2026-10-23",
+     "ora": "21:30",
+     "casa": "Unione Valdelsa",
+     "ospite": "Casa Culturale SMB",
+     "gc": 0,
+     "go": 0,
+     "casa_id": "unionevaldelsa",
+     "ospite_id": "casaculturalesmb"
+    },
+    {
+     "giornata": 6,
+     "data": "2026-10-26",
+     "ora": "21:15",
+     "casa": "Gavena Calcio 1972",
+     "ospite": "Scalese-La Scala",
+     "gc": 0,
+     "go": 0,
+     "casa_id": "gavenacalcio1972",
+     "ospite_id": "scaleselascala"
+    },
+    {
+     "giornata": 6,
+     "data": "2026-10-26",
+     "ora": "21:15",
+     "casa": "Vitolini Calcio",
+     "ospite": "Limitese",
+     "gc": 2,
+     "go": 2,
+     "casa_id": "vitolinicalcio",
+     "ospite_id": "limitese"
+    },
+    {
+     "giornata": 6,
+     "data": "2026-10-26",
+     "ora": "21:15",
+     "casa": "Martignana",
+     "ospite": "Ferruzza",
+     "gc": 1,
+     "go": 3,
+     "casa_id": "martignana",
+     "ospite_id": "ferruzza"
+    },
+    {
+     "giornata": 6,
+     "data": "2026-10-26",
+     "ora": "21:30",
+     "casa": "Montespertoli 50025",
+     "ospite": "Le Cerbaie",
+     "gc": 3,
+     "go": 2,
+     "casa_id": "montespertoli50025",
+     "ospite_id": "lecerbaie"
+    },
+    {
+     "giornata": 7,
+     "data": "2026-10-30",
+     "ora": "21:15",
+     "casa": "Castelnuovo D'Elsa",
+     "ospite": "Montespertoli 50025",
+     "gc": 0,
+     "go": 0,
+     "casa_id": "castelnuovodelsa",
+     "ospite_id": "montespertoli50025"
+    },
+    {
+     "giornata": 7,
+     "data": "2026-10-31",
+     "ora": "14:30",
+     "casa": "Vitolini Calcio",
+     "ospite": "Martignana",
+     "gc": 2,
+     "go": 0,
+     "casa_id": "vitolinicalcio",
+     "ospite_id": "martignana"
+    },
+    {
+     "giornata": 7,
+     "data": "2026-10-31",
+     "ora": "15:00",
+     "casa": "Ferruzza",
+     "ospite": "Gavena Calcio 1972",
+     "gc": 4,
+     "go": 0,
+     "casa_id": "ferruzza",
+     "ospite_id": "gavenacalcio1972"
+    },
+    {
+     "giornata": 7,
+     "data": "2026-11-02",
+     "ora": "21:15",
+     "casa": "Scalese-La Scala",
+     "ospite": "Unione Valdelsa",
+     "gc": 0,
+     "go": 0,
+     "casa_id": "scaleselascala",
+     "ospite_id": "unionevaldelsa"
+    },
+    {
+     "giornata": 7,
+     "data": "2026-11-02",
+     "ora": "21:30",
+     "casa": "Le Cerbaie",
+     "ospite": "Fibbiana",
+     "gc": 1,
+     "go": 0,
+     "casa_id": "lecerbaie",
+     "ospite_id": "fibbiana"
+    },
+    {
+     "giornata": 7,
+     "data": "2026-11-02",
+     "ora": "21:30",
+     "casa": "Casa Culturale SMB",
+     "ospite": "Real Isola",
+     "gc": 3,
+     "go": 1,
+     "casa_id": "casaculturalesmb",
+     "ospite_id": "realisola"
+    },
+    {
+     "giornata": 7,
+     "data": "2026-11-02",
+     "ora": "21:30",
+     "casa": "Limitese",
+     "ospite": "Computer Gross",
+     "gc": 0,
+     "go": 2,
+     "casa_id": "limitese",
+     "ospite_id": "computergross"
+    },
+    {
+     "giornata": 8,
+     "data": "2026-11-06",
+     "ora": "21:00",
+     "casa": "Computer Gross",
+     "ospite": "Martignana",
+     "gc": 2,
+     "go": 2,
+     "casa_id": "computergross",
+     "ospite_id": "martignana"
+    },
+    {
+     "giornata": 8,
+     "data": "2026-11-06",
+     "ora": "21:15",
+     "casa": "Castelnuovo D'Elsa",
+     "ospite": "Le Cerbaie",
+     "gc": 3,
+     "go": 2,
+     "casa_id": "castelnuovodelsa",
+     "ospite_id": "lecerbaie"
+    },
+    {
+     "giornata": 8,
+     "data": "2026-11-06",
+     "ora": "21:30",
+     "casa": "Unione Valdelsa",
+     "ospite": "Ferruzza",
+     "gc": 0,
+     "go": 0,
+     "casa_id": "unionevaldelsa",
+     "ospite_id": "ferruzza"
+    },
+    {
+     "giornata": 8,
+     "data": "2026-11-07",
+     "ora": "14:30",
+     "casa": "Scalese-La Scala",
+     "ospite": "Real Isola",
+     "gc": 0,
+     "go": 4,
+     "casa_id": "scaleselascala",
+     "ospite_id": "realisola"
+    },
+    {
+     "giornata": 8,
+     "data": "2026-11-07",
+     "ora": "15:00",
+     "casa": "Fibbiana",
+     "ospite": "Casa Culturale SMB",
+     "gc": 0,
+     "go": 3,
+     "casa_id": "fibbiana",
+     "ospite_id": "casaculturalesmb"
+    },
+    {
+     "giornata": 8,
+     "data": "2026-11-09",
+     "ora": "21:15",
+     "casa": "Gavena Calcio 1972",
+     "ospite": "Vitolini Calcio",
+     "gc": 3,
+     "go": 0,
+     "casa_id": "gavenacalcio1972",
+     "ospite_id": "vitolinicalcio"
+    },
+    {
+     "giornata": 8,
+     "data": "2026-11-09",
+     "ora": "21:30",
+     "casa": "Montespertoli 50025",
+     "ospite": "Limitese",
+     "gc": 0,
+     "go": 2,
+     "casa_id": "montespertoli50025",
+     "ospite_id": "limitese"
+    },
+    {
+     "giornata": 9,
+     "data": "2026-11-13",
+     "ora": "21:30",
+     "casa": "Limitese",
+     "ospite": "Le Cerbaie",
+     "gc": 2,
+     "go": 0,
+     "casa_id": "limitese",
+     "ospite_id": "lecerbaie"
+    },
+    {
+     "giornata": 9,
+     "data": "2026-11-14",
+     "ora": "14:30",
+     "casa": "Fibbiana",
+     "ospite": "Castelnuovo D'Elsa",
+     "gc": 1,
+     "go": 0,
+     "casa_id": "fibbiana",
+     "ospite_id": "castelnuovodelsa"
+    },
+    {
+     "giornata": 9,
+     "data": "2026-11-16",
+     "ora": "21:15",
+     "casa": "Casa Culturale SMB",
+     "ospite": "Scalese-La Scala",
+     "gc": 2,
+     "go": 1,
+     "casa_id": "casaculturalesmb",
+     "ospite_id": "scaleselascala"
+    },
+    {
+     "giornata": 9,
+     "data": "2026-11-16",
+     "ora": "21:15",
+     "casa": "Martignana",
+     "ospite": "Montespertoli 50025",
+     "gc": 0,
+     "go": 1,
+     "casa_id": "martignana",
+     "ospite_id": "montespertoli50025"
+    },
+    {
+     "giornata": 10,
+     "data": "2026-11-20",
+     "ora": "21:30",
+     "casa": "Unione Valdelsa",
+     "ospite": "Computer Gross",
+     "gc": 1,
+     "go": 2,
+     "casa_id": "unionevaldelsa",
+     "ospite_id": "computergross"
+    },
+    {
+     "giornata": 10,
+     "data": "2026-11-21",
+     "ora": "14:30",
+     "casa": "Scalese-La Scala",
+     "ospite": "Fibbiana",
+     "gc": 1,
+     "go": 0,
+     "casa_id": "scaleselascala",
+     "ospite_id": "fibbiana"
+    },
+    {
+     "giornata": 10,
+     "data": "2026-11-23",
+     "ora": "21:15",
+     "casa": "Casa Culturale SMB",
+     "ospite": "Ferruzza",
+     "gc": 0,
+     "go": 0,
+     "casa_id": "casaculturalesmb",
+     "ospite_id": "ferruzza"
+    },
+    {
+     "giornata": 10,
+     "data": "2026-11-23",
+     "ora": "21:15",
+     "casa": "Real Isola",
+     "ospite": "Vitolini Calcio",
+     "gc": 1,
+     "go": 2,
+     "casa_id": "realisola",
+     "ospite_id": "vitolinicalcio"
+    },
+    {
+     "giornata": 10,
+     "data": "2026-11-23",
+     "ora": "21:15",
+     "casa": "Castelnuovo D'Elsa",
+     "ospite": "Limitese",
+     "gc": 0,
+     "go": 0,
+     "casa_id": "castelnuovodelsa",
+     "ospite_id": "limitese"
+    },
+    {
+     "giornata": 10,
+     "data": "2026-11-23",
+     "ora": "21:30",
+     "casa": "Le Cerbaie",
+     "ospite": "Martignana",
+     "gc": 2,
+     "go": 1,
+     "casa_id": "lecerbaie",
+     "ospite_id": "martignana"
+    },
+    {
+     "giornata": 10,
+     "data": "2026-11-23",
+     "ora": "21:30",
+     "casa": "Montespertoli 50025",
+     "ospite": "Gavena Calcio 1972",
+     "gc": 5,
+     "go": 1,
+     "casa_id": "montespertoli50025",
+     "ospite_id": "gavenacalcio1972"
+    },
+    {
+     "giornata": 11,
+     "data": "2026-11-27",
+     "ora": "21:00",
+     "casa": "Computer Gross",
+     "ospite": "Real Isola",
+     "gc": 2,
+     "go": 0,
+     "casa_id": "computergross",
+     "ospite_id": "realisola"
+    },
+    {
+     "giornata": 11,
+     "data": "2026-11-27",
+     "ora": "21:15",
+     "casa": "Gavena Calcio 1972",
+     "ospite": "Le Cerbaie",
+     "gc": 1,
+     "go": 1,
+     "casa_id": "gavenacalcio1972",
+     "ospite_id": "lecerbaie"
+    },
+    {
+     "giornata": 11,
+     "data": "2026-11-28",
+     "ora": "14:30",
+     "casa": "Fibbiana",
+     "ospite": "Limitese",
+     "gc": 0,
+     "go": 0,
+     "casa_id": "fibbiana",
+     "ospite_id": "limitese"
+    },
+    {
+     "giornata": 11,
+     "data": "2026-11-28",
+     "ora": "14:30",
+     "casa": "Ferruzza",
+     "ospite": "Scalese-La Scala",
+     "gc": 2,
+     "go": 0,
+     "casa_id": "ferruzza",
+     "ospite_id": "scaleselascala"
+    },
+    {
+     "giornata": 11,
+     "data": "2026-11-30",
+     "ora": "21:15",
+     "casa": "Vitolini Calcio",
+     "ospite": "Casa Culturale SMB",
+     "gc": 3,
+     "go": 0,
+     "casa_id": "vitolinicalcio",
+     "ospite_id": "casaculturalesmb"
+    },
+    {
+     "giornata": 11,
+     "data": "2026-11-30",
+     "ora": "21:15",
+     "casa": "Martignana",
+     "ospite": "Castelnuovo D'Elsa",
+     "gc": 4,
+     "go": 3,
+     "casa_id": "martignana",
+     "ospite_id": "castelnuovodelsa"
+    },
+    {
+     "giornata": 9,
+     "data": "2026-11-30",
+     "ora": "21:15",
+     "casa": "Gavena Calcio 1972",
+     "ospite": "Computer Gross",
+     "gc": 0,
+     "go": 1,
+     "casa_id": "gavenacalcio1972",
+     "ospite_id": "computergross"
+    },
+    {
+     "giornata": 11,
+     "data": "2026-11-30",
+     "ora": "21:30",
+     "casa": "Montespertoli 50025",
+     "ospite": "Unione Valdelsa",
+     "gc": 0,
+     "go": 0,
+     "casa_id": "montespertoli50025",
+     "ospite_id": "unionevaldelsa"
+    }
+   ],
+   "prossimi": [
+    {
+     "giornata": 12,
+     "data": "2026-12-05",
+     "ora": "14:30",
+     "campo": "Comunale Turbone",
+     "casa": "Fibbiana",
+     "ospite": "Ferruzza",
+     "casa_id": "fibbiana",
+     "ospite_id": "ferruzza"
+    },
+    {
+     "giornata": 12,
+     "data": "2026-12-05",
+     "ora": "15:30",
+     "campo": "La Scala",
+     "casa": "Scalese-La Scala",
+     "ospite": "Vitolini Calcio",
+     "casa_id": "scaleselascala",
+     "ospite_id": "vitolinicalcio"
+    },
+    {
+     "giornata": 12,
+     "data": "2026-12-07",
+     "ora": "21:15",
+     "campo": "Sintetico San Donato",
+     "casa": "Real Isola",
+     "ospite": "Montespertoli 50025",
+     "casa_id": "realisola",
+     "ospite_id": "montespertoli50025"
+    },
+    {
+     "giornata": 12,
+     "data": "2026-12-07",
+     "ora": "21:30",
+     "campo": "Stabbia",
+     "casa": "Le Cerbaie",
+     "ospite": "Unione Valdelsa",
+     "casa_id": "lecerbaie",
+     "ospite_id": "unionevaldelsa"
+    }
+   ]
+  },
+  "2": {
+   "nome": "Girone 2",
+   "classifica": [],
+   "classifica_cu": null,
+   "risultati": [],
+   "prossimi": []
+  },
+  "2A": {
+   "nome": "Girone 2A",
+   "classifica": [
+    {
+     "pos": 1,
+     "punti": 25,
+     "giocate": 10,
+     "vinte": 8,
+     "pari": 1,
+     "perse": 1,
+     "gf": 20,
+     "gs": 11,
+     "dr": 9,
+     "disciplina": 115,
+     "squadra": "4 Mori Empoli",
+     "id": "4moriempoli"
+    },
+    {
+     "pos": 2,
+     "punti": 21,
+     "giocate": 10,
+     "vinte": 6,
+     "pari": 3,
+     "perse": 1,
+     "gf": 15,
+     "gs": 5,
+     "dr": 10,
+     "disciplina": 57,
+     "squadra": "Boccaccio Calcio",
+     "id": "boccacciocalcio"
+    },
+    {
+     "pos": 3,
+     "punti": 20,
+     "giocate": 10,
+     "vinte": 6,
+     "pari": 2,
+     "perse": 2,
+     "gf": 16,
+     "gs": 7,
+     "dr": 9,
+     "disciplina": 35,
+     "squadra": "Pizzeria Maroni GS Sciano",
+     "id": "pizzeriamaronigssciano"
+    },
+    {
+     "pos": 4,
+     "punti": 19,
+     "giocate": 10,
+     "vinte": 5,
+     "pari": 4,
+     "perse": 1,
+     "gf": 13,
+     "gs": 6,
+     "dr": 7,
+     "disciplina": 97,
+     "squadra": "Sovigliana",
+     "id": "sovigliana"
+    },
+    {
+     "pos": 5,
+     "punti": 18,
+     "giocate": 10,
+     "vinte": 5,
+     "pari": 3,
+     "perse": 2,
+     "gf": 17,
+     "gs": 10,
+     "dr": 7,
+     "disciplina": 47,
+     "squadra": "Casotti Calcio",
+     "id": "casotticalcio"
+    },
+    {
+     "pos": 6,
+     "punti": 17,
+     "giocate": 11,
+     "vinte": 4,
+     "pari": 5,
+     "perse": 2,
+     "gf": 17,
+     "gs": 9,
+     "dr": 8,
+     "disciplina": 73,
+     "squadra": "Le Botteghe",
+     "id": "lebotteghe"
+    },
+    {
+     "pos": 7,
+     "punti": 15,
+     "giocate": 10,
+     "vinte": 4,
+     "pari": 3,
+     "perse": 3,
+     "gf": 12,
+     "gs": 13,
+     "dr": -1,
+     "disciplina": 27,
+     "squadra": "Usap Toscana Lamiere",
+     "id": "usaptoscanalamiere"
+    },
+    {
+     "pos": 8,
+     "punti": 14,
+     "giocate": 10,
+     "vinte": 3,
+     "pari": 5,
+     "perse": 2,
+     "gf": 15,
+     "gs": 10,
+     "dr": 5,
+     "disciplina": 131,
+     "squadra": "La Serra",
+     "id": "laserra"
+    },
+    {
+     "pos": 9,
+     "punti": 13,
+     "giocate": 11,
+     "vinte": 4,
+     "pari": 1,
+     "perse": 6,
+     "gf": 18,
+     "gs": 19,
+     "dr": -1,
+     "disciplina": 41,
+     "squadra": "San Gimignano",
+     "id": "sangimignano"
+    },
+    {
+     "pos": 10,
+     "punti": 7,
+     "giocate": 10,
+     "vinte": 1,
+     "pari": 4,
+     "perse": 5,
+     "gf": 5,
+     "gs": 15,
+     "dr": -10,
+     "disciplina": 34,
+     "squadra": "Massarella 1974",
+     "id": "massarella1974"
+    },
+    {
+     "pos": 11,
+     "punti": 6,
+     "giocate": 10,
+     "vinte": 1,
+     "pari": 3,
+     "perse": 6,
+     "gf": 8,
+     "gs": 17,
+     "dr": -9,
+     "disciplina": 29,
+     "squadra": "Valdorme",
+     "id": "valdorme"
+    },
+    {
+     "pos": 12,
+     "punti": 5,
+     "giocate": 10,
+     "vinte": 1,
+     "pari": 2,
+     "perse": 7,
+     "gf": 9,
+     "gs": 20,
+     "dr": -11,
+     "disciplina": 40,
+     "squadra": "Virtus Tavarnelle",
+     "id": "virtustavarnelle"
+    },
+    {
+     "pos": 13,
+     "punti": 0,
+     "giocate": 10,
+     "vinte": 0,
+     "pari": 0,
+     "perse": 10,
+     "gf": 2,
+     "gs": 25,
+     "dr": -23,
+     "disciplina": 22,
+     "squadra": "Molinese",
+     "id": "molinese"
+    }
+   ],
+   "classifica_cu": 26,
+   "risultati": [
+    {
+     "giornata": 1,
+     "data": "2026-09-18",
+     "ora": "21:00",
+     "casa": "Boccaccio Calcio",
+     "ospite": "Valdorme",
+     "gc": 3,
+     "go": 2,
+     "casa_id": "boccacciocalcio",
+     "ospite_id": "valdorme"
+    },
+    {
+     "giornata": 1,
+     "data": "2026-09-19",
+     "ora": "14:30",
+     "casa": "Le Botteghe",
+     "ospite": "Virtus Tavarnelle",
+     "gc": 3,
+     "go": 0,
+     "casa_id": "lebotteghe",
+     "ospite_id": "virtustavarnelle"
+    },
+    {
+     "giornata": 1,
+     "data": "2026-09-19",
+     "ora": "15:00",
+     "casa": "Molinese",
+     "ospite": "Usap Toscana Lamiere",
+     "gc": 1,
+     "go": 3,
+     "casa_id": "molinese",
+     "ospite_id": "usaptoscanalamiere"
+    },
+    {
+     "giornata": 1,
+     "data": "2026-09-19",
+     "ora": "15:00",
+     "casa": "Massarella 1974",
+     "ospite": "Sovigliana",
+     "gc": 0,
+     "go": 3,
+     "casa_id": "massarella1974",
+     "ospite_id": "sovigliana"
+    },
+    {
+     "giornata": 1,
+     "data": "2026-09-21",
+     "ora": "21:15",
+     "casa": "4 Mori Empoli",
+     "ospite": "La Serra",
+     "gc": 0,
+     "go": 0,
+     "casa_id": "4moriempoli",
+     "ospite_id": "laserra"
+    },
+    {
+     "giornata": 2,
+     "data": "2026-09-25",
+     "ora": "21:00",
+     "casa": "Boccaccio Calcio",
+     "ospite": "San Gimignano",
+     "gc": 3,
+     "go": 0,
+     "casa_id": "boccacciocalcio",
+     "ospite_id": "sangimignano"
+    },
+    {
+     "giornata": 2,
+     "data": "2026-09-26",
+     "ora": "14:30",
+     "casa": "La Serra",
+     "ospite": "Molinese",
+     "gc": 1,
+     "go": 0,
+     "casa_id": "laserra",
+     "ospite_id": "molinese"
+    },
+    {
+     "giornata": 2,
+     "data": "2026-09-26",
+     "ora": "15:00",
+     "casa": "Valdorme",
+     "ospite": "4 Mori Empoli",
+     "gc": 1,
+     "go": 4,
+     "casa_id": "valdorme",
+     "ospite_id": "4moriempoli"
+    },
+    {
+     "giornata": 2,
+     "data": "2026-09-26",
+     "ora": "15:30",
+     "casa": "Virtus Tavarnelle",
+     "ospite": "Usap Toscana Lamiere",
+     "gc": 1,
+     "go": 3,
+     "casa_id": "virtustavarnelle",
+     "ospite_id": "usaptoscanalamiere"
+    },
+    {
+     "giornata": 2,
+     "data": "2026-09-27",
+     "ora": "10:30",
+     "casa": "Sovigliana",
+     "ospite": "Le Botteghe",
+     "gc": 2,
+     "go": 2,
+     "casa_id": "sovigliana",
+     "ospite_id": "lebotteghe"
+    },
+    {
+     "giornata": 2,
+     "data": "2026-09-28",
+     "ora": "21:15",
+     "casa": "Casotti Calcio",
+     "ospite": "Pizzeria Maroni GS Sciano",
+     "gc": 1,
+     "go": 3,
+     "casa_id": "casotticalcio",
+     "ospite_id": "pizzeriamaronigssciano"
+    },
+    {
+     "giornata": 3,
+     "data": "2026-10-02",
+     "ora": "21:00",
+     "casa": "Boccaccio Calcio",
+     "ospite": "4 Mori Empoli",
+     "gc": 1,
+     "go": 2,
+     "casa_id": "boccacciocalcio",
+     "ospite_id": "4moriempoli"
+    },
+    {
+     "giornata": 3,
+     "data": "2026-10-02",
+     "ora": "21:30",
+     "casa": "Pizzeria Maroni GS Sciano",
+     "ospite": "La Serra",
+     "gc": 1,
+     "go": 0,
+     "casa_id": "pizzeriamaronigssciano",
+     "ospite_id": "laserra"
+    },
+    {
+     "giornata": 3,
+     "data": "2026-10-03",
+     "ora": "15:00",
+     "casa": "Massarella 1974",
+     "ospite": "Usap Toscana Lamiere",
+     "gc": 0,
+     "go": 0,
+     "casa_id": "massarella1974",
+     "ospite_id": "usaptoscanalamiere"
+    },
+    {
+     "giornata": 3,
+     "data": "2026-10-05",
+     "ora": "21:15",
+     "casa": "Molinese",
+     "ospite": "Le Botteghe",
+     "gc": 0,
+     "go": 3,
+     "casa_id": "molinese",
+     "ospite_id": "lebotteghe"
+    },
+    {
+     "giornata": 3,
+     "data": "2026-10-05",
+     "ora": "21:15",
+     "casa": "Casotti Calcio",
+     "ospite": "Virtus Tavarnelle",
+     "gc": 2,
+     "go": 0,
+     "casa_id": "casotticalcio",
+     "ospite_id": "virtustavarnelle"
+    },
+    {
+     "giornata": 3,
+     "data": "2026-10-05",
+     "ora": "21:15",
+     "casa": "San Gimignano",
+     "ospite": "Sovigliana",
+     "gc": 0,
+     "go": 2,
+     "casa_id": "sangimignano",
+     "ospite_id": "sovigliana"
+    },
+    {
+     "giornata": 4,
+     "data": "2026-10-10",
+     "ora": "15:00",
+     "casa": "Virtus Tavarnelle",
+     "ospite": "San Gimignano",
+     "gc": 4,
+     "go": 0,
+     "casa_id": "virtustavarnelle",
+     "ospite_id": "sangimignano"
+    },
+    {
+     "giornata": 4,
+     "data": "2026-10-11",
+     "ora": "10:15",
+     "casa": "4 Mori Empoli",
+     "ospite": "Pizzeria Maroni GS Sciano",
+     "gc": 2,
+     "go": 1,
+     "casa_id": "4moriempoli",
+     "ospite_id": "pizzeriamaronigssciano"
+    },
+    {
+     "giornata": 4,
+     "data": "2026-10-11",
+     "ora": "10:15",
+     "casa": "Usap Toscana Lamiere",
+     "ospite": "Casotti Calcio",
+     "gc": 0,
+     "go": 4,
+     "casa_id": "usaptoscanalamiere",
+     "ospite_id": "casotticalcio"
+    },
+    {
+     "giornata": 4,
+     "data": "2026-10-12",
+     "ora": "21:30",
+     "casa": "Molinese",
+     "ospite": "Boccaccio Calcio",
+     "gc": 0,
+     "go": 1,
+     "casa_id": "molinese",
+     "ospite_id": "boccacciocalcio"
+    },
+    {
+     "giornata": 5,
+     "data": "2026-10-16",
+     "ora": "21:00",
+     "casa": "Boccaccio Calcio",
+     "ospite": "Pizzeria Maroni GS Sciano",
+     "gc": 2,
+     "go": 1,
+     "casa_id": "boccacciocalcio",
+     "ospite_id": "pizzeriamaronigssciano"
+    },
+    {
+     "giornata": 5,
+     "data": "2026-10-17",
+     "ora": "14:00",
+     "casa": "Massarella 1974",
+     "ospite": "Molinese",
+     "gc": 3,
+     "go": 0,
+     "casa_id": "massarella1974",
+     "ospite_id": "molinese"
+    },
+    {
+     "giornata": 5,
+     "data": "2026-10-17",
+     "ora": "14:30",
+     "casa": "La Serra",
+     "ospite": "Sovigliana",
+     "gc": 0,
+     "go": 0,
+     "casa_id": "laserra",
+     "ospite_id": "sovigliana"
+    },
+    {
+     "giornata": 5,
+     "data": "2026-10-19",
+     "ora": "21:15",
+     "casa": "San Gimignano",
+     "ospite": "Usap Toscana Lamiere",
+     "gc": 0,
+     "go": 1,
+     "casa_id": "sangimignano",
+     "ospite_id": "usaptoscanalamiere"
+    },
+    {
+     "giornata": 5,
+     "data": "2026-10-19",
+     "ora": "21:15",
+     "casa": "Valdorme",
+     "ospite": "Virtus Tavarnelle",
+     "gc": 2,
+     "go": 2,
+     "casa_id": "valdorme",
+     "ospite_id": "virtustavarnelle"
+    },
+    {
+     "giornata": 5,
+     "data": "2026-10-19",
+     "ora": "21:30",
+     "casa": "Casotti Calcio",
+     "ospite": "Le Botteghe",
+     "gc": 1,
+     "go": 1,
+     "casa_id": "casotticalcio",
+     "ospite_id": "lebotteghe"
+    },
+    {
+     "giornata": 6,
+     "data": "2026-10-23",
+     "ora": "21:00",
+     "casa": "Molinese",
+     "ospite": "Pizzeria Maroni GS Sciano",
+     "gc": 0,
+     "go": 3,
+     "casa_id": "molinese",
+     "ospite_id": "pizzeriamaronigssciano"
+    },
+    {
+     "giornata": 6,
+     "data": "2026-10-24",
+     "ora": "14:30",
+     "casa": "Massarella 1974",
+     "ospite": "Casotti Calcio",
+     "gc": 0,
+     "go": 0,
+     "casa_id": "massarella1974",
+     "ospite_id": "casotticalcio"
+    },
+    {
+     "giornata": 6,
+     "data": "2026-10-24",
+     "ora": "14:30",
+     "casa": "Le Botteghe",
+     "ospite": "San Gimignano",
+     "gc": 1,
+     "go": 0,
+     "casa_id": "lebotteghe",
+     "ospite_id": "sangimignano"
+    },
+    {
+     "giornata": 6,
+     "data": "2026-10-24",
+     "ora": "15:00",
+     "casa": "Usap Toscana Lamiere",
+     "ospite": "Valdorme",
+     "gc": 2,
+     "go": 0,
+     "casa_id": "usaptoscanalamiere",
+     "ospite_id": "valdorme"
+    },
+    {
+     "giornata": 6,
+     "data": "2026-10-24",
+     "ora": "15:00",
+     "casa": "Virtus Tavarnelle",
+     "ospite": "La Serra",
+     "gc": 2,
+     "go": 2,
+     "casa_id": "virtustavarnelle",
+     "ospite_id": "laserra"
+    },
+    {
+     "giornata": 6,
+     "data": "2026-10-25",
+     "ora": "10:15",
+     "casa": "4 Mori Empoli",
+     "ospite": "Sovigliana",
+     "gc": 2,
+     "go": 1,
+     "casa_id": "4moriempoli",
+     "ospite_id": "sovigliana"
+    },
+    {
+     "giornata": 7,
+     "data": "2026-10-30",
+     "ora": "21:15",
+     "casa": "San Gimignano",
+     "ospite": "Massarella 1974",
+     "gc": 3,
+     "go": 1,
+     "casa_id": "sangimignano",
+     "ospite_id": "massarella1974"
+    },
+    {
+     "giornata": 7,
+     "data": "2026-10-31",
+     "ora": "14:30",
+     "casa": "Molinese",
+     "ospite": "Casotti Calcio",
+     "gc": 0,
+     "go": 1,
+     "casa_id": "molinese",
+     "ospite_id": "casotticalcio"
+    },
+    {
+     "giornata": 7,
+     "data": "2026-10-31",
+     "ora": "14:30",
+     "casa": "Le Botteghe",
+     "ospite": "Valdorme",
+     "gc": 0,
+     "go": 0,
+     "casa_id": "lebotteghe",
+     "ospite_id": "valdorme"
+    },
+    {
+     "giornata": 7,
+     "data": "2026-10-31",
+     "ora": "15:00",
+     "casa": "Sovigliana",
+     "ospite": "Boccaccio Calcio",
+     "gc": 0,
+     "go": 0,
+     "casa_id": "sovigliana",
+     "ospite_id": "boccacciocalcio"
+    },
+    {
+     "giornata": 7,
+     "data": "2026-11-02",
+     "ora": "21:15",
+     "casa": "4 Mori Empoli",
+     "ospite": "Virtus Tavarnelle",
+     "gc": 2,
+     "go": 0,
+     "casa_id": "4moriempoli",
+     "ospite_id": "virtustavarnelle"
+    },
+    {
+     "giornata": 7,
+     "data": "2026-11-02",
+     "ora": "21:15",
+     "casa": "Usap Toscana Lamiere",
+     "ospite": "La Serra",
+     "gc": 2,
+     "go": 2,
+     "casa_id": "usaptoscanalamiere",
+     "ospite_id": "laserra"
+    },
+    {
+     "giornata": null,
+     "data": "2026-11-07",
+     "ora": "14:30",
+     "casa": "Massarella 1974",
+     "ospite": "Valdorme",
+     "gc": 0,
+     "go": 0,
+     "casa_id": "massarella1974",
+     "ospite_id": "valdorme"
+    },
+    {
+     "giornata": null,
+     "data": "2026-11-07",
+     "ora": "14:30",
+     "casa": "Virtus Tavarnelle",
+     "ospite": "Boccaccio Calcio",
+     "gc": 0,
+     "go": 3,
+     "casa_id": "virtustavarnelle",
+     "ospite_id": "boccacciocalcio"
+    },
+    {
+     "giornata": null,
+     "data": "2026-11-07",
+     "ora": "14:30",
+     "casa": "La Serra",
+     "ospite": "Le Botteghe",
+     "gc": 3,
+     "go": 1,
+     "casa_id": "laserra",
+     "ospite_id": "lebotteghe"
+    },
+    {
+     "giornata": null,
+     "data": "2026-11-07",
+     "ora": "15:00",
+     "casa": "Sovigliana",
+     "ospite": "Pizzeria Maroni GS Sciano",
+     "gc": 1,
+     "go": 1,
+     "casa_id": "sovigliana",
+     "ospite_id": "pizzeriamaronigssciano"
+    },
+    {
+     "giornata": null,
+     "data": "2026-11-08",
+     "ora": "10:15",
+     "casa": "4 Mori Empoli",
+     "ospite": "Usap Toscana Lamiere",
+     "gc": 3,
+     "go": 1,
+     "casa_id": "4moriempoli",
+     "ospite_id": "usaptoscanalamiere"
+    },
+    {
+     "giornata": null,
+     "data": "2026-11-09",
+     "ora": "21:30",
+     "casa": "Casotti Calcio",
+     "ospite": "San Gimignano",
+     "gc": 3,
+     "go": 2,
+     "casa_id": "casotticalcio",
+     "ospite_id": "sangimignano"
+    },
+    {
+     "giornata": 9,
+     "data": "2026-11-14",
+     "ora": "14:30",
+     "casa": "La Serra",
+     "ospite": "Massarella 1974",
+     "gc": 4,
+     "go": 0,
+     "casa_id": "laserra",
+     "ospite_id": "massarella1974"
+    },
+    {
+     "giornata": 9,
+     "data": "2026-11-14",
+     "ora": "14:30",
+     "casa": "Le Botteghe",
+     "ospite": "4 Mori Empoli",
+     "gc": 5,
+     "go": 1,
+     "casa_id": "lebotteghe",
+     "ospite_id": "4moriempoli"
+    },
+    {
+     "giornata": 9,
+     "data": "2026-11-15",
+     "ora": "10:15",
+     "casa": "Usap Toscana Lamiere",
+     "ospite": "Boccaccio Calcio",
+     "gc": 0,
+     "go": 0,
+     "casa_id": "usaptoscanalamiere",
+     "ospite_id": "boccacciocalcio"
+    },
+    {
+     "giornata": 9,
+     "data": "2026-11-16",
+     "ora": "21:15",
+     "casa": "San Gimignano",
+     "ospite": "Molinese",
+     "gc": 8,
+     "go": 1,
+     "casa_id": "sangimignano",
+     "ospite_id": "molinese"
+    },
+    {
+     "giornata": 9,
+     "data": "2026-11-16",
+     "ora": "21:15",
+     "casa": "Valdorme",
+     "ospite": "Casotti Calcio",
+     "gc": 0,
+     "go": 2,
+     "casa_id": "valdorme",
+     "ospite_id": "casotticalcio"
+    },
+    {
+     "giornata": 9,
+     "data": "2026-11-16",
+     "ora": "21:15",
+     "casa": "Pizzeria Maroni GS Sciano",
+     "ospite": "Virtus Tavarnelle",
+     "gc": 2,
+     "go": 0,
+     "casa_id": "pizzeriamaronigssciano",
+     "ospite_id": "virtustavarnelle"
+    },
+    {
+     "giornata": 10,
+     "data": "2026-11-20",
+     "ora": "21:15",
+     "casa": "San Gimignano",
+     "ospite": "Valdorme",
+     "gc": 2,
+     "go": 1,
+     "casa_id": "sangimignano",
+     "ospite_id": "valdorme"
+    },
+    {
+     "giornata": 10,
+     "data": "2026-11-21",
+     "ora": "14:15",
+     "casa": "Massarella 1974",
+     "ospite": "4 Mori Empoli",
+     "gc": 0,
+     "go": 2,
+     "casa_id": "massarella1974",
+     "ospite_id": "4moriempoli"
+    },
+    {
+     "giornata": 10,
+     "data": "2026-11-21",
+     "ora": "14:30",
+     "casa": "Molinese",
+     "ospite": "Sovigliana",
+     "gc": 0,
+     "go": 1,
+     "casa_id": "molinese",
+     "ospite_id": "sovigliana"
+    },
+    {
+     "giornata": 10,
+     "data": "2026-11-21",
+     "ora": "14:30",
+     "casa": "Usap Toscana Lamiere",
+     "ospite": "Pizzeria Maroni GS Sciano",
+     "gc": 0,
+     "go": 2,
+     "casa_id": "usaptoscanalamiere",
+     "ospite_id": "pizzeriamaronigssciano"
+    },
+    {
+     "giornata": 10,
+     "data": "2026-11-21",
+     "ora": "14:30",
+     "casa": "Le Botteghe",
+     "ospite": "Boccaccio Calcio",
+     "gc": 0,
+     "go": 0,
+     "casa_id": "lebotteghe",
+     "ospite_id": "boccacciocalcio"
+    },
+    {
+     "giornata": 10,
+     "data": "2026-11-23",
+     "ora": "21:15",
+     "casa": "Casotti Calcio",
+     "ospite": "La Serra",
+     "gc": 2,
+     "go": 2,
+     "casa_id": "casotticalcio",
+     "ospite_id": "laserra"
+    },
+    {
+     "giornata": 11,
+     "data": "2026-11-27",
+     "ora": "21:00",
+     "casa": "Boccaccio Calcio",
+     "ospite": "Massarella 1974",
+     "gc": 2,
+     "go": 0,
+     "casa_id": "boccacciocalcio",
+     "ospite_id": "massarella1974"
+    },
+    {
+     "giornata": 11,
+     "data": "2026-11-28",
+     "ora": "14:30",
+     "casa": "Sovigliana",
+     "ospite": "Virtus Tavarnelle",
+     "gc": 1,
+     "go": 0,
+     "casa_id": "sovigliana",
+     "ospite_id": "virtustavarnelle"
+    },
+    {
+     "giornata": 11,
+     "data": "2026-11-28",
+     "ora": "14:30",
+     "casa": "La Serra",
+     "ospite": "San Gimignano",
+     "gc": 1,
+     "go": 2,
+     "casa_id": "laserra",
+     "ospite_id": "sangimignano"
+    },
+    {
+     "giornata": 11,
+     "data": "2026-11-30",
+     "ora": "21:15",
+     "casa": "Valdorme",
+     "ospite": "Molinese",
+     "gc": 1,
+     "go": 0,
+     "casa_id": "valdorme",
+     "ospite_id": "molinese"
+    },
+    {
+     "giornata": 11,
+     "data": "2026-11-30",
+     "ora": "21:15",
+     "casa": "Pizzeria Maroni GS Sciano",
+     "ospite": "Le Botteghe",
+     "gc": 1,
+     "go": 0,
+     "casa_id": "pizzeriamaronigssciano",
+     "ospite_id": "lebotteghe"
+    },
+    {
+     "giornata": 11,
+     "data": "2026-11-30",
+     "ora": "21:30",
+     "casa": "Casotti Calcio",
+     "ospite": "4 Mori Empoli",
+     "gc": 1,
+     "go": 2,
+     "casa_id": "casotticalcio",
+     "ospite_id": "4moriempoli"
+    }
+   ],
+   "prossimi": [
+    {
+     "giornata": 12,
+     "data": "2026-12-05",
+     "ora": "14:15",
+     "campo": "Massarella",
+     "casa": "Massarella 1974",
+     "ospite": "Pizzeria Maroni GS Sciano",
+     "casa_id": "massarella1974",
+     "ospite_id": "pizzeriamaronigssciano"
+    },
+    {
+     "giornata": 12,
+     "data": "2026-12-05",
+     "ora": "14:30",
+     "campo": "Comunale Leonardo",
+     "casa": "Virtus Tavarnelle",
+     "ospite": "Molinese",
+     "casa_id": "virtustavarnelle",
+     "ospite_id": "molinese"
+    },
+    {
+     "giornata": 12,
+     "data": "2026-12-05",
+     "ora": "14:30",
+     "campo": "La Serra",
+     "casa": "La Serra",
+     "ospite": "Valdorme",
+     "casa_id": "laserra",
+     "ospite_id": "valdorme"
+    },
+    {
+     "giornata": 12,
+     "data": "2026-12-05",
+     "ora": "14:30",
+     "campo": "Staggia",
+     "casa": "Usap Toscana Lamiere",
+     "ospite": "Sovigliana",
+     "casa_id": "usaptoscanalamiere",
+     "ospite_id": "sovigliana"
+    },
+    {
+     "giornata": 12,
+     "data": "2026-12-07",
+     "ora": "21:15",
+     "campo": "Pozzale",
+     "casa": "4 Mori Empoli",
+     "ospite": "San Gimignano",
+     "casa_id": "4moriempoli",
+     "ospite_id": "sangimignano"
+    }
+   ]
+  },
+  "3A": {
+   "nome": "Girone 3A",
+   "classifica": [
+    {
+     "pos": 1,
+     "punti": 18,
+     "giocate": 8,
+     "vinte": 6,
+     "pari": 0,
+     "perse": 2,
+     "gf": 13,
+     "gs": 9,
+     "dr": 4,
+     "disciplina": 35,
+     "squadra": "Malmantile United",
+     "id": "malmantileunited"
+    },
+    {
+     "pos": 2,
+     "punti": 17,
+     "giocate": 7,
+     "vinte": 5,
+     "pari": 2,
+     "perse": 0,
+     "gf": 15,
+     "gs": 7,
+     "dr": 8,
+     "disciplina": 61,
+     "squadra": "Montaione",
+     "id": "montaione"
+    },
+    {
+     "pos": 3,
+     "punti": 13,
+     "giocate": 7,
+     "vinte": 4,
+     "pari": 1,
+     "perse": 2,
+     "gf": 11,
+     "gs": 8,
+     "dr": 3,
+     "disciplina": 14,
+     "squadra": "Vinci Calcio",
+     "id": "vincicalcio"
+    },
+    {
+     "pos": 4,
+     "punti": 13,
+     "giocate": 7,
+     "vinte": 4,
+     "pari": 1,
+     "perse": 2,
+     "gf": 13,
+     "gs": 9,
+     "dr": 4,
+     "disciplina": 18,
+     "squadra": "Vico D'Elsa",
+     "id": "vicodelsa"
+    },
+    {
+     "pos": 5,
+     "punti": 12,
+     "giocate": 7,
+     "vinte": 4,
+     "pari": 0,
+     "perse": 3,
+     "gf": 16,
+     "gs": 10,
+     "dr": 6,
+     "disciplina": 30,
+     "squadra": "I Gambassi Vecchio",
+     "id": "igambassivecchio"
+    },
+    {
+     "pos": 6,
+     "punti": 11,
+     "giocate": 8,
+     "vinte": 3,
+     "pari": 2,
+     "perse": 3,
+     "gf": 15,
+     "gs": 14,
+     "dr": 1,
+     "disciplina": 25,
+     "squadra": "Spicchiese",
+     "id": "spicchiese"
+    },
+    {
+     "pos": 7,
+     "punti": 10,
+     "giocate": 7,
+     "vinte": 3,
+     "pari": 1,
+     "perse": 3,
+     "gf": 14,
+     "gs": 19,
+     "dr": -5,
+     "disciplina": 18,
+     "squadra": "I Giglio",
+     "id": "igiglio"
+    },
+    {
+     "pos": 8,
+     "punti": 8,
+     "giocate": 7,
+     "vinte": 2,
+     "pari": 2,
+     "perse": 3,
+     "gf": 13,
+     "gs": 16,
+     "dr": -3,
+     "disciplina": 29,
+     "squadra": "Sporting Cerbaia",
+     "id": "sportingcerbaia"
+    },
+    {
+     "pos": 9,
+     "punti": 8,
+     "giocate": 8,
+     "vinte": 2,
+     "pari": 2,
+     "perse": 4,
+     "gf": 8,
+     "gs": 9,
+     "dr": -1,
+     "disciplina": 18,
+     "squadra": "YBPD United",
+     "id": "ybpdunited"
+    },
+    {
+     "pos": 10,
+     "punti": 4,
+     "giocate": 7,
+     "vinte": 1,
+     "pari": 1,
+     "perse": 5,
+     "gf": 7,
+     "gs": 12,
+     "dr": -5,
+     "disciplina": 30,
+     "squadra": "Arci San Casciano",
+     "id": "arcisancasciano"
+    },
+    {
+     "pos": 11,
+     "punti": 0,
+     "giocate": 7,
+     "vinte": 0,
+     "pari": 0,
+     "perse": 7,
+     "gf": 4,
+     "gs": 16,
+     "dr": -12,
+     "disciplina": 18,
+     "squadra": "Atletico Team",
+     "id": "atleticoteam"
+    }
+   ],
+   "classifica_cu": 27,
+   "risultati": [
+    {
+     "giornata": 1,
+     "data": "2026-10-09",
+     "ora": "21:15",
+     "casa": "Montaione",
+     "ospite": "I Giglio",
+     "gc": 4,
+     "go": 2,
+     "casa_id": "montaione",
+     "ospite_id": "igiglio"
+    },
+    {
+     "giornata": 1,
+     "data": "2026-10-09",
+     "ora": "21:30",
+     "casa": "Vinci Calcio",
+     "ospite": "Atletico Team",
+     "gc": 1,
+     "go": 0,
+     "casa_id": "vincicalcio",
+     "ospite_id": "atleticoteam"
+    },
+    {
+     "giornata": 1,
+     "data": "2026-10-10",
+     "ora": "14:30",
+     "casa": "YBPD United",
+     "ospite": "Malmantile United",
+     "gc": 0,
+     "go": 1,
+     "casa_id": "ybpdunited",
+     "ospite_id": "malmantileunited"
+    },
+    {
+     "giornata": 1,
+     "data": "2026-10-12",
+     "ora": "21:15",
+     "casa": "Spicchiese",
+     "ospite": "I Gambassi Vecchio",
+     "gc": 1,
+     "go": 3,
+     "casa_id": "spicchiese",
+     "ospite_id": "igambassivecchio"
+    },
+    {
+     "giornata": 2,
+     "data": "2026-10-16",
+     "ora": "21:15",
+     "casa": "I Giglio",
+     "ospite": "Arci San Casciano",
+     "gc": 3,
+     "go": 2,
+     "casa_id": "igiglio",
+     "ospite_id": "arcisancasciano"
+    },
+    {
+     "giornata": 2,
+     "data": "2026-10-16",
+     "ora": "21:30",
+     "casa": "Vinci Calcio",
+     "ospite": "Montaione",
+     "gc": 0,
+     "go": 0,
+     "casa_id": "vincicalcio",
+     "ospite_id": "montaione"
+    },
+    {
+     "giornata": 2,
+     "data": "2026-10-17",
+     "ora": "15:30",
+     "casa": "Spicchiese",
+     "ospite": "Malmantile United",
+     "gc": 0,
+     "go": 1,
+     "casa_id": "spicchiese",
+     "ospite_id": "malmantileunited"
+    },
+    {
+     "giornata": 2,
+     "data": "2026-10-19",
+     "ora": "21:15",
+     "casa": "I Gambassi Vecchio",
+     "ospite": "Vico D'Elsa",
+     "gc": 1,
+     "go": 2,
+     "casa_id": "igambassivecchio",
+     "ospite_id": "vicodelsa"
+    },
+    {
+     "giornata": 3,
+     "data": "2026-10-24",
+     "ora": "14:30",
+     "casa": "YBPD United",
+     "ospite": "Spicchiese",
+     "gc": 1,
+     "go": 2,
+     "casa_id": "ybpdunited",
+     "ospite_id": "spicchiese"
+    },
+    {
+     "giornata": 3,
+     "data": "2026-10-26",
+     "ora": "21:00",
+     "casa": "Atletico Team",
+     "ospite": "I Gambassi Vecchio",
+     "gc": 0,
+     "go": 3,
+     "casa_id": "atleticoteam",
+     "ospite_id": "igambassivecchio"
+    },
+    {
+     "giornata": 3,
+     "data": "2026-10-26",
+     "ora": "21:30",
+     "casa": "Sporting Cerbaia",
+     "ospite": "I Giglio",
+     "gc": 2,
+     "go": 3,
+     "casa_id": "sportingcerbaia",
+     "ospite_id": "igiglio"
+    },
+    {
+     "giornata": 3,
+     "data": "2026-10-26",
+     "ora": "21:30",
+     "casa": "Arci San Casciano",
+     "ospite": "Vinci Calcio",
+     "gc": 1,
+     "go": 0,
+     "casa_id": "arcisancasciano",
+     "ospite_id": "vincicalcio"
+    },
+    {
+     "giornata": 3,
+     "data": "2026-10-26",
+     "ora": "21:30",
+     "casa": "Malmantile United",
+     "ospite": "Vico D'Elsa",
+     "gc": 3,
+     "go": 2,
+     "casa_id": "malmantileunited",
+     "ospite_id": "vicodelsa"
+    },
+    {
+     "giornata": 4,
+     "data": "2026-10-30",
+     "ora": "21:15",
+     "casa": "I Giglio",
+     "ospite": "Vinci Calcio",
+     "gc": 1,
+     "go": 3,
+     "casa_id": "igiglio",
+     "ospite_id": "vincicalcio"
+    },
+    {
+     "giornata": 4,
+     "data": "2026-10-30",
+     "ora": "21:15",
+     "casa": "I Gambassi Vecchio",
+     "ospite": "Montaione",
+     "gc": 1,
+     "go": 3,
+     "casa_id": "igambassivecchio",
+     "ospite_id": "montaione"
+    },
+    {
+     "giornata": 4,
+     "data": "2026-10-31",
+     "ora": "15:00",
+     "casa": "Vico D'Elsa",
+     "ospite": "YBPD United",
+     "gc": 1,
+     "go": 0,
+     "casa_id": "vicodelsa",
+     "ospite_id": "ybpdunited"
+    },
+    {
+     "giornata": 4,
+     "data": "2026-11-02",
+     "ora": "21:30",
+     "casa": "Sporting Cerbaia",
+     "ospite": "Spicchiese",
+     "gc": 3,
+     "go": 2,
+     "casa_id": "sportingcerbaia",
+     "ospite_id": "spicchiese"
+    },
+    {
+     "giornata": 4,
+     "data": "2026-11-02",
+     "ora": "21:30",
+     "casa": "Malmantile United",
+     "ospite": "Atletico Team",
+     "gc": 1,
+     "go": 0,
+     "casa_id": "malmantileunited",
+     "ospite_id": "atleticoteam"
+    },
+    {
+     "giornata": 5,
+     "data": "2026-11-06",
+     "ora": "21:00",
+     "casa": "Atletico Team",
+     "ospite": "YBPD United",
+     "gc": 0,
+     "go": 2,
+     "casa_id": "atleticoteam",
+     "ospite_id": "ybpdunited"
+    },
+    {
+     "giornata": 5,
+     "data": "2026-11-06",
+     "ora": "21:15",
+     "casa": "Montaione",
+     "ospite": "Malmantile United",
+     "gc": 3,
+     "go": 1,
+     "casa_id": "montaione",
+     "ospite_id": "malmantileunited"
+    },
+    {
+     "giornata": 5,
+     "data": "2026-11-07",
+     "ora": "15:00",
+     "casa": "Vico D'Elsa",
+     "ospite": "Spicchiese",
+     "gc": 2,
+     "go": 2,
+     "casa_id": "vicodelsa",
+     "ospite_id": "spicchiese"
+    },
+    {
+     "giornata": 5,
+     "data": "2026-11-09",
+     "ora": "21:15",
+     "casa": "Vinci Calcio",
+     "ospite": "Sporting Cerbaia",
+     "gc": 3,
+     "go": 1,
+     "casa_id": "vincicalcio",
+     "ospite_id": "sportingcerbaia"
+    },
+    {
+     "giornata": 5,
+     "data": "2026-11-09",
+     "ora": "21:30",
+     "casa": "Arci San Casciano",
+     "ospite": "I Gambassi Vecchio",
+     "gc": 0,
+     "go": 1,
+     "casa_id": "arcisancasciano",
+     "ospite_id": "igambassivecchio"
+    },
+    {
+     "giornata": 6,
+     "data": "2026-11-13",
+     "ora": "21:15",
+     "casa": "I Gambassi Vecchio",
+     "ospite": "I Giglio",
+     "gc": 5,
+     "go": 1,
+     "casa_id": "igambassivecchio",
+     "ospite_id": "igiglio"
+    },
+    {
+     "giornata": 6,
+     "data": "2026-11-14",
+     "ora": "14:30",
+     "casa": "Spicchiese",
+     "ospite": "Atletico Team",
+     "gc": 3,
+     "go": 1,
+     "casa_id": "spicchiese",
+     "ospite_id": "atleticoteam"
+    },
+    {
+     "giornata": 6,
+     "data": "2026-11-14",
+     "ora": "15:00",
+     "casa": "YBPD United",
+     "ospite": "Montaione",
+     "gc": 0,
+     "go": 1,
+     "casa_id": "ybpdunited",
+     "ospite_id": "montaione"
+    },
+    {
+     "giornata": 6,
+     "data": "2026-11-16",
+     "ora": "21:30",
+     "casa": "Malmantile United",
+     "ospite": "Arci San Casciano",
+     "gc": 2,
+     "go": 1,
+     "casa_id": "malmantileunited",
+     "ospite_id": "arcisancasciano"
+    },
+    {
+     "giornata": 7,
+     "data": "2026-11-20",
+     "ora": "21:00",
+     "casa": "Atletico Team",
+     "ospite": "Vico D'Elsa",
+     "gc": 0,
+     "go": 2,
+     "casa_id": "atleticoteam",
+     "ospite_id": "vicodelsa"
+    },
+    {
+     "giornata": 7,
+     "data": "2026-11-20",
+     "ora": "21:15",
+     "casa": "I Gambassi Vecchio",
+     "ospite": "Vinci Calcio",
+     "gc": 2,
+     "go": 3,
+     "casa_id": "igambassivecchio",
+     "ospite_id": "vincicalcio"
+    },
+    {
+     "giornata": 7,
+     "data": "2026-11-20",
+     "ora": "21:15",
+     "casa": "I Giglio",
+     "ospite": "Malmantile United",
+     "gc": 2,
+     "go": 1,
+     "casa_id": "igiglio",
+     "ospite_id": "malmantileunited"
+    },
+    {
+     "giornata": 7,
+     "data": "2026-11-21",
+     "ora": "14:30",
+     "casa": "Spicchiese",
+     "ospite": "Montaione",
+     "gc": 2,
+     "go": 2,
+     "casa_id": "spicchiese",
+     "ospite_id": "montaione"
+    },
+    {
+     "giornata": 7,
+     "data": "2026-11-23",
+     "ora": "21:30",
+     "casa": "Arci San Casciano",
+     "ospite": "YBPD United",
+     "gc": 1,
+     "go": 2,
+     "casa_id": "arcisancasciano",
+     "ospite_id": "ybpdunited"
+    },
+    {
+     "giornata": 8,
+     "data": "2026-11-28",
+     "ora": "14:30",
+     "casa": "YBPD United",
+     "ospite": "I Giglio",
+     "gc": 2,
+     "go": 2,
+     "casa_id": "ybpdunited",
+     "ospite_id": "igiglio"
+    },
+    {
+     "giornata": 8,
+     "data": "2026-11-28",
+     "ora": "15:00",
+     "casa": "Vico D'Elsa",
+     "ospite": "Montaione",
+     "gc": 1,
+     "go": 2,
+     "casa_id": "vicodelsa",
+     "ospite_id": "montaione"
+    },
+    {
+     "giornata": 8,
+     "data": "2026-11-30",
+     "ora": "21:30",
+     "casa": "Sporting Cerbaia",
+     "ospite": "Atletico Team",
+     "gc": 4,
+     "go": 3,
+     "casa_id": "sportingcerbaia",
+     "ospite_id": "atleticoteam"
+    },
+    {
+     "giornata": 8,
+     "data": "2026-11-30",
+     "ora": "21:30",
+     "casa": "Malmantile United",
+     "ospite": "Vinci Calcio",
+     "gc": 3,
+     "go": 1,
+     "casa_id": "malmantileunited",
+     "ospite_id": "vincicalcio"
+    },
+    {
+     "giornata": 8,
+     "data": "2026-11-30",
+     "ora": "21:30",
+     "casa": "Arci San Casciano",
+     "ospite": "Spicchiese",
+     "gc": 1,
+     "go": 3,
+     "casa_id": "arcisancasciano",
+     "ospite_id": "spicchiese"
+    }
+   ],
+   "prossimi": [
+    {
+     "giornata": 9,
+     "data": "2026-12-05",
+     "ora": "14:30",
+     "campo": "Sussidiario Petroio",
+     "casa": "Spicchiese",
+     "ospite": "I Giglio",
+     "casa_id": "spicchiese",
+     "ospite_id": "igiglio"
+    },
+    {
+     "giornata": 9,
+     "data": "2026-12-07",
+     "ora": "21:30",
+     "campo": "Campo Sintetico",
+     "casa": "Sporting Cerbaia",
+     "ospite": "I Gambassi Vecchio",
+     "casa_id": "sportingcerbaia",
+     "ospite_id": "igambassivecchio"
+    }
+   ]
+  },
+  "3B": {
+   "nome": "Girone 3B",
+   "classifica": [
+    {
+     "pos": 1,
+     "punti": 17,
+     "giocate": 7,
+     "vinte": 5,
+     "pari": 2,
+     "perse": 0,
+     "gf": 14,
+     "gs": 3,
+     "dr": 11,
+     "disciplina": 14,
+     "squadra": "Corniola Calcio",
+     "id": "corniolacalcio"
+    },
+    {
+     "pos": 2,
+     "punti": 13,
+     "giocate": 7,
+     "vinte": 4,
+     "pari": 1,
+     "perse": 2,
+     "gf": 14,
+     "gs": 10,
+     "dr": 4,
+     "disciplina": 15,
+     "squadra": "Polisportiva Certaldo",
+     "id": "polisportivacertaldo"
+    },
+    {
+     "pos": 3,
+     "punti": 12,
+     "giocate": 7,
+     "vinte": 3,
+     "pari": 3,
+     "perse": 1,
+     "gf": 10,
+     "gs": 9,
+     "dr": 1,
+     "disciplina": 33,
+     "squadra": "Lamporecchio Calcio",
+     "id": "lamporecchiocalcio"
+    },
+    {
+     "pos": 4,
+     "punti": 11,
+     "giocate": 7,
+     "vinte": 3,
+     "pari": 2,
+     "perse": 2,
+     "gf": 8,
+     "gs": 6,
+     "dr": 2,
+     "disciplina": 5,
+     "squadra": "San Quirico",
+     "id": "sanquirico"
+    },
+    {
+     "pos": 5,
+     "punti": 10,
+     "giocate": 7,
+     "vinte": 2,
+     "pari": 4,
+     "perse": 1,
+     "gf": 8,
+     "gs": 6,
+     "dr": 2,
+     "disciplina": 56,
+     "squadra": "Ortimino",
+     "id": "ortimino"
+    },
+    {
+     "pos": 6,
+     "punti": 9,
+     "giocate": 7,
+     "vinte": 2,
+     "pari": 3,
+     "perse": 2,
+     "gf": 11,
+     "gs": 13,
+     "dr": -2,
+     "disciplina": 19,
+     "squadra": "Piaggione Villanova",
+     "id": "piaggionevillanova"
+    },
+    {
+     "pos": 7,
+     "punti": 7,
+     "giocate": 7,
+     "vinte": 2,
+     "pari": 1,
+     "perse": 4,
+     "gf": 14,
+     "gs": 12,
+     "dr": 2,
+     "disciplina": 10,
+     "squadra": "Arci Cerreto Guidi",
+     "id": "arcicerretoguidi"
+    },
+    {
+     "pos": 8,
+     "punti": 6,
+     "giocate": 7,
+     "vinte": 2,
+     "pari": 0,
+     "perse": 5,
+     "gf": 10,
+     "gs": 17,
+     "dr": -7,
+     "disciplina": 18,
+     "squadra": "Monterappoli",
+     "id": "monterappoli"
+    },
+    {
+     "pos": 9,
+     "punti": 5,
+     "giocate": 7,
+     "vinte": 1,
+     "pari": 2,
+     "perse": 4,
+     "gf": 10,
+     "gs": 15,
+     "dr": -5,
+     "disciplina": 17,
+     "squadra": "Brusciana 1964",
+     "id": "brusciana1964"
+    },
+    {
+     "pos": 10,
+     "punti": 5,
+     "giocate": 7,
+     "vinte": 1,
+     "pari": 2,
+     "perse": 4,
+     "gf": 8,
+     "gs": 16,
+     "dr": -8,
+     "disciplina": 15,
+     "squadra": "San Pancrazio Luc",
+     "id": "sanpancrazioluc"
+    }
+   ],
+   "classifica_cu": 26,
+   "risultati": [
+    {
+     "giornata": 1,
+     "data": "2026-10-16",
+     "ora": "21:15",
+     "casa": "San Pancrazio Luc",
+     "ospite": "Arci Cerreto Guidi",
+     "gc": 2,
+     "go": 1,
+     "casa_id": "sanpancrazioluc",
+     "ospite_id": "arcicerretoguidi"
+    },
+    {
+     "giornata": 1,
+     "data": "2026-10-16",
+     "ora": "21:30",
+     "casa": "Ortimino",
+     "ospite": "Piaggione Villanova",
+     "gc": 1,
+     "go": 1,
+     "casa_id": "ortimino",
+     "ospite_id": "piaggionevillanova"
+    },
+    {
+     "giornata": 1,
+     "data": "2026-10-17",
+     "ora": "15:00",
+     "casa": "Corniola Calcio",
+     "ospite": "Lamporecchio Calcio",
+     "gc": 1,
+     "go": 1,
+     "casa_id": "corniolacalcio",
+     "ospite_id": "lamporecchiocalcio"
+    },
+    {
+     "giornata": 1,
+     "data": "2026-10-17",
+     "ora": "15:00",
+     "casa": "Brusciana 1964",
+     "ospite": "Polisportiva Certaldo",
+     "gc": 1,
+     "go": 2,
+     "casa_id": "brusciana1964",
+     "ospite_id": "polisportivacertaldo"
+    },
+    {
+     "giornata": 2,
+     "data": "2026-10-23",
+     "ora": "21:00",
+     "casa": "Polisportiva Certaldo",
+     "ospite": "Piaggione Villanova",
+     "gc": 2,
+     "go": 4,
+     "casa_id": "polisportivacertaldo",
+     "ospite_id": "piaggionevillanova"
+    },
+    {
+     "giornata": 2,
+     "data": "2026-10-24",
+     "ora": "15:00",
+     "casa": "San Quirico",
+     "ospite": "Arci Cerreto Guidi",
+     "gc": 3,
+     "go": 1,
+     "casa_id": "sanquirico",
+     "ospite_id": "arcicerretoguidi"
+    },
+    {
+     "giornata": 2,
+     "data": "2026-10-25",
+     "ora": "10:30",
+     "casa": "Brusciana 1964",
+     "ospite": "Corniola Calcio",
+     "gc": 1,
+     "go": 2,
+     "casa_id": "brusciana1964",
+     "ospite_id": "corniolacalcio"
+    },
+    {
+     "giornata": 2,
+     "data": "2026-10-26",
+     "ora": "21:15",
+     "casa": "Monterappoli",
+     "ospite": "Ortimino",
+     "gc": 0,
+     "go": 2,
+     "casa_id": "monterappoli",
+     "ospite_id": "ortimino"
+    },
+    {
+     "giornata": 2,
+     "data": "2026-10-26",
+     "ora": "21:30",
+     "casa": "Lamporecchio Calcio",
+     "ospite": "San Pancrazio Luc",
+     "gc": 2,
+     "go": 1,
+     "casa_id": "lamporecchiocalcio",
+     "ospite_id": "sanpancrazioluc"
+    },
+    {
+     "giornata": 3,
+     "data": "2026-10-30",
+     "ora": "21:15",
+     "casa": "San Pancrazio Luc",
+     "ospite": "Corniola Calcio",
+     "gc": 0,
+     "go": 4,
+     "casa_id": "sanpancrazioluc",
+     "ospite_id": "corniolacalcio"
+    },
+    {
+     "giornata": 3,
+     "data": "2026-10-31",
+     "ora": "14:30",
+     "casa": "San Quirico",
+     "ospite": "Lamporecchio Calcio",
+     "gc": 1,
+     "go": 2,
+     "casa_id": "sanquirico",
+     "ospite_id": "lamporecchiocalcio"
+    },
+    {
+     "giornata": 3,
+     "data": "2026-10-31",
+     "ora": "14:30",
+     "casa": "Monterappoli",
+     "ospite": "Polisportiva Certaldo",
+     "gc": 2,
+     "go": 1,
+     "casa_id": "monterappoli",
+     "ospite_id": "polisportivacertaldo"
+    },
+    {
+     "giornata": 3,
+     "data": "2026-10-31",
+     "ora": "14:30",
+     "casa": "Arci Cerreto Guidi",
+     "ospite": "Ortimino",
+     "gc": 2,
+     "go": 3,
+     "casa_id": "arcicerretoguidi",
+     "ospite_id": "ortimino"
+    },
+    {
+     "giornata": 3,
+     "data": "2026-11-02",
+     "ora": "21:30",
+     "casa": "Piaggione Villanova",
+     "ospite": "Brusciana 1964",
+     "gc": 1,
+     "go": 1,
+     "casa_id": "piaggionevillanova",
+     "ospite_id": "brusciana1964"
+    },
+    {
+     "giornata": 4,
+     "data": "2026-11-06",
+     "ora": "21:15",
+     "casa": "Corniola Calcio",
+     "ospite": "Piaggione Villanova",
+     "gc": 1,
+     "go": 0,
+     "casa_id": "corniolacalcio",
+     "ospite_id": "piaggionevillanova"
+    },
+    {
+     "giornata": 4,
+     "data": "2026-11-06",
+     "ora": "21:15",
+     "casa": "Polisportiva Certaldo",
+     "ospite": "Arci Cerreto Guidi",
+     "gc": 1,
+     "go": 1,
+     "casa_id": "polisportivacertaldo",
+     "ospite_id": "arcicerretoguidi"
+    },
+    {
+     "giornata": 4,
+     "data": "2026-11-09",
+     "ora": "21:15",
+     "casa": "San Pancrazio Luc",
+     "ospite": "San Quirico",
+     "gc": 0,
+     "go": 1,
+     "casa_id": "sanpancrazioluc",
+     "ospite_id": "sanquirico"
+    },
+    {
+     "giornata": 4,
+     "data": "2026-11-09",
+     "ora": "21:30",
+     "casa": "Brusciana 1964",
+     "ospite": "Monterappoli",
+     "gc": 3,
+     "go": 2,
+     "casa_id": "brusciana1964",
+     "ospite_id": "monterappoli"
+    },
+    {
+     "giornata": 4,
+     "data": "2026-11-09",
+     "ora": "21:30",
+     "casa": "Lamporecchio Calcio",
+     "ospite": "Ortimino",
+     "gc": 0,
+     "go": 0,
+     "casa_id": "lamporecchiocalcio",
+     "ospite_id": "ortimino"
+    },
+    {
+     "giornata": 5,
+     "data": "2026-11-13",
+     "ora": "21:15",
+     "casa": "Monterappoli",
+     "ospite": "Piaggione Villanova",
+     "gc": 2,
+     "go": 4,
+     "casa_id": "monterappoli",
+     "ospite_id": "piaggionevillanova"
+    },
+    {
+     "giornata": 5,
+     "data": "2026-11-13",
+     "ora": "21:30",
+     "casa": "Ortimino",
+     "ospite": "San Pancrazio Luc",
+     "gc": 2,
+     "go": 2,
+     "casa_id": "ortimino",
+     "ospite_id": "sanpancrazioluc"
+    },
+    {
+     "giornata": 5,
+     "data": "2026-11-14",
+     "ora": "15:00",
+     "casa": "San Quirico",
+     "ospite": "Corniola Calcio",
+     "gc": 1,
+     "go": 1,
+     "casa_id": "sanquirico",
+     "ospite_id": "corniolacalcio"
+    },
+    {
+     "giornata": 5,
+     "data": "2026-11-16",
+     "ora": "21:00",
+     "casa": "Arci Cerreto Guidi",
+     "ospite": "Brusciana 1964",
+     "gc": 3,
+     "go": 0,
+     "casa_id": "arcicerretoguidi",
+     "ospite_id": "brusciana1964"
+    },
+    {
+     "giornata": 5,
+     "data": "2026-11-16",
+     "ora": "21:30",
+     "casa": "Lamporecchio Calcio",
+     "ospite": "Polisportiva Certaldo",
+     "gc": 1,
+     "go": 3,
+     "casa_id": "lamporecchiocalcio",
+     "ospite_id": "polisportivacertaldo"
+    },
+    {
+     "giornata": 6,
+     "data": "2026-11-20",
+     "ora": "21:15",
+     "casa": "Polisportiva Certaldo",
+     "ospite": "San Pancrazio Luc",
+     "gc": 4,
+     "go": 1,
+     "casa_id": "polisportivacertaldo",
+     "ospite_id": "sanpancrazioluc"
+    },
+    {
+     "giornata": 6,
+     "data": "2026-11-20",
+     "ora": "21:30",
+     "casa": "Brusciana 1964",
+     "ospite": "Lamporecchio Calcio",
+     "gc": 2,
+     "go": 3,
+     "casa_id": "brusciana1964",
+     "ospite_id": "lamporecchiocalcio"
+    },
+    {
+     "giornata": 6,
+     "data": "2026-11-21",
+     "ora": "15:00",
+     "casa": "San Quirico",
+     "ospite": "Ortimino",
+     "gc": 0,
+     "go": 0,
+     "casa_id": "sanquirico",
+     "ospite_id": "ortimino"
+    },
+    {
+     "giornata": 6,
+     "data": "2026-11-23",
+     "ora": "21:15",
+     "casa": "Corniola Calcio",
+     "ospite": "Monterappoli",
+     "gc": 4,
+     "go": 0,
+     "casa_id": "corniolacalcio",
+     "ospite_id": "monterappoli"
+    },
+    {
+     "giornata": 6,
+     "data": "2026-11-23",
+     "ora": "21:30",
+     "casa": "Piaggione Villanova",
+     "ospite": "Arci Cerreto Guidi",
+     "gc": 0,
+     "go": 5,
+     "casa_id": "piaggionevillanova",
+     "ospite_id": "arcicerretoguidi"
+    },
+    {
+     "giornata": 7,
+     "data": "2026-11-27",
+     "ora": "21:00",
+     "casa": "Arci Cerreto Guidi",
+     "ospite": "Monterappoli",
+     "gc": 1,
+     "go": 3,
+     "casa_id": "arcicerretoguidi",
+     "ospite_id": "monterappoli"
+    },
+    {
+     "giornata": 7,
+     "data": "2026-11-27",
+     "ora": "21:15",
+     "casa": "Corniola Calcio",
+     "ospite": "Ortimino",
+     "gc": 1,
+     "go": 0,
+     "casa_id": "corniolacalcio",
+     "ospite_id": "ortimino"
+    },
+    {
+     "giornata": 7,
+     "data": "2026-11-27",
+     "ora": "21:15",
+     "casa": "Polisportiva Certaldo",
+     "ospite": "San Quirico",
+     "gc": 1,
+     "go": 0,
+     "casa_id": "polisportivacertaldo",
+     "ospite_id": "sanquirico"
+    },
+    {
+     "giornata": 7,
+     "data": "2026-11-30",
+     "ora": "21:15",
+     "casa": "San Pancrazio Luc",
+     "ospite": "Brusciana 1964",
+     "gc": 2,
+     "go": 2,
+     "casa_id": "sanpancrazioluc",
+     "ospite_id": "brusciana1964"
+    },
+    {
+     "giornata": 7,
+     "data": "2026-11-30",
+     "ora": "21:30",
+     "casa": "Lamporecchio Calcio",
+     "ospite": "Piaggione Villanova",
+     "gc": 1,
+     "go": 1,
+     "casa_id": "lamporecchiocalcio",
+     "ospite_id": "piaggionevillanova"
+    }
+   ],
+   "prossimi": []
+  },
+  "A": {
+   "nome": "Girone A",
+   "classifica": [
+    {
+     "pos": 1,
+     "punti": 6,
+     "giocate": 2,
+     "vinte": 2,
+     "pari": 0,
+     "perse": 0,
+     "gf": 9,
+     "gs": 0,
+     "dr": 9,
+     "disciplina": 22,
+     "squadra": "Malmantile United",
+     "id": "malmantileunited"
+    },
+    {
+     "pos": 2,
+     "punti": 3,
+     "giocate": 2,
+     "vinte": 1,
+     "pari": 0,
+     "perse": 1,
+     "gf": 3,
+     "gs": 5,
+     "dr": -2,
+     "disciplina": 2,
+     "squadra": "Atletico Team",
+     "id": "atleticoteam"
+    },
+    {
+     "pos": 3,
+     "punti": 0,
+     "giocate": 2,
+     "vinte": 0,
+     "pari": 0,
+     "perse": 2,
+     "gf": 0,
+     "gs": 7,
+     "dr": -7,
+     "disciplina": 10,
+     "squadra": "Lamporecchio Calcio",
+     "id": "lamporecchiocalcio"
+    }
+   ],
+   "classifica_cu": 10,
+   "risultati": [
+    {
+     "giornata": 1,
+     "data": "2026-09-18",
+     "ora": "21:15",
+     "casa": "Atletico Team",
+     "ospite": "Lamporecchio Calcio",
+     "gc": 3,
+     "go": 0,
+     "casa_id": "atleticoteam",
+     "ospite_id": "lamporecchiocalcio"
+    },
+    {
+     "giornata": 2,
+     "data": "2026-09-28",
+     "ora": "21:30",
+     "casa": "Lamporecchio Calcio",
+     "ospite": "Malmantile United",
+     "gc": 0,
+     "go": 4,
+     "casa_id": "lamporecchiocalcio",
+     "ospite_id": "malmantileunited"
+    },
+    {
+     "giornata": 3,
+     "data": "2026-10-05",
+     "ora": "21:30",
+     "casa": "Malmantile United",
+     "ospite": "Atletico Team",
+     "gc": 5,
+     "go": 0,
+     "casa_id": "malmantileunited",
+     "ospite_id": "atleticoteam"
+    }
+   ],
+   "prossimi": []
+  },
+  "B": {
+   "nome": "Girone B",
+   "classifica": [
+    {
+     "pos": 1,
+     "punti": 3,
+     "giocate": 1,
+     "vinte": 1,
+     "pari": 0,
+     "perse": 0,
+     "gf": 3,
+     "gs": 0,
+     "dr": 3,
+     "disciplina": 2,
+     "squadra": "Vinci Calcio",
+     "id": "vincicalcio"
+    },
+    {
+     "pos": 2,
+     "punti": 3,
+     "giocate": 2,
+     "vinte": 1,
+     "pari": 0,
+     "perse": 1,
+     "gf": 2,
+     "gs": 3,
+     "dr": -1,
+     "disciplina": 3,
+     "squadra": "Sporting Cerbaia",
+     "id": "sportingcerbaia"
+    },
+    {
+     "pos": 3,
+     "punti": 0,
+     "giocate": 1,
+     "vinte": 0,
+     "pari": 0,
+     "perse": 1,
+     "gf": 0,
+     "gs": 2,
+     "dr": -2,
+     "disciplina": 3,
+     "squadra": "Spicchiese",
+     "id": "spicchiese"
+    }
+   ],
+   "classifica_cu": 8,
+   "risultati": [
+    {
+     "giornata": 1,
+     "data": "2026-09-19",
+     "ora": "15:00",
+     "casa": "Spicchiese",
+     "ospite": "Sporting Cerbaia",
+     "gc": 0,
+     "go": 2,
+     "casa_id": "spicchiese",
+     "ospite_id": "sportingcerbaia"
+    },
+    {
+     "giornata": 2,
+     "data": "2026-09-28",
+     "ora": "21:30",
+     "casa": "Sporting Cerbaia",
+     "ospite": "Vinci Calcio",
+     "gc": 0,
+     "go": 3,
+     "casa_id": "sportingcerbaia",
+     "ospite_id": "vincicalcio"
+    },
+    {
+     "giornata": 3,
+     "data": "2026-10-02",
+     "ora": "21:15",
+     "casa": "Vinci Calcio",
+     "ospite": "Spicchiese",
+     "gc": 3,
+     "go": 1,
+     "casa_id": "vincicalcio",
+     "ospite_id": "spicchiese"
+    }
+   ],
+   "prossimi": []
+  },
+  "C": {
+   "nome": "Girone C",
+   "classifica": [
+    {
+     "pos": 1,
+     "punti": 4,
+     "giocate": 2,
+     "vinte": 1,
+     "pari": 1,
+     "perse": 0,
+     "gf": 4,
+     "gs": 1,
+     "dr": 3,
+     "disciplina": 6,
+     "squadra": "San Pancrazio Luc",
+     "id": "sanpancrazioluc"
+    },
+    {
+     "pos": 2,
+     "punti": 2,
+     "giocate": 2,
+     "vinte": 0,
+     "pari": 2,
+     "perse": 0,
+     "gf": 2,
+     "gs": 2,
+     "dr": 0,
+     "disciplina": 3,
+     "squadra": "San Quirico",
+     "id": "sanquirico"
+    },
+    {
+     "pos": 3,
+     "punti": 1,
+     "giocate": 2,
+     "vinte": 0,
+     "pari": 1,
+     "perse": 1,
+     "gf": 1,
+     "gs": 4,
+     "dr": -3,
+     "disciplina": 2,
+     "squadra": "Polisportiva Certaldo",
+     "id": "polisportivacertaldo"
+    }
+   ],
+   "classifica_cu": 10,
+   "risultati": [
+    {
+     "giornata": 1,
+     "data": "2026-09-18",
+     "ora": "21:15",
+     "casa": "San Pancrazio Luc",
+     "ospite": "Polisportiva Certaldo",
+     "gc": 3,
+     "go": 0,
+     "casa_id": "sanpancrazioluc",
+     "ospite_id": "polisportivacertaldo"
+    }
+   ],
+   "prossimi": []
+  },
+  "D": {
+   "nome": "Girone D",
+   "classifica": [
+    {
+     "pos": 1,
+     "punti": 6,
+     "giocate": 2,
+     "vinte": 2,
+     "pari": 0,
+     "perse": 0,
+     "gf": 6,
+     "gs": 0,
+     "dr": 6,
+     "disciplina": 1,
+     "squadra": "Montaione",
+     "id": "montaione"
+    },
+    {
+     "pos": 2,
+     "punti": 3,
+     "giocate": 2,
+     "vinte": 1,
+     "pari": 0,
+     "perse": 1,
+     "gf": 2,
+     "gs": 5,
+     "dr": -3,
+     "disciplina": 1,
+     "squadra": "Monterappoli",
+     "id": "monterappoli"
+    },
+    {
+     "pos": 3,
+     "punti": 0,
+     "giocate": 2,
+     "vinte": 0,
+     "pari": 0,
+     "perse": 2,
+     "gf": 1,
+     "gs": 4,
+     "dr": -3,
+     "disciplina": 0,
+     "squadra": "I Giglio",
+     "id": "igiglio"
+    }
+   ],
+   "classifica_cu": 10,
+   "risultati": [
+    {
+     "giornata": 1,
+     "data": "2026-09-18",
+     "ora": "21:00",
+     "casa": "I Giglio",
+     "ospite": "Montaione",
+     "gc": 0,
+     "go": 2,
+     "casa_id": "igiglio",
+     "ospite_id": "montaione"
+    },
+    {
+     "giornata": 2,
+     "data": "2026-09-26",
+     "ora": "15:00",
+     "casa": "Monterappoli",
+     "ospite": "I Giglio",
+     "gc": 2,
+     "go": 1,
+     "casa_id": "monterappoli",
+     "ospite_id": "igiglio"
+    },
+    {
+     "giornata": 3,
+     "data": "2026-10-02",
+     "ora": "21:15",
+     "casa": "Montaione",
+     "ospite": "Monterappoli",
+     "gc": 4,
+     "go": 0,
+     "casa_id": "montaione",
+     "ospite_id": "monterappoli"
+    }
+   ],
+   "prossimi": []
+  },
+  "E": {
+   "nome": "Girone E",
+   "classifica": [
+    {
+     "pos": 1,
+     "punti": 6,
+     "giocate": 2,
+     "vinte": 2,
+     "pari": 0,
+     "perse": 0,
+     "gf": 7,
+     "gs": 0,
+     "dr": 7,
+     "disciplina": 4,
+     "squadra": "Ortimino",
+     "id": "ortimino"
+    },
+    {
+     "pos": 2,
+     "punti": 1,
+     "giocate": 2,
+     "vinte": 0,
+     "pari": 1,
+     "perse": 1,
+     "gf": 0,
+     "gs": 2,
+     "dr": -2,
+     "disciplina": 4,
+     "squadra": "Piaggione Villanova",
+     "id": "piaggionevillanova"
+    },
+    {
+     "pos": 3,
+     "punti": 1,
+     "giocate": 2,
+     "vinte": 0,
+     "pari": 1,
+     "perse": 1,
+     "gf": 0,
+     "gs": 5,
+     "dr": -5,
+     "disciplina": 5,
+     "squadra": "Brusciana 1964",
+     "id": "brusciana1964"
+    }
+   ],
+   "classifica_cu": 10,
+   "risultati": [
+    {
+     "giornata": 1,
+     "data": "2026-09-21",
+     "ora": "21:30",
+     "casa": "Piaggione Villanova",
+     "ospite": "Brusciana 1964",
+     "gc": 0,
+     "go": 0,
+     "casa_id": "piaggionevillanova",
+     "ospite_id": "brusciana1964"
+    },
+    {
+     "giornata": 2,
+     "data": "2026-09-26",
+     "ora": "14:30",
+     "casa": "Brusciana 1964",
+     "ospite": "Ortimino",
+     "gc": 0,
+     "go": 5,
+     "casa_id": "brusciana1964",
+     "ospite_id": "ortimino"
+    },
+    {
+     "giornata": 3,
+     "data": "2026-10-02",
+     "ora": "21:30",
+     "casa": "Ortimino",
+     "ospite": "Piaggione Villanova",
+     "gc": 2,
+     "go": 0,
+     "casa_id": "ortimino",
+     "ospite_id": "piaggionevillanova"
+    }
+   ],
+   "prossimi": []
+  },
+  "F": {
+   "nome": "Girone F",
+   "classifica": [
+    {
+     "pos": 1,
+     "punti": 4,
+     "giocate": 2,
+     "vinte": 1,
+     "pari": 1,
+     "perse": 0,
+     "gf": 5,
+     "gs": 2,
+     "dr": 3,
+     "disciplina": 4,
+     "squadra": "Corniola Calcio",
+     "id": "corniolacalcio"
+    },
+    {
+     "pos": 2,
+     "punti": 2,
+     "giocate": 2,
+     "vinte": 0,
+     "pari": 2,
+     "perse": 0,
+     "gf": 2,
+     "gs": 2,
+     "dr": 0,
+     "disciplina": 4,
+     "squadra": "Vico D'Elsa",
+     "id": "vicodelsa"
+    },
+    {
+     "pos": 3,
+     "punti": 1,
+     "giocate": 2,
+     "vinte": 0,
+     "pari": 1,
+     "perse": 1,
+     "gf": 0,
+     "gs": 3,
+     "dr": -3,
+     "disciplina": 9,
+     "squadra": "I Gambassi Vecchio",
+     "id": "igambassivecchio"
+    }
+   ],
+   "classifica_cu": 10,
+   "risultati": [
+    {
+     "giornata": 1,
+     "data": "2026-09-19",
+     "ora": "15:00",
+     "casa": "Corniola Calcio",
+     "ospite": "I Gambassi Vecchio",
+     "gc": 3,
+     "go": 0,
+     "casa_id": "corniolacalcio",
+     "ospite_id": "igambassivecchio"
+    },
+    {
+     "giornata": 2,
+     "data": "2026-09-28",
+     "ora": "21:00",
+     "casa": "I Gambassi Vecchio",
+     "ospite": "Vico D'Elsa",
+     "gc": 0,
+     "go": 0,
+     "casa_id": "igambassivecchio",
+     "ospite_id": "vicodelsa"
+    },
+    {
+     "giornata": 3,
+     "data": "2026-10-02",
+     "ora": "21:00",
+     "casa": "Vico D'Elsa",
+     "ospite": "Corniola Calcio",
+     "gc": 2,
+     "go": 2,
+     "casa_id": "vicodelsa",
+     "ospite_id": "corniolacalcio"
+    }
+   ],
+   "prossimi": []
+  },
+  "G": {
+   "nome": "Girone G",
+   "classifica": [],
+   "classifica_cu": null,
+   "risultati": [
+    {
+     "giornata": 1,
+     "data": "2026-09-19",
+     "ora": "14:30",
+     "casa": "YBPD United",
+     "ospite": "Arci San Casciano",
+     "gc": 1,
+     "go": 1,
+     "casa_id": "ybpdunited",
+     "ospite_id": "arcisancasciano"
+    },
+    {
+     "giornata": 3,
+     "data": "2026-10-03",
+     "ora": "15:00",
+     "casa": "Arci Cerreto Guidi",
+     "ospite": "YBPD United",
+     "gc": 2,
+     "go": 1,
+     "casa_id": "arcicerretoguidi",
+     "ospite_id": "ybpdunited"
+    }
+   ],
+   "prossimi": []
+  }
+ },
+ "squadre": {
+  "computergross": {
+   "nome": "Computer Gross",
+   "ufficiale": "COMPUTER GROSS",
+   "girone": "1A"
+  },
+  "ferruzza": {
+   "nome": "Ferruzza",
+   "ufficiale": "AC FERRUZZA",
+   "girone": "1A"
+  },
+  "casaculturalesmb": {
+   "nome": "Casa Culturale SMB",
+   "ufficiale": "CASA CULTURALE SMB",
+   "girone": "1A"
+  },
+  "montespertoli50025": {
+   "nome": "Montespertoli 50025",
+   "ufficiale": "MONTESPERTOLI 50025",
+   "girone": "1A"
+  },
+  "limitese": {
+   "nome": "Limitese",
+   "ufficiale": "ASD LIMITESE",
+   "girone": "1A"
+  },
+  "vitolinicalcio": {
+   "nome": "Vitolini Calcio",
+   "ufficiale": "VITOLINI CALCIO ASD",
+   "girone": "1A"
+  },
+  "gavenacalcio1972": {
+   "nome": "Gavena Calcio 1972",
+   "ufficiale": "ASD GAVENA CALCIO 1972",
+   "girone": "1A"
+  },
+  "castelnuovodelsa": {
+   "nome": "Castelnuovo D'Elsa",
+   "ufficiale": "ASD CASTELNUOVO D ELSA",
+   "girone": "1A"
+  },
+  "martignana": {
+   "nome": "Martignana",
+   "ufficiale": "ASD MARTIGNANA",
+   "girone": "1A"
+  },
+  "fibbiana": {
+   "nome": "Fibbiana",
+   "ufficiale": "POL. FIBBIANA ASD",
+   "girone": "1A"
+  },
+  "realisola": {
+   "nome": "Real Isola",
+   "ufficiale": "ASD REAL ISOLA",
+   "girone": "1A"
+  },
+  "scaleselascala": {
+   "nome": "Scalese-La Scala",
+   "ufficiale": "US SCALESE-LA SCALA",
+   "girone": "1A"
+  },
+  "lecerbaie": {
+   "nome": "Le Cerbaie",
+   "ufficiale": "ACD LE CERBAIE",
+   "girone": "1A"
+  },
+  "unionevaldelsa": {
+   "nome": "Unione Valdelsa",
+   "ufficiale": "UNIONE VALDELSA",
+   "girone": "1A"
+  },
+  "4moriempoli": {
+   "nome": "4 Mori Empoli",
+   "ufficiale": "4 MORI EMPOLI",
+   "girone": "2A"
+  },
+  "boccacciocalcio": {
+   "nome": "Boccaccio Calcio",
+   "ufficiale": "GS BOCCACCIO CALCIO ASD",
+   "girone": "2A"
+  },
+  "pizzeriamaronigssciano": {
+   "nome": "Pizzeria Maroni GS Sciano",
+   "ufficiale": "PIZZERIA MARONI GS SCIANO",
+   "girone": "2A"
+  },
+  "sovigliana": {
+   "nome": "Sovigliana",
+   "ufficiale": "ASD SOVIGLIANA",
+   "girone": "2A"
+  },
+  "casotticalcio": {
+   "nome": "Casotti Calcio",
+   "ufficiale": "CASOTTI CALCIO",
+   "girone": "2A"
+  },
+  "lebotteghe": {
+   "nome": "Le Botteghe",
+   "ufficiale": "ASD LE BOTTEGHE",
+   "girone": "2A"
+  },
+  "usaptoscanalamiere": {
+   "nome": "Usap Toscana Lamiere",
+   "ufficiale": "USAP TOSCANA LAMIERE",
+   "girone": "2A"
+  },
+  "laserra": {
+   "nome": "La Serra",
+   "ufficiale": "ASD LA SERRA",
+   "girone": "2A"
+  },
+  "sangimignano": {
+   "nome": "San Gimignano",
+   "ufficiale": "APD SAN GIMIGNANO",
+   "girone": "2A"
+  },
+  "massarella1974": {
+   "nome": "Massarella 1974",
+   "ufficiale": "POL. MASSARELLA 1974",
+   "girone": "2A"
+  },
+  "valdorme": {
+   "nome": "Valdorme",
+   "ufficiale": "US VALDORME",
+   "girone": "2A"
+  },
+  "virtustavarnelle": {
+   "nome": "Virtus Tavarnelle",
+   "ufficiale": "VIRTUS TAVARNELLE ASD",
+   "girone": "2A"
+  },
+  "molinese": {
+   "nome": "Molinese",
+   "ufficiale": "ASD MOLINESE",
+   "girone": "2A"
+  },
+  "malmantileunited": {
+   "nome": "Malmantile United",
+   "ufficiale": "MALMANTILE UNITED",
+   "girone": "A"
+  },
+  "montaione": {
+   "nome": "Montaione",
+   "ufficiale": "MONTAIONE FC",
+   "girone": "D"
+  },
+  "vincicalcio": {
+   "nome": "Vinci Calcio",
+   "ufficiale": "ASD VINCI CALCIO",
+   "girone": "B"
+  },
+  "vicodelsa": {
+   "nome": "Vico D'Elsa",
+   "ufficiale": "GS VICO D ELSA ASD",
+   "girone": "F"
+  },
+  "igambassivecchio": {
+   "nome": "I Gambassi Vecchio",
+   "ufficiale": "I GAMBASSI VECCHIO",
+   "girone": "F"
+  },
+  "spicchiese": {
+   "nome": "Spicchiese",
+   "ufficiale": "ASD US SPICCHIESE",
+   "girone": "B"
+  },
+  "igiglio": {
+   "nome": "I Giglio",
+   "ufficiale": "I GIGLIO",
+   "girone": "D"
+  },
+  "sportingcerbaia": {
+   "nome": "Sporting Cerbaia",
+   "ufficiale": "SPORTING CERBAIA",
+   "girone": "B"
+  },
+  "ybpdunited": {
+   "nome": "YBPD United",
+   "ufficiale": "YBPD UNITED",
+   "girone": "3A"
+  },
+  "arcisancasciano": {
+   "nome": "Arci San Casciano",
+   "ufficiale": "ARCI SAN CASCIANO",
+   "girone": "3A"
+  },
+  "atleticoteam": {
+   "nome": "Atletico Team",
+   "ufficiale": "ASD ATLETICO TEAM",
+   "girone": "A"
+  },
+  "corniolacalcio": {
+   "nome": "Corniola Calcio",
+   "ufficiale": "CORNIOLA CALCIO",
+   "girone": "F"
+  },
+  "polisportivacertaldo": {
+   "nome": "Polisportiva Certaldo",
+   "ufficiale": "POLISPORTIVA CERTALDO",
+   "girone": "C"
+  },
+  "lamporecchiocalcio": {
+   "nome": "Lamporecchio Calcio",
+   "ufficiale": "LAMPORECCHIO CALCIO",
+   "girone": "A"
+  },
+  "sanquirico": {
+   "nome": "San Quirico",
+   "ufficiale": "ASD SAN QUIRICO",
+   "girone": "C"
+  },
+  "ortimino": {
+   "nome": "Ortimino",
+   "ufficiale": "ASD GS ORTIMINO",
+   "girone": "E"
+  },
+  "piaggionevillanova": {
+   "nome": "Piaggione Villanova",
+   "ufficiale": "PIAGGIONE VILLANOVA",
+   "girone": "E"
+  },
+  "arcicerretoguidi": {
+   "nome": "Arci Cerreto Guidi",
+   "ufficiale": "ASD ARCI CERRETO GUIDI",
+   "girone": "3B"
+  },
+  "monterappoli": {
+   "nome": "Monterappoli",
+   "ufficiale": "F.C. MONTERAPPOLI",
+   "girone": "D"
+  },
+  "brusciana1964": {
+   "nome": "Brusciana 1964",
+   "ufficiale": "POL. BRUSCIANA 1964",
+   "girone": "E"
+  },
+  "sanpancrazioluc": {
+   "nome": "San Pancrazio Luc",
+   "ufficiale": "ASD SAN PANCRAZIO LUC",
+   "girone": "C"
+  }
+ }
+}

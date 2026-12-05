@@ -1,0 +1,138 @@
+{
+ "numero": 2,
+ "data": "2026-09-02",
+ "gironi": {
+  "2A": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "gol_tornano": null
+  },
+  "2": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [
+    {
+     "giornata": null,
+     "data": "2026-09-11",
+     "ora": "21:30",
+     "campo": "I Ini",
+     "casa": "AC FERRUZZA",
+     "ospite": "ASD GS SCIANO PIZZERIA MARONI"
+    },
+    {
+     "giornata": null,
+     "data": "2026-09-02",
+     "ora": "20:00",
+     "campo": "Baccaiano",
+     "casa": "MONTESPERTOLI",
+     "ospite": "CERBAIA CALCIO"
+    },
+    {
+     "giornata": null,
+     "data": "2026-09-02",
+     "ora": "20:45",
+     "campo": "Comunale Vitolini",
+     "casa": "ASD VITOLINI CALCIO",
+     "ospite": "POL. BRUSCIANA"
+    },
+    {
+     "giornata": null,
+     "data": "2026-09-04",
+     "ora": "21:00",
+     "campo": "Massarella",
+     "casa": "POL. MASSARELLA ASD",
+     "ospite": "POL. CORNIOLA ASD"
+    },
+    {
+     "giornata": null,
+     "data": "2026-09-04",
+     "ora": "21:15",
+     "campo": "Sintetico S.Maria",
+     "casa": "COMPUTER GROSS ASD",
+     "ospite": "CASA CULTURALE SMB"
+    },
+    {
+     "giornata": null,
+     "data": "2026-09-04",
+     "ora": "21:15",
+     "campo": "Comunale Vinci",
+     "casa": "VINCI",
+     "ospite": "US SCALESE-LA SCALA ASD"
+    },
+    {
+     "giornata": null,
+     "data": "2026-09-04",
+     "ora": "21:30",
+     "campo": "Fontanella",
+     "casa": "UNIONE VALDELSA",
+     "ospite": "GS BOCCACCIO CALCIO"
+    },
+    {
+     "giornata": null,
+     "data": "2026-09-05",
+     "ora": "15:00",
+     "campo": "Comunale Vitolini",
+     "casa": "ASD VITOLINI CALCIO",
+     "ospite": "ASD US SPICCHIESE"
+    },
+    {
+     "giornata": null,
+     "data": "2026-09-05",
+     "ora": "16:00",
+     "campo": "Comunale La Rotta",
+     "casa": "ASD LA SERRA",
+     "ospite": "LA ROTTA"
+    },
+    {
+     "giornata": null,
+     "data": "2026-09-05",
+     "ora": "17:45",
+     "campo": "Gargozzi",
+     "casa": "SAN MINIATO BASSO",
+     "ospite": "CASALE FATTORIA"
+    },
+    {
+     "giornata": null,
+     "data": "2026-09-08",
+     "ora": "21:15",
+     "campo": "San Donato",
+     "casa": "ASD REAL ISOLA",
+     "ospite": "US VALDORME"
+    },
+    {
+     "giornata": null,
+     "data": "2026-09-08",
+     "ora": "21:15",
+     "campo": "Montelupo Graziani",
+     "casa": "MALMANTILE UNITED",
+     "ospite": "POL. BRUSCIANA"
+    },
+    {
+     "giornata": null,
+     "data": "2026-09-09",
+     "ora": "20:45",
+     "campo": "Comunale Vitolini",
+     "casa": "ASD VITOLINI CALCIO",
+     "ospite": "MONTESPERTOLI 50025"
+    },
+    {
+     "giornata": null,
+     "data": "2026-09-09",
+     "ora": "21:00",
+     "campo": "La Serra",
+     "casa": "ASD LA SERRA",
+     "ospite": "PANNOCCHIA"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "1": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "gol_tornano": null
+  }
+ },
+ "url": "https://www.uisp.it/empoli/aree/calcio/files/C.U.%20N%C2%B0%202%20DEL%2002-09-2026.pdf"
+}

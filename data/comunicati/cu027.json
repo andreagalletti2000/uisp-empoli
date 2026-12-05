@@ -1,0 +1,317 @@
+{
+ "numero": 27,
+ "data": "2026-12-04",
+ "gironi": {
+  "1A": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-12-04",
+     "ora": "21:15",
+     "chiave": "CILCASTELNUOVODELSAASDCASTELNUOVODELSAASDGAVENACALCIO1972LIPPISIMONE"
+    },
+    {
+     "data": "2026-12-04",
+     "ora": "21:30",
+     "chiave": "E11RNASDLIMITESEASDMARTIGNANACANNIZZAROFEDERICO"
+    },
+    {
+     "data": "2026-12-04",
+     "ora": "21:30",
+     "chiave": "11SINTETICOSTADIOCASACULTURALESMBCOMPUTERGROSSDISISTOANGELO"
+    },
+    {
+     "data": "2026-12-05",
+     "ora": "14:30",
+     "chiave": "C11COMUNALETURBONEPOLFIBBIANAASDACFERRUZZACOCCHINIFEDERICO"
+    },
+    {
+     "data": "2026-12-05",
+     "ora": "15:30",
+     "chiave": "C11LASCALAUSSCALESELASCALAVITOLINICALCIOASDRINALDICLAUDIO"
+    },
+    {
+     "data": "2026-12-07",
+     "ora": "21:15",
+     "chiave": "C11SINTETICOSANDONATOASDREALISOLAMONTESPERTOLI50025FIASCHISIMONE"
+    },
+    {
+     "data": "2026-12-07",
+     "ora": "21:30",
+     "chiave": "C11STABBIAACDLECERBAIEUNIONEVALDELSAILIESERGIUDANIEL"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "2A": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-12-04",
+     "ora": "21:00",
+     "chiave": "CIISINTETICOGAMBASSIGSBOCCACCIOCALCIOASDCASOTTICALCIOMORELLIANDREA"
+    },
+    {
+     "data": "2026-12-05",
+     "ora": "14:15",
+     "chiave": "C11MASSARELLAPOLMASSARELLA1974PIZZERIAMARONIGSSCIANOCAPARRINIANDREA"
+    },
+    {
+     "data": "2026-12-05",
+     "ora": "14:30",
+     "chiave": "11COMUNALELEONARDOVIRTUSTAVARNELLEASDASDMOLINESEMANNOZZILANZIO"
+    },
+    {
+     "data": "2026-12-05",
+     "ora": "14:30",
+     "chiave": "C11LASERRAASDLASERRAUSVALDORMEILIESERGIUDANIEL"
+    },
+    {
+     "data": "2026-12-05",
+     "ora": "14:30",
+     "chiave": "C11STAGGIAUSAPTOSCANALAMIEREASDSOVIGLIANASEMERAROFRANCESCO"
+    },
+    {
+     "data": "2026-12-07",
+     "ora": "21:15",
+     "chiave": "C11POZZALE4MORIEMPOLIAPDSANGIMIGNANOGIYZELISOKOL"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "3A": {
+   "risultati": [],
+   "classifica": [
+    {
+     "pos": 1,
+     "squadra": "MALMANTILE UNITED",
+     "punti": 18,
+     "giocate": 8,
+     "vinte": 6,
+     "pari": 0,
+     "perse": 2,
+     "gf": 13,
+     "gs": 9,
+     "dr": 4,
+     "disciplina": 35,
+     "verificata": true
+    },
+    {
+     "pos": 2,
+     "squadra": "MONTAIONE FC",
+     "punti": 17,
+     "giocate": 7,
+     "vinte": 5,
+     "pari": 2,
+     "perse": 0,
+     "gf": 15,
+     "gs": 7,
+     "dr": 8,
+     "disciplina": 61,
+     "verificata": true
+    },
+    {
+     "pos": 3,
+     "squadra": "ASD VINCI CALCIO",
+     "punti": 13,
+     "giocate": 7,
+     "vinte": 4,
+     "pari": 1,
+     "perse": 2,
+     "gf": 11,
+     "gs": 8,
+     "dr": 3,
+     "disciplina": 14,
+     "verificata": true
+    },
+    {
+     "pos": 4,
+     "squadra": "GS VICO D ELSA ASD",
+     "punti": 13,
+     "giocate": 7,
+     "vinte": 4,
+     "pari": 1,
+     "perse": 2,
+     "gf": 13,
+     "gs": 9,
+     "dr": 4,
+     "disciplina": 18,
+     "verificata": true
+    },
+    {
+     "pos": 5,
+     "squadra": "I GAMBASSI VECCHIO",
+     "punti": 12,
+     "giocate": 7,
+     "vinte": 4,
+     "pari": 0,
+     "perse": 3,
+     "gf": 16,
+     "gs": 10,
+     "dr": 6,
+     "disciplina": 30,
+     "verificata": true
+    },
+    {
+     "pos": 6,
+     "squadra": "ASD US SPICCHIESE",
+     "punti": 11,
+     "giocate": 8,
+     "vinte": 3,
+     "pari": 2,
+     "perse": 3,
+     "gf": 15,
+     "gs": 14,
+     "dr": 1,
+     "disciplina": 25,
+     "verificata": true
+    },
+    {
+     "pos": 7,
+     "squadra": "I GIGLIO",
+     "punti": 10,
+     "giocate": 7,
+     "vinte": 3,
+     "pari": 1,
+     "perse": 3,
+     "gf": 14,
+     "gs": 19,
+     "dr": -5,
+     "disciplina": 18,
+     "verificata": true
+    },
+    {
+     "pos": 8,
+     "squadra": "SPORTING CERBAIA",
+     "punti": 8,
+     "giocate": 7,
+     "vinte": 2,
+     "pari": 2,
+     "perse": 3,
+     "gf": 13,
+     "gs": 16,
+     "dr": -3,
+     "disciplina": 29,
+     "verificata": true
+    },
+    {
+     "pos": 9,
+     "squadra": "YBPD UNITED",
+     "punti": 8,
+     "giocate": 8,
+     "vinte": 2,
+     "pari": 2,
+     "perse": 4,
+     "gf": 8,
+     "gs": 9,
+     "dr": -1,
+     "disciplina": 18,
+     "verificata": true
+    },
+    {
+     "pos": 10,
+     "squadra": "ARCI SAN CASCIANO",
+     "punti": 4,
+     "giocate": 7,
+     "vinte": 1,
+     "pari": 1,
+     "perse": 5,
+     "gf": 7,
+     "gs": 12,
+     "dr": -5,
+     "disciplina": 30,
+     "verificata": true
+    },
+    {
+     "pos": 11,
+     "squadra": "ASD ATLETICO TEAM",
+     "punti": 0,
+     "giocate": 7,
+     "vinte": 0,
+     "pari": 0,
+     "perse": 7,
+     "gf": 4,
+     "gs": 16,
+     "dr": -12,
+     "disciplina": 18,
+     "verificata": true
+    }
+   ],
+   "prossimi": [
+    {
+     "giornata": 9,
+     "data": "2026-12-04",
+     "ora": "21:15",
+     "campo": "Moninone",
+     "casa": "MONTAIONE FC",
+     "ospite": "ASD ATLETICO TEAM"
+    },
+    {
+     "giornata": 9,
+     "data": "2026-12-04",
+     "ora": "21:15",
+     "campo": "Comunale Vinci",
+     "casa": "ASD VINCI CALCIO",
+     "ospite": "YBPD UNITED"
+    },
+    {
+     "giornata": 9,
+     "data": "2026-12-04",
+     "ora": "21:30",
+     "campo": "An San",
+     "casa": "ARCI SAN CASCIANO",
+     "ospite": "GS VICO D ELSA ASD"
+    },
+    {
+     "giornata": 9,
+     "data": "2026-12-05",
+     "ora": "14:30",
+     "campo": "Sussidiario Petroio",
+     "casa": "ASD US SPICCHIESE",
+     "ospite": "I GIGLIO"
+    },
+    {
+     "giornata": 9,
+     "data": "2026-12-07",
+     "ora": "21:30",
+     "campo": "Campo Sintetico",
+     "casa": "SPORTING CERBAIA",
+     "ospite": "I GAMBASSI VECCHIO"
+    }
+   ],
+   "designazioni": [
+    {
+     "data": "2026-12-04",
+     "ora": "21:15",
+     "chiave": "S1CAMPOSINTETICOMONTAIONEFCASDATLETICOTEAMBONGIOVANNIALESSANDRO"
+    },
+    {
+     "data": "2026-12-04",
+     "ora": "21:15",
+     "chiave": "C11COMUNALEVINCIASDVINCICALCIOYBPDUNITEDBULLERIALESSIO"
+    },
+    {
+     "data": "2026-12-04",
+     "ora": "21:30",
+     "chiave": "CIARCISANCASCIANOGSVICODELSAASDMANNOZZILANZIO"
+    },
+    {
+     "data": "2026-12-05",
+     "ora": "14:30",
+     "chiave": "C11SUSSIDIARIOPETROIOASDUSSPICCHIESEIGIGLIONATALEMAURO"
+    },
+    {
+     "data": "2026-12-07",
+     "ora": "21:30",
+     "chiave": "11CAMPOSINTETICOSPORTINGCERBAIAIGAMBASSIVECCHIOFRANCIONIFABIO"
+    }
+   ],
+   "gol_tornano": true
+  }
+ },
+ "url": "https://www.uisp.it/empoli/aree/calcio/files/C.U.%20N%C2%B0%2027%20DEL%2004-12-2026.pdf"
+}

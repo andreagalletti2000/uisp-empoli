@@ -1,0 +1,154 @@
+{
+ "numero": 25,
+ "data": "2026-11-27",
+ "gironi": {
+  "1A": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-11-27",
+     "ora": "21:00",
+     "chiave": "CIISINTETICOSMARIACOMPUTERGROSSASDREALISOLACAPARRINIANDREA"
+    },
+    {
+     "data": "2026-11-27",
+     "ora": "21:15",
+     "chiave": "C11STABBIAASDGAVENACALCIO1972ACDLECERBAIEBONGIOVANNIALESSANDRO"
+    },
+    {
+     "data": "2026-11-28",
+     "ora": "14:30",
+     "chiave": "C11COMUNALETURBONEPOLFIBBIANAASDASDLIMITESEFIASCHISIMONE"
+    },
+    {
+     "data": "2026-11-28",
+     "ora": "14:30",
+     "chiave": "C11MASSARELLAACFERRUZZAUSSCALESELASCALADISISTOANGELO"
+    },
+    {
+     "data": "2026-11-30",
+     "ora": "21:15",
+     "chiave": "C11COMUNALEVITOLINIVITOLINICALCIOASDCASACULTURALESMBCOCCHINIFEDERICO"
+    },
+    {
+     "data": "2026-11-30",
+     "ora": "21:15",
+     "chiave": "11COMUNALESINTETICOASDMARTIGNANAASDCASTELNUOVODELSAMANNOZZILANZIO"
+    },
+    {
+     "data": "2026-11-30",
+     "ora": "21:30",
+     "chiave": "COMUNALESINTETICOMONTESPERTOLI50025UNIONEVALDELSACAPPELLIALESSIO"
+    },
+    {
+     "data": "2026-11-30",
+     "ora": "21:15",
+     "chiave": "CI11STABBIAASDGAVENACALCIO1972COMPUTERGROSSCOMITATOUISPPRATO"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "2A": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-11-27",
+     "ora": "21:00",
+     "chiave": "CISINTETICOGAMBASSIGSBOCCACCIOCALCIOASDPOLMASSARELLA1974ILIESERGIDANIEL"
+    },
+    {
+     "data": "2026-11-28",
+     "ora": "14:30",
+     "chiave": "C11SUSSIDIARIOPETROIOASDSOVIGLIANAVIRTUSTAVARNELLEASDNATALEMAURO"
+    },
+    {
+     "data": "2026-11-28",
+     "ora": "14:30",
+     "chiave": "C11LASERRAASDLASERRAAPDSANGIMIGNANOBONGIOVANNIALESSANDRO"
+    },
+    {
+     "data": "2026-11-30",
+     "ora": "21:15",
+     "chiave": "C11POZZALEUSVALDORMEASDMOLINESEGJYZELISOKOL"
+    },
+    {
+     "data": "2026-11-30",
+     "ora": "21:15",
+     "chiave": "1SUSSIMARIOSINTETICOPIZZERIAMARONIGSSCIANOASDLEBOTTEGHEMORELLIANDREA"
+    },
+    {
+     "data": "2026-11-30",
+     "ora": "21:30",
+     "chiave": "FUCEENTETICOPHCASOTTICALCIO4MORIEMPOLIDISISTOANGELO"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "3A": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-11-28",
+     "ora": "14:30",
+     "chiave": "CILASCALAYBPDUNITEDIGIGLIOROMANELLISALVATORE"
+    },
+    {
+     "data": "2026-11-28",
+     "ora": "15:00",
+     "chiave": "11STADIOMFRATINIGSVICODELSAASDMONTAIONEFCSEMERAROFRANCESCO"
+    },
+    {
+     "data": "2026-11-30",
+     "ora": "21:30",
+     "chiave": "11CAMEOSINTETICOSPORTINGCERBAIAASDATLETICOTEAMRINALDICLAUDIO"
+    },
+    {
+     "data": "2026-11-30",
+     "ora": "21:30",
+     "chiave": "ARENAMALMANTILEUNITEDASDVINCICALCIOLIPPISIMONE"
+    },
+    {
+     "data": "2026-11-30",
+     "ora": "21:30",
+     "chiave": "ERAARCISANCASCIANOASDUSSPICCHIESESAVASTACARMELO"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "3B": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-11-27",
+     "ora": "21:00",
+     "chiave": "CI1SANPIERINOASDARCICERRETOGUIDIFCMONTERAPPOLIMANNOZZILANZIO"
+    },
+    {
+     "data": "2026-11-27",
+     "ora": "21:15",
+     "chiave": "91COMUNALESINTETICOCORNIOLACALCIOASDGSORTIMINOCAPPELLIALESSIO"
+    },
+    {
+     "data": "2026-11-30",
+     "ora": "21:15",
+     "chiave": "RADLINGAASDSANPANCRAZIOLUCPOLBRUSCIANA1964ILIESERGIUDANIEL"
+    },
+    {
+     "data": "2026-11-30",
+     "ora": "21:30",
+     "chiave": "CONTCOGILAMPORECCHIOCALCIOPIAGGIONEVILLANOVASEMERAROFRANCESCO"
+    }
+   ],
+   "gol_tornano": null
+  }
+ },
+ "url": "https://www.uisp.it/empoli/aree/calcio/files/C.U.%20N%C2%B0%2025%20DEL%2027-11-2026.pdf"
+}

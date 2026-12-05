@@ -1,0 +1,134 @@
+{
+ "numero": 17,
+ "data": "2026-10-30",
+ "gironi": {
+  "1A": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-10-30",
+     "ora": "21:15",
+     "chiave": "CILCASTELNUOVODELSAASDCASTELNUOVODELSAMONTESPERTOLI50025CAPARRINIANDREA"
+    },
+    {
+     "data": "2026-10-31",
+     "ora": "14:30",
+     "chiave": "C11COMUNALEVITOLINIVITOLINICALCIOASDASDMARTIGNANAILTESERGIUDANIEL"
+    },
+    {
+     "data": "2026-10-31",
+     "ora": "15:00",
+     "chiave": "C11TORREACFERRUZZAASDGAVENACALCIO1972FRANCIONIFABIO"
+    },
+    {
+     "data": "2026-11-02",
+     "ora": "21:15",
+     "chiave": "C11LASCALAUSSCALESELASCALAUNIONEVALDELSACAMPIGLIMASSIMILIANO"
+    },
+    {
+     "data": "2026-11-02",
+     "ora": "21:30",
+     "chiave": "C11STABBIAACDLECERBAIEPOLFIBBIANAASDCAPPELLIALESSIO"
+    },
+    {
+     "data": "2026-11-02",
+     "ora": "21:30",
+     "chiave": "UGALLICAMPOINERBACASACULTURALESMBASDREALISOLAMASOTTIFABIO"
+    },
+    {
+     "data": "2026-11-02",
+     "ora": "21:30",
+     "chiave": "CI1MONTELUPOGRAZIANIASDLIMITESECOMPUTERGROSSMORELLIANDREA"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "2A": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-10-30",
+     "ora": "21:15",
+     "chiave": "GIMIGNANOLOCSANTAAPDSANGIMIGNANOPOLMASSARELLA1974SEMERAROFRANCESCO"
+    },
+    {
+     "data": "2026-10-31",
+     "ora": "14:30",
+     "chiave": "CLILASERRAASDMOLINESECASOTTICALCIORINALDICLAUDIO"
+    },
+    {
+     "data": "2026-10-31",
+     "ora": "15:00",
+     "chiave": "C11PETROIOASDSOVIGLIANAGSBOCCACCIOCALCIOASDLASSIMASSIMO"
+    },
+    {
+     "data": "2028-11-02",
+     "ora": "21:15",
+     "chiave": "CL1POZZALE4MORIEMPOLIVIRTUSTAVARNELLEASDBONGIOVANNIALESSANDRO"
+    },
+    {
+     "data": "2028-11-02",
+     "ora": "21:15",
+     "chiave": "GIMIGNANOLOCSANTAUSAPTOSCANALAMIEREASDLASERRACANNIZZAROFEDERICO"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "3A": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-10-30",
+     "ora": "21:15",
+     "chiave": "CIIGOMUNALECAMBIANOTGIGLIOASDVINCICALCIOFABBRIZZIMASSIMO"
+    },
+    {
+     "data": "2026-10-30",
+     "ora": "21:15",
+     "chiave": "C11GAMBASSIIGAMBASSIVECCHIOMONTAIONEFCCACIALLISERGIO"
+    },
+    {
+     "data": "2026-11-02",
+     "ora": "21:30",
+     "chiave": "CENLOMALMANTILEUNITEDASDATLETICOTEAMDISISTOANGELO"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "3B": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-10-30",
+     "ora": "21:15",
+     "chiave": "AMTSRARPANCRAZIOASDSANPANCRAZIOLUCCORNIOLACALCIOGIYZELISOKOL"
+    },
+    {
+     "data": "2026-10-31",
+     "ora": "14:30",
+     "chiave": "STSANOLIOINASDSANQUIRICOLAMPORECCHIOCALCIOMANNOZZILANZIO"
+    },
+    {
+     "data": "2026-10-31",
+     "ora": "14:30",
+     "chiave": "CILAZZERETTOASDARCICERRETOGUIDIASDGSORTIMINONATALEMAURO"
+    },
+    {
+     "data": "2026-11-02",
+     "ora": "21:30",
+     "chiave": "CLIVILLANOVAPIAGGIONEVILLANOVAPOLBRUSCIANA1964ROMANELLISALVATORE"
+    }
+   ],
+   "gol_tornano": null
+  }
+ },
+ "url": "https://www.uisp.it/empoli/aree/calcio/files/C.U.%20N%C2%B0%2017%20DEL%2030-10-2026.pdf"
+}

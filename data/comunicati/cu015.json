@@ -1,0 +1,112 @@
+{
+ "numero": 15,
+ "data": "2026-10-23",
+ "gironi": {
+  "1A": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "gol_tornano": null
+  },
+  "2A": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-10-23",
+     "ora": "21:00",
+     "chiave": "C11LASERRAASDMOLINESEPIZZERIAMARONIGSSCIANOBULLERIALESSIO"
+    },
+    {
+     "data": "2026-10-24",
+     "ora": "14:30",
+     "chiave": "C11MASSARELLAPOLMASSARELLA1974CASOTTICALCIOFRANCIONIFABIO"
+    },
+    {
+     "data": "2026-10-24",
+     "ora": "14:30",
+     "chiave": "C11LEBOTTEGHEASDLEBOTTEGHEAPDSANGIMIGNANORINALDICLAUDIO"
+    },
+    {
+     "data": "2026-10-24",
+     "ora": "15:00",
+     "chiave": "C11STAGGIAUSAPTOSCANALAMIEREUSVALDORMELASSIMASSIMO"
+    },
+    {
+     "data": "2026-10-24",
+     "ora": "15:00",
+     "chiave": "11COMUNALELEONARDOVIRTUSTAVARNELLEASDASDLASERRAILIESERGIUDANIEL"
+    },
+    {
+     "data": "2026-10-25",
+     "ora": "10:15",
+     "chiave": "C11POZZALE4MORIEMPOLIASDSOVIGLIANACAMPIGLIMASSIMILIANO"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "3A": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-10-24",
+     "ora": "14:30",
+     "chiave": "CIILASCALAYBPDUNITEDASDUSSPICCHIESEFABBRIZZIMASSIMO"
+    },
+    {
+     "data": "2026-10-26",
+     "ora": "21:00",
+     "chiave": "C11SANPIERINOASDATLETICOTEAMIGAMBASSIVECCHIOBONGIOVANNIALESSANDRO"
+    },
+    {
+     "data": "2026-10-26",
+     "ora": "21:30",
+     "chiave": "11CAMPOSPORTIVOSPORTINGCERBAIAIGIGLIOMORELLIANDREA"
+    },
+    {
+     "data": "2026-10-26",
+     "ora": "21:30",
+     "chiave": "1SANCASCIANOVALDIARCISANCASCIANOASDVINCICALCIOROMANELLISALVATORE"
+    },
+    {
+     "data": "2026-10-26",
+     "ora": "21:30",
+     "chiave": "MALMANEILEMALMANTILEUNITEDGSVICODELSAASDSAVASTACARMELO"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "3B": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-10-23",
+     "ora": "21:00",
+     "chiave": "CISUSSIDIARIOCERTALDOPOLISPORTIVACERTALDOPIAGGIONEVILLANOVANATALEMAURO"
+    },
+    {
+     "data": "2026-10-25",
+     "ora": "10:30",
+     "chiave": "C11PETROIOPOLBRUSCIANA1964CORNIOLACALCIOMANNOZZILANZIO"
+    },
+    {
+     "data": "2026-10-26",
+     "ora": "21:15",
+     "chiave": "TORTOFCMONTERAPPOLIASDGSORTIMINOGJYZELISOKOL"
+    },
+    {
+     "data": "2026-10-26",
+     "ora": "21:30",
+     "chiave": "AREGIOAIALAMPORECCHIOCALCIOASDSANPANCRAZIOLUCFIASCHISIMONE"
+    }
+   ],
+   "gol_tornano": null
+  }
+ },
+ "url": "https://www.uisp.it/empoli/aree/calcio/files/C.U.%20N%C2%B0%2015%20DEL%2023-10-2026.pdf"
+}
