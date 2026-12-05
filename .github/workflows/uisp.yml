@@ -1,0 +1,44 @@
+name: Comunicati UISP
+
+on:
+  schedule:
+    # i comunicati escono di solito mercoledì e venerdì: si controlla ogni sera e ogni mattina
+    - cron: '23 19 * * *'
+    - cron: '41 7 * * *'
+  workflow_dispatch:
+    inputs:
+      rileggi:
+        description: 'Rileggi tutti i comunicati da capo'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: uisp
+  cancel-in-progress: false
+
+jobs:
+  leggi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Programmi per l'OCR
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q tesseract-ocr tesseract-ocr-ita poppler-utils
+          pip install -q pillow
+
+      - name: Leggi i comunicati nuovi
+        working-directory: scripts
+        run: python3 aggiorna.py ${{ inputs.rileggi && '--rileggi' || '' }}
+
+      - name: Salva i dati
+        run: |
+          git config user.name "uisp-bot"
+          git config user.email "uisp-bot@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then echo "nessuna novità"; else git commit -m "Dati UISP aggiornati $(date -u +%F)" && git push; fi
