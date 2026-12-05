@@ -19,7 +19,7 @@ from collections import defaultdict
 DPI = 300
 RE_DATA = re.compile(r'^(\d{2})/(\d{2})/(\d{4})$')
 RE_ORA = re.compile(r'^(\d{1,2})[:.](\d{2})$')
-RE_RIS = re.compile(r'^(\d{1,2})-(\d{1,2})$')
+RE_RIS = re.compile(r'^(\d{1,2})\s*[-.,:;=–—_~]\s*(\d{1,2})$')
 RE_GIORNATA = re.compile(r'^(\d{1,2})[°ºo*]?$')
 
 
@@ -37,6 +37,9 @@ def parole(img):
     righe = defaultdict(list)
     for r in csv.DictReader(io.StringIO(out), delimiter='\t', quoting=csv.QUOTE_NONE):
         t = (r.get('text') or '').strip()
+        # date e orari: lettere scambiate per cifre (O→0, l/I→1, S→5, B→8)
+        if re.fullmatch(r'[0-9OoIlSB]{1,2}[/:.][0-9OoIlSB]{2}(/[0-9OoIlSB]{4})?', t):
+            t = t.translate(str.maketrans('OoIlSB', '001158'))
         if r.get('level') == '5' and t:
             righe[(int(r['block_num']), int(r['par_num']), int(r['line_num']))].append({
                 't': t, 'x': int(r['left']), 'y': int(r['top']), 'w': int(r['width']), 'h': int(r['height'])})
@@ -201,20 +204,32 @@ def leggi_pagina(img, cartella, gironi, stato):
             stato['modo'] = None
             continue
         if len(ws) <= 3 and 'GIORNATA' in up:
-            n = RE_GIORNATA.match(ws[0]['t'])
+            n = RE_GIORNATA.match(ws[0]['t'].translate(str.maketrans('OoBlIS', '008115')))
             stato['giornata'] = int(n.group(1)) if n else None
             continue
         modo = stato.get('modo')
+        if modo == 'classifica' and len(ws) >= 3 and data_iso(ws[0]['t']) and RE_ORA.match(ws[1]['t']):
+            # dopo la classifica vengono le prossime partite, anche se il titolo non è stato letto
+            modo = stato['modo'] = 'prossimi'
+            stato['con_arbitro'] = False
         if modo in ('risultati', 'prossimi') and len(ws) >= 3 and data_iso(ws[0]['t']) and RE_ORA.match(ws[1]['t']):
             data = data_iso(ws[0]['t'])
             o = RE_ORA.match(ws[1]['t'])
             ora = f'{int(o.group(1)):02d}:{o.group(2)}'
             resto = ws[2:]
             if modo == 'risultati':
-                ris = RE_RIS.match(resto[-1]['t'].replace('—', '-').replace('–', '-')) if resto else None
+                # il punteggio è l'ultima parola; a volte l'OCR lo spezza in "1", "-", "1"
+                fine = 1
+                ris = RE_RIS.match(resto[-1]['t']) if resto else None
+                if not ris and len(resto) >= 3:
+                    ris = RE_RIS.match(''.join(w['t'] for w in resto[-3:]))
+                    fine = 3 if ris else 1
+                if not ris and len(resto) >= 2:
+                    ris = RE_RIS.match(''.join(w['t'] for w in resto[-2:]))
+                    fine = 2 if ris else 1
                 if not ris:
                     continue
-                parti = dividi(resto[:-1], stato['centri_r'], 0)
+                parti = dividi(resto[:-fine], stato['centri_r'], 0)
                 if not parti:
                     continue
                 casa, ospite = pulisci_nome(testo(parti[0])), pulisci_nome(testo(parti[1]))
