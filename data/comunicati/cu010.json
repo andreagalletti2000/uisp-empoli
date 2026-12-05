@@ -24,6 +24,15 @@
     },
     {
      "giornata": 3,
+     "data": "2026-10-02",
+     "ora": "21:30",
+     "casa": "ASD LIMITESE",
+     "ospite": "CASA CULTURALE SMB",
+     "gc": 1,
+     "go": 1
+    },
+    {
+     "giornata": 3,
      "data": "2026-10-03",
      "ora": "15:00",
      "casa": "ASD CASTELNUOVO D ELSA",
@@ -733,7 +742,17 @@
    "gol_tornano": null
   },
   "C": {
-   "risultati": [],
+   "risultati": [
+    {
+     "giornata": 3,
+     "data": "2026-10-05",
+     "ora": "21:30",
+     "casa": "POLISPORTIVA CERTALDO",
+     "ospite": "ASD SAN QUIRICO",
+     "gc": 1,
+     "go": 1
+    }
+   ],
    "classifica": [
     {
      "pos": 1,

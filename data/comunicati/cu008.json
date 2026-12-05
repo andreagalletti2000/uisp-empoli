@@ -17,6 +17,15 @@
      "giornata": 2,
      "data": "2026-09-26",
      "ora": "15:00",
+     "casa": "VITOLINI CALCIO ASD",
+     "ospite": "COMPUTER GROSS",
+     "gc": 1,
+     "go": 1
+    },
+    {
+     "giornata": 2,
+     "data": "2026-09-26",
+     "ora": "15:00",
      "casa": "AC FERRUZZA",
      "ospite": "MONTESPERTOLI 50025",
      "gc": 3,
@@ -46,6 +55,15 @@
      "ora": "21:15",
      "casa": "US SCALESE-LA SCALA",
      "ospite": "ASD LE CERBAIE",
+     "gc": 1,
+     "go": 1
+    },
+    {
+     "giornata": 2,
+     "data": "2026-09-28",
+     "ora": "21:15",
+     "casa": "ASD CASTELNUOVO D ELSA",
+     "ospite": "CASA CULTURALE SMB",
      "gc": 1,
      "go": 1
     }
@@ -681,7 +699,17 @@
    "gol_tornano": true
   },
   "C": {
-   "risultati": [],
+   "risultati": [
+    {
+     "giornata": 2,
+     "data": "2026-09-26",
+     "ora": "15:30",
+     "casa": "ASD SAN QUIRICO",
+     "ospite": "ASD SAN PANCRAZIO LUC",
+     "gc": 1,
+     "go": 1
+    }
+   ],
    "classifica": [
     {
      "pos": 1,
@@ -731,9 +759,9 @@
      "giornata": 3,
      "data": "2026-10-05",
      "ora": "21:30",
-     "campo": "Sussidiario Certaldo Polisportiva Certaldo",
-     "casa": "ASD",
-     "ospite": "SAN QUIRICO"
+     "campo": "Sussidiario Certaldo",
+     "casa": "POLISPORTIVA CERTALDO",
+     "ospite": "ASD SAN QUIRICO"
     }
    ],
    "gol_tornano": true
@@ -900,7 +928,17 @@
    "gol_tornano": true
   },
   "G": {
-   "risultati": [],
+   "risultati": [
+    {
+     "giornata": 2,
+     "data": "2026-09-28",
+     "ora": "21:30",
+     "casa": "ARCI SAN CASCIANO",
+     "ospite": "ASD ARCI CERRETO GUIDI",
+     "gc": 1,
+     "go": 1
+    }
+   ],
    "classifica": [
     {
      "pos": 1,
@@ -950,9 +988,9 @@
      "giornata": 3,
      "data": "2026-10-03",
      "ora": "15:00",
-     "campo": "Lazzeretto Asd Arci Cerreto Guidi",
-     "casa": "YBPD",
-     "ospite": "UNITED"
+     "campo": "Lazzeretto",
+     "casa": "ASD ARCI CERRETO GUIDI",
+     "ospite": "YBPD UNITED"
     }
    ],
    "gol_tornano": true

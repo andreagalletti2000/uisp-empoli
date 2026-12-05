@@ -24,6 +24,24 @@
     },
     {
      "giornata": 9,
+     "data": "2026-11-14",
+     "ora": "14:30",
+     "casa": "VITOLINI CALCIO ASD",
+     "ospite": "UNIONE VALDELSA",
+     "gc": 1,
+     "go": 1
+    },
+    {
+     "giornata": 9,
+     "data": "2026-11-14",
+     "ora": "15:00",
+     "casa": "AC FERRUZZA",
+     "ospite": "ASD REAL ISOLA",
+     "gc": 1,
+     "go": 1
+    },
+    {
+     "giornata": 9,
      "data": "2026-11-16",
      "ora": "21:15",
      "casa": "CASA CULTURALE SMB",
@@ -616,6 +634,15 @@
      "giornata": 6,
      "data": "2026-11-14",
      "ora": "15:00",
+     "casa": "GS VICO D ELSA ASD",
+     "ospite": "SPORTING CERBAIA",
+     "gc": 3,
+     "go": 1
+    },
+    {
+     "giornata": 6,
+     "data": "2026-11-14",
+     "ora": "15:00",
      "casa": "YBPD UNITED",
      "ospite": "MONTAIONE FC",
      "gc": 0,
@@ -732,7 +759,7 @@
     },
     {
      "pos": 8,
-     "squadra": "SPORTINGCERBAIA",
+     "squadra": "SPORTING CERBAIA",
      "punti": 5,
      "giocate": 6,
      "vinte": 1,

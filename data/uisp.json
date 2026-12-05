@@ -1,7 +1,7 @@
 {
  "stagione": "2026/27",
  "campionato": "Campionato Nazionale Calcio a 11 UISP Empoli Valdelsa",
- "aggiornato": "2026-12-05T08:26:32+00:00",
+ "aggiornato": "2026-12-05T09:02:19+00:00",
  "comunicato": {
   "numero": 27,
   "data": "2026-12-04",
@@ -303,6 +303,17 @@
      "giornata": 2,
      "data": "2026-09-26",
      "ora": "15:00",
+     "casa": "Vitolini Calcio",
+     "ospite": "Computer Gross",
+     "gc": 1,
+     "go": 1,
+     "casa_id": "vitolinicalcio",
+     "ospite_id": "computergross"
+    },
+    {
+     "giornata": 2,
+     "data": "2026-09-26",
+     "ora": "15:00",
      "casa": "Ferruzza",
      "ospite": "Montespertoli 50025",
      "gc": 3,
@@ -344,6 +355,17 @@
      "ospite_id": "lecerbaie"
     },
     {
+     "giornata": 2,
+     "data": "2026-09-28",
+     "ora": "21:15",
+     "casa": "Castelnuovo D'Elsa",
+     "ospite": "Casa Culturale SMB",
+     "gc": 1,
+     "go": 1,
+     "casa_id": "castelnuovodelsa",
+     "ospite_id": "casaculturalesmb"
+    },
+    {
      "giornata": 3,
      "data": "2026-10-02",
      "ora": "21:30",
@@ -364,6 +386,17 @@
      "go": 5,
      "casa_id": "lecerbaie",
      "ospite_id": "ferruzza"
+    },
+    {
+     "giornata": 3,
+     "data": "2026-10-02",
+     "ora": "21:30",
+     "casa": "Limitese",
+     "ospite": "Casa Culturale SMB",
+     "gc": 1,
+     "go": 1,
+     "casa_id": "limitese",
+     "ospite_id": "casaculturalesmb"
     },
     {
      "giornata": 3,
@@ -815,6 +848,28 @@
      "go": 0,
      "casa_id": "fibbiana",
      "ospite_id": "castelnuovodelsa"
+    },
+    {
+     "giornata": 9,
+     "data": "2026-11-14",
+     "ora": "14:30",
+     "casa": "Vitolini Calcio",
+     "ospite": "Unione Valdelsa",
+     "gc": 1,
+     "go": 1,
+     "casa_id": "vitolinicalcio",
+     "ospite_id": "unionevaldelsa"
+    },
+    {
+     "giornata": 9,
+     "data": "2026-11-14",
+     "ora": "15:00",
+     "casa": "Ferruzza",
+     "ospite": "Real Isola",
+     "gc": 1,
+     "go": 1,
+     "casa_id": "ferruzza",
+     "ospite_id": "realisola"
     },
     {
      "giornata": 9,
@@ -1291,6 +1346,17 @@
      "ospite_id": "laserra"
     },
     {
+     "giornata": 1,
+     "data": "2026-09-21",
+     "ora": "21:30",
+     "casa": "Pizzeria Maroni GS Sciano",
+     "ospite": "San Gimignano",
+     "gc": 1,
+     "go": 1,
+     "casa_id": "pizzeriamaronigssciano",
+     "ospite_id": "sangimignano"
+    },
+    {
      "giornata": 2,
      "data": "2026-09-25",
      "ora": "21:00",
@@ -1421,6 +1487,28 @@
      "go": 2,
      "casa_id": "sangimignano",
      "ospite_id": "sovigliana"
+    },
+    {
+     "giornata": 4,
+     "data": "2026-10-10",
+     "ora": "14:30",
+     "casa": "Le Botteghe",
+     "ospite": "Massarella 1974",
+     "gc": 1,
+     "go": 1,
+     "casa_id": "lebotteghe",
+     "ospite_id": "massarella1974"
+    },
+    {
+     "giornata": 4,
+     "data": "2026-10-10",
+     "ora": "14:30",
+     "casa": "Sovigliana",
+     "ospite": "Valdorme",
+     "gc": 2,
+     "go": 1,
+     "casa_id": "sovigliana",
+     "ospite_id": "valdorme"
     },
     {
      "giornata": 4,
@@ -1665,7 +1753,7 @@
      "ospite_id": "laserra"
     },
     {
-     "giornata": null,
+     "giornata": 1,
      "data": "2026-11-07",
      "ora": "14:30",
      "casa": "Massarella 1974",
@@ -1676,7 +1764,7 @@
      "ospite_id": "valdorme"
     },
     {
-     "giornata": null,
+     "giornata": 1,
      "data": "2026-11-07",
      "ora": "14:30",
      "casa": "Virtus Tavarnelle",
@@ -1687,7 +1775,7 @@
      "ospite_id": "boccacciocalcio"
     },
     {
-     "giornata": null,
+     "giornata": 1,
      "data": "2026-11-07",
      "ora": "14:30",
      "casa": "La Serra",
@@ -1698,7 +1786,7 @@
      "ospite_id": "lebotteghe"
     },
     {
-     "giornata": null,
+     "giornata": 1,
      "data": "2026-11-07",
      "ora": "15:00",
      "casa": "Sovigliana",
@@ -1709,7 +1797,7 @@
      "ospite_id": "pizzeriamaronigssciano"
     },
     {
-     "giornata": null,
+     "giornata": 1,
      "data": "2026-11-08",
      "ora": "10:15",
      "casa": "4 Mori Empoli",
@@ -1720,7 +1808,7 @@
      "ospite_id": "usaptoscanalamiere"
     },
     {
-     "giornata": null,
+     "giornata": 1,
      "data": "2026-11-09",
      "ora": "21:30",
      "casa": "Casotti Calcio",
@@ -2187,6 +2275,17 @@
      "ospite_id": "igambassivecchio"
     },
     {
+     "giornata": 1,
+     "data": "2026-10-12",
+     "ora": "21:30",
+     "casa": "Arci San Casciano",
+     "ospite": "Sporting Cerbaia",
+     "gc": 1,
+     "go": 1,
+     "casa_id": "arcisancasciano",
+     "ospite_id": "sportingcerbaia"
+    },
+    {
      "giornata": 2,
      "data": "2026-10-16",
      "ora": "21:15",
@@ -2229,6 +2328,17 @@
      "go": 2,
      "casa_id": "igambassivecchio",
      "ospite_id": "vicodelsa"
+    },
+    {
+     "giornata": 2,
+     "data": "2026-10-19",
+     "ora": "21:30",
+     "casa": "Sporting Cerbaia",
+     "ospite": "YBPD United",
+     "gc": 1,
+     "go": 1,
+     "casa_id": "sportingcerbaia",
+     "ospite_id": "ybpdunited"
     },
     {
      "giornata": 3,
@@ -2416,6 +2526,17 @@
      "go": 1,
      "casa_id": "spicchiese",
      "ospite_id": "atleticoteam"
+    },
+    {
+     "giornata": 6,
+     "data": "2026-11-14",
+     "ora": "15:00",
+     "casa": "Vico D'Elsa",
+     "ospite": "Sporting Cerbaia",
+     "gc": 3,
+     "go": 1,
+     "casa_id": "vicodelsa",
+     "ospite_id": "sportingcerbaia"
     },
     {
      "giornata": 6,
@@ -2762,6 +2883,17 @@
      "go": 2,
      "casa_id": "brusciana1964",
      "ospite_id": "polisportivacertaldo"
+    },
+    {
+     "giornata": 1,
+     "data": "2026-10-17",
+     "ora": "15:00",
+     "casa": "San Quirico",
+     "ospite": "Monterappoli",
+     "gc": 2,
+     "go": 1,
+     "casa_id": "sanquirico",
+     "ospite_id": "monterappoli"
     },
     {
      "giornata": 2,

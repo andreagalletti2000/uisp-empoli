@@ -372,6 +372,15 @@
      "ospite": "ASD LA SERRA",
      "gc": 0,
      "go": 0
+    },
+    {
+     "giornata": 1,
+     "data": "2026-09-21",
+     "ora": "21:30",
+     "casa": "PIZZERIA MARONI GS SCIANO",
+     "ospite": "APD SAN GIMIGNANO",
+     "gc": 1,
+     "go": 1
     }
    ],
    "classifica": [

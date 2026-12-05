@@ -648,6 +648,15 @@
      "ospite": "GS VICO D ELSA ASD",
      "gc": 1,
      "go": 2
+    },
+    {
+     "giornata": 2,
+     "data": "2026-10-19",
+     "ora": "21:30",
+     "casa": "SPORTING CERBAIA",
+     "ospite": "YBPD UNITED",
+     "gc": 1,
+     "go": 1
     }
    ],
    "classifica": [
@@ -887,6 +896,15 @@
      "ospite": "POLISPORTIVA CERTALDO",
      "gc": 1,
      "go": 2
+    },
+    {
+     "giornata": 1,
+     "data": "2026-10-17",
+     "ora": "15:00",
+     "casa": "ASD SAN QUIRICO",
+     "ospite": "F.C. MONTERAPPOLI",
+     "gc": 2,
+     "go": 1
     }
    ],
    "classifica": [

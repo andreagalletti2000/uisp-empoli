@@ -329,7 +329,7 @@
   "2A": {
    "risultati": [
     {
-     "giornata": null,
+     "giornata": 1,
      "data": "2026-11-07",
      "ora": "14:30",
      "casa": "POL. MASSARELLA 1974",
@@ -338,7 +338,7 @@
      "go": 0
     },
     {
-     "giornata": null,
+     "giornata": 1,
      "data": "2026-11-07",
      "ora": "14:30",
      "casa": "VIRTUS TAVARNELLE ASD",
@@ -347,7 +347,7 @@
      "go": 3
     },
     {
-     "giornata": null,
+     "giornata": 1,
      "data": "2026-11-07",
      "ora": "14:30",
      "casa": "ASD LA SERRA",
@@ -356,7 +356,7 @@
      "go": 1
     },
     {
-     "giornata": null,
+     "giornata": 1,
      "data": "2026-11-07",
      "ora": "15:00",
      "casa": "ASD SOVIGLIANA",
@@ -365,7 +365,7 @@
      "go": 1
     },
     {
-     "giornata": null,
+     "giornata": 1,
      "data": "2026-11-08",
      "ora": "10:15",
      "casa": "4 MORI EMPOLI",
@@ -374,7 +374,7 @@
      "go": 1
     },
     {
-     "giornata": null,
+     "giornata": 1,
      "data": "2026-11-09",
      "ora": "21:30",
      "casa": "CASOTTI CALCIO",
