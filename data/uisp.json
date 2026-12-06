@@ -1,7 +1,7 @@
 {
  "stagione": "2026/27",
  "campionato": "Campionato Nazionale Calcio a 11 UISP Empoli Valdelsa",
- "aggiornato": "2026-12-05T20:13:30+00:00",
+ "aggiornato": "2026-12-06T08:31:15+00:00",
  "comunicato": {
   "numero": 27,
   "data": "2026-12-04",
@@ -1062,26 +1062,6 @@
    "prossimi": [
     {
      "giornata": 12,
-     "data": "2026-12-05",
-     "ora": "14:30",
-     "campo": "Comunale Turbone",
-     "casa": "Fibbiana",
-     "ospite": "Ferruzza",
-     "casa_id": "fibbiana",
-     "ospite_id": "ferruzza"
-    },
-    {
-     "giornata": 12,
-     "data": "2026-12-05",
-     "ora": "15:30",
-     "campo": "La Scala",
-     "casa": "Scalese-La Scala",
-     "ospite": "Vitolini Calcio",
-     "casa_id": "scaleselascala",
-     "ospite_id": "vitolinicalcio"
-    },
-    {
-     "giornata": 12,
      "data": "2026-12-07",
      "ora": "21:15",
      "campo": "Sintetico San Donato",
@@ -2020,46 +2000,6 @@
    "prossimi": [
     {
      "giornata": 12,
-     "data": "2026-12-05",
-     "ora": "14:15",
-     "campo": "Massarella",
-     "casa": "Massarella 1974",
-     "ospite": "Pizzeria Maroni GS Sciano",
-     "casa_id": "massarella1974",
-     "ospite_id": "pizzeriamaronigssciano"
-    },
-    {
-     "giornata": 12,
-     "data": "2026-12-05",
-     "ora": "14:30",
-     "campo": "Comunale Leonardo",
-     "casa": "Virtus Tavarnelle",
-     "ospite": "Molinese",
-     "casa_id": "virtustavarnelle",
-     "ospite_id": "molinese"
-    },
-    {
-     "giornata": 12,
-     "data": "2026-12-05",
-     "ora": "14:30",
-     "campo": "La Serra",
-     "casa": "La Serra",
-     "ospite": "Valdorme",
-     "casa_id": "laserra",
-     "ospite_id": "valdorme"
-    },
-    {
-     "giornata": 12,
-     "data": "2026-12-05",
-     "ora": "14:30",
-     "campo": "Staggia",
-     "casa": "Usap Toscana Lamiere",
-     "ospite": "Sovigliana",
-     "casa_id": "usaptoscanalamiere",
-     "ospite_id": "sovigliana"
-    },
-    {
-     "giornata": 12,
      "data": "2026-12-07",
      "ora": "21:15",
      "campo": "Pozzale",
@@ -2672,16 +2612,6 @@
     }
    ],
    "prossimi": [
-    {
-     "giornata": 9,
-     "data": "2026-12-05",
-     "ora": "14:30",
-     "campo": "Sussidiario Petroio",
-     "casa": "Spicchiese",
-     "ospite": "I Giglio",
-     "casa_id": "spicchiese",
-     "ospite_id": "igiglio"
-    },
     {
      "giornata": 9,
      "data": "2026-12-07",
