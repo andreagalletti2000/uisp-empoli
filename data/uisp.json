@@ -1,7 +1,7 @@
 {
  "stagione": "2026/27",
  "campionato": "Campionato Nazionale Calcio a 11 UISP Empoli Valdelsa",
- "aggiornato": "2026-12-07T09:08:34+00:00",
+ "aggiornato": "2026-12-08T06:29:24+00:00",
  "comunicato": {
   "numero": 27,
   "data": "2026-12-04",
@@ -1059,28 +1059,7 @@
      "ospite_id": "unionevaldelsa"
     }
    ],
-   "prossimi": [
-    {
-     "giornata": 12,
-     "data": "2026-12-07",
-     "ora": "21:15",
-     "campo": "Sintetico San Donato",
-     "casa": "Real Isola",
-     "ospite": "Montespertoli 50025",
-     "casa_id": "realisola",
-     "ospite_id": "montespertoli50025"
-    },
-    {
-     "giornata": 12,
-     "data": "2026-12-07",
-     "ora": "21:30",
-     "campo": "Stabbia",
-     "casa": "Le Cerbaie",
-     "ospite": "Unione Valdelsa",
-     "casa_id": "lecerbaie",
-     "ospite_id": "unionevaldelsa"
-    }
-   ]
+   "prossimi": []
   },
   "2A": {
    "nome": "Girone 2A",
@@ -1997,18 +1976,7 @@
      "ospite_id": "4moriempoli"
     }
    ],
-   "prossimi": [
-    {
-     "giornata": 12,
-     "data": "2026-12-07",
-     "ora": "21:15",
-     "campo": "Pozzale",
-     "casa": "4 Mori Empoli",
-     "ospite": "San Gimignano",
-     "casa_id": "4moriempoli",
-     "ospite_id": "sangimignano"
-    }
-   ]
+   "prossimi": []
   },
   "3A": {
    "nome": "Girone 3A",
@@ -2611,18 +2579,7 @@
      "ospite_id": "spicchiese"
     }
    ],
-   "prossimi": [
-    {
-     "giornata": 9,
-     "data": "2026-12-07",
-     "ora": "21:30",
-     "campo": "Campo Sintetico",
-     "casa": "Sporting Cerbaia",
-     "ospite": "I Gambassi Vecchio",
-     "casa_id": "sportingcerbaia",
-     "ospite_id": "igambassivecchio"
-    }
-   ]
+   "prossimi": []
   },
   "3B": {
    "nome": "Girone 3B",
