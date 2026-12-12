@@ -1,0 +1,149 @@
+{
+ "numero": 29,
+ "data": "2026-12-11",
+ "gironi": {
+  "1A": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-12-11",
+     "ora": "21:15",
+     "chiave": "C11SINTETICOSANDONATOASDREALISOLAACDLECERBAIESEMERAROFRANCESCO"
+    },
+    {
+     "data": "2026-12-11",
+     "ora": "21:30",
+     "chiave": "C11FONTANELLAUNIONEVALDELSAASDCASTELNUOVODELSACAPARRINIANDREA"
+    },
+    {
+     "data": "2026-12-14",
+     "ora": "21:00",
+     "chiave": "C11SINTETICOSMARIACOMPUTERGROSSUSSCALESELASCALABONGIOVANNIALESSANDRO"
+    },
+    {
+     "data": "2026-12-14",
+     "ora": "21:15",
+     "chiave": "ETIASDMARTIGNANAPOLFIBBIANAASDILIESERGIUDANIEL"
+    },
+    {
+     "data": "2026-12-14",
+     "ora": "21:15",
+     "chiave": "C11COMUNALEVITOLINIVITOLINICALCIOASDACFERRUZZACAMPIGLIMASSIMILIANO"
+    },
+    {
+     "data": "2026-12-14",
+     "ora": "21:15",
+     "chiave": "C11STABBIAASDGAVENACALCIO1972ASDLIMITESERINALDICLAUDIO"
+    },
+    {
+     "data": "2026-12-14",
+     "ora": "21:30",
+     "chiave": "E11TARNAETICOMONTESPERTOLI50025CASACULTURALESMBCANNIZZAROFEDERICO"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "2A": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-12-11",
+     "ora": "21:00",
+     "chiave": "C11SINTETICOGAMBASSIGSBOCCACCIOCALCIOASDLASERRADISISTOANGELO"
+    },
+    {
+     "data": "2026-12-12",
+     "ora": "14:30",
+     "chiave": "C11LEBOTTEGHEASDLEBOTTEGHEUSAPTOSCANALAMIERECOCCHINIFEDERICO"
+    },
+    {
+     "data": "2026-12-12",
+     "ora": "15:30",
+     "chiave": "C11LASERRAASDMOLINESE4MORIEMPOLINATALEMAURO"
+    },
+    {
+     "data": "2026-12-13",
+     "ora": "10:30",
+     "chiave": "1COMUNALELEONARDOVIRTUSTAVARNELLEASDPOLMASSARELLA1974GJYZELISOKOL"
+    },
+    {
+     "data": "2026-12-14",
+     "ora": "21:15",
+     "chiave": "C11POZZALEUSVALDORMEPIZZERIAMARONIGSSCIANOMANNOZZILANZIO"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "3A": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-12-11",
+     "ora": "21:00",
+     "chiave": "C11SANPIERINOASDATLETICOTEAMARCISANCASCIANOILIESERGIUDANIEL"
+    },
+    {
+     "data": "2026-12-12",
+     "ora": "15:00",
+     "chiave": "C11COMUNALEVICODELSAGSVICODELSAASDIGIGLIOMORELLIANDREA"
+    },
+    {
+     "data": "2026-12-13",
+     "ora": "10:30",
+     "chiave": "C1ICOMUNALEVINCIASDVINCICALCIOASDUSSPICCHIESEBONGIOVANNIALESSANDRO"
+    },
+    {
+     "data": "2026-12-14",
+     "ora": "21:15",
+     "chiave": "C11SINTETICOGAMBASSIIGAMBASSIVECCHIOMALMANTILEUNITEDLIPPISIMONE"
+    },
+    {
+     "data": "2026-12-14",
+     "ora": "21:30",
+     "chiave": "11CAMPOSINTETICOSPORTINGCERBAIAMONTAIONEFCBULLERIALESSIO"
+    }
+   ],
+   "gol_tornano": null
+  },
+  "3B": {
+   "risultati": [],
+   "classifica": [],
+   "prossimi": [],
+   "designazioni": [
+    {
+     "data": "2026-12-12",
+     "ora": "15:00",
+     "chiave": "LAFCMONTERAPPOLILAMPORECCHIOCALCIOFIASCHISIMONE"
+    },
+    {
+     "data": "2026-12-12",
+     "ora": "15:00",
+     "chiave": "C11POZZALEPOLBRUSCIANA1964ASDSANQUIRICOSAVASTACARMELO"
+    },
+    {
+     "data": "2026-12-14",
+     "ora": "21:00",
+     "chiave": "C11LAZZERETTOASDARCICERRETOGUIDICORNIOLACALCIODISISTOANGELO"
+    },
+    {
+     "data": "2026-12-14",
+     "ora": "21:15",
+     "chiave": "11SUSSIDIARIOSINTETICOPOLISPORTIVACERTALDOASDGSORTIMINOFRANCIONIFABIO"
+    },
+    {
+     "data": "2026-12-14",
+     "ora": "21:30",
+     "chiave": "C11VILLANOVAPIAGGIONEVILLANOVAASDSANPANCRAZIOLUCMASOTTIFABIO"
+    }
+   ],
+   "gol_tornano": null
+  }
+ },
+ "url": "https://www.uisp.it/empoli/aree/calcio/files/C.U.%20N%C2%B0%2029%20DEL%2011-12-2026.pdf"
+}
