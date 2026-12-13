@@ -1,7 +1,7 @@
 {
  "stagione": "2026/27",
  "campionato": "Campionato Nazionale Calcio a 11 UISP Empoli Valdelsa",
- "aggiornato": "2026-12-12T23:21:01+00:00",
+ "aggiornato": "2026-12-13T08:01:01+00:00",
  "comunicato": {
   "numero": 29,
   "data": "2026-12-11",
@@ -2173,26 +2173,6 @@
    "prossimi": [
     {
      "giornata": 13,
-     "data": "2026-12-12",
-     "ora": "14:30",
-     "campo": "Le Botteghe",
-     "casa": "Le Botteghe",
-     "ospite": "Usap Toscana Lamiere",
-     "casa_id": "lebotteghe",
-     "ospite_id": "usaptoscanalamiere"
-    },
-    {
-     "giornata": 13,
-     "data": "2026-12-12",
-     "ora": "15:30",
-     "campo": "La Serra",
-     "casa": "Molinese",
-     "ospite": "4 Mori Empoli",
-     "casa_id": "molinese",
-     "ospite_id": "4moriempoli"
-    },
-    {
-     "giornata": 13,
      "data": "2026-12-13",
      "ora": "10:30",
      "campo": "Comunale Leonardo",
@@ -2882,16 +2862,6 @@
    "prossimi": [
     {
      "giornata": 10,
-     "data": "2026-12-12",
-     "ora": "15:00",
-     "campo": "Comunale Vico D'Elsa",
-     "casa": "Vico D'Elsa",
-     "ospite": "I Giglio",
-     "casa_id": "vicodelsa",
-     "ospite_id": "igiglio"
-    },
-    {
-     "giornata": 10,
      "data": "2026-12-13",
      "ora": "10:30",
      "campo": "Comunale Vinci",
@@ -3455,26 +3425,6 @@
     }
    ],
    "prossimi": [
-    {
-     "giornata": 8,
-     "data": "2026-12-12",
-     "ora": "15:00",
-     "campo": "I",
-     "casa": "Monterappoli",
-     "ospite": "Lamporecchio Calcio",
-     "casa_id": "monterappoli",
-     "ospite_id": "lamporecchiocalcio"
-    },
-    {
-     "giornata": 8,
-     "data": "2026-12-12",
-     "ora": "15:00",
-     "campo": "Pozzale",
-     "casa": "Brusciana 1964",
-     "ospite": "San Quirico",
-     "casa_id": "brusciana1964",
-     "ospite_id": "sanquirico"
-    },
     {
      "giornata": 8,
      "data": "2026-12-14",
