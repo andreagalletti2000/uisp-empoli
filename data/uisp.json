@@ -1,7 +1,7 @@
 {
  "stagione": "2026/27",
  "campionato": "Campionato Nazionale Calcio a 11 UISP Empoli Valdelsa",
- "aggiornato": "2026-12-13T23:05:14+00:00",
+ "aggiornato": "2026-12-14T08:39:27+00:00",
  "comunicato": {
   "numero": 29,
   "data": "2026-12-11",
@@ -2173,16 +2173,6 @@
    "prossimi": [
     {
      "giornata": 13,
-     "data": "2026-12-13",
-     "ora": "10:30",
-     "campo": "Comunale Leonardo",
-     "casa": "Virtus Tavarnelle",
-     "ospite": "Massarella 1974",
-     "casa_id": "virtustavarnelle",
-     "ospite_id": "massarella1974"
-    },
-    {
-     "giornata": 13,
      "data": "2026-12-14",
      "ora": "21:15",
      "campo": "Pozzale C11 - Sintetico",
@@ -2860,16 +2850,6 @@
     }
    ],
    "prossimi": [
-    {
-     "giornata": 10,
-     "data": "2026-12-13",
-     "ora": "10:30",
-     "campo": "Comunale Vinci",
-     "casa": "Vinci Calcio",
-     "ospite": "Spicchiese",
-     "casa_id": "vincicalcio",
-     "ospite_id": "spicchiese"
-    },
     {
      "giornata": 10,
      "data": "2026-12-14",
