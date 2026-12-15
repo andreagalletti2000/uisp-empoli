@@ -1,7 +1,7 @@
 {
  "stagione": "2026/27",
  "campionato": "Campionato Nazionale Calcio a 11 UISP Empoli Valdelsa",
- "aggiornato": "2026-12-14T08:39:27+00:00",
+ "aggiornato": "2026-12-15T04:01:14+00:00",
  "comunicato": {
   "numero": 29,
   "data": "2026-12-11",
@@ -1136,58 +1136,7 @@
      "ospite_id": "unionevaldelsa"
     }
    ],
-   "prossimi": [
-    {
-     "giornata": 13,
-     "data": "2026-12-14",
-     "ora": "21:00",
-     "campo": "Sintetico S.Maria",
-     "casa": "Computer Gross",
-     "ospite": "Scalese-La Scala",
-     "casa_id": "computergross",
-     "ospite_id": "scaleselascala"
-    },
-    {
-     "giornata": 13,
-     "data": "2026-12-14",
-     "ora": "21:15",
-     "campo": "E",
-     "casa": "Martignana",
-     "ospite": "Fibbiana",
-     "casa_id": "martignana",
-     "ospite_id": "fibbiana"
-    },
-    {
-     "giornata": 13,
-     "data": "2026-12-14",
-     "ora": "21:15",
-     "campo": "Comunale Vitolini",
-     "casa": "Vitolini Calcio",
-     "ospite": "Ferruzza",
-     "casa_id": "vitolinicalcio",
-     "ospite_id": "ferruzza"
-    },
-    {
-     "giornata": 13,
-     "data": "2026-12-14",
-     "ora": "21:15",
-     "campo": "Stabbia",
-     "casa": "Gavena Calcio 1972",
-     "ospite": "Limitese",
-     "casa_id": "gavenacalcio1972",
-     "ospite_id": "limitese"
-    },
-    {
-     "giornata": 13,
-     "data": "2026-12-14",
-     "ora": "21:30",
-     "campo": "Rccano",
-     "casa": "Montespertoli 50025",
-     "ospite": "Casa Culturale SMB",
-     "casa_id": "montespertoli50025",
-     "ospite_id": "casaculturalesmb"
-    }
-   ]
+   "prossimi": []
   },
   "2A": {
    "nome": "Girone 2A",
@@ -2170,28 +2119,7 @@
      "ospite_id": "sangimignano"
     }
    ],
-   "prossimi": [
-    {
-     "giornata": 13,
-     "data": "2026-12-14",
-     "ora": "21:15",
-     "campo": "Pozzale C11 - Sintetico",
-     "casa": "Valdorme",
-     "ospite": "Pizzeria Maroni GS Sciano",
-     "casa_id": "valdorme",
-     "ospite_id": "pizzeriamaronigssciano"
-    },
-    {
-     "giornata": 13,
-     "data": "2026-12-14",
-     "ora": "21:30",
-     "campo": "Fucecchiello \"U.Galli\"",
-     "casa": "Casotti Calcio",
-     "ospite": "Sovigliana",
-     "casa_id": "casotticalcio",
-     "ospite_id": "sovigliana"
-    }
-   ]
+   "prossimi": []
   },
   "3A": {
    "nome": "Girone 3A",
@@ -2849,28 +2777,7 @@
      "ospite_id": "igambassivecchio"
     }
    ],
-   "prossimi": [
-    {
-     "giornata": 10,
-     "data": "2026-12-14",
-     "ora": "21:15",
-     "campo": "Sintetico Gambassi",
-     "casa": "I Gambassi Vecchio",
-     "ospite": "Malmantile United",
-     "casa_id": "igambassivecchio",
-     "ospite_id": "malmantileunited"
-    },
-    {
-     "giornata": 10,
-     "data": "2026-12-14",
-     "ora": "21:30",
-     "campo": "Sco Sintetico C11 - Comunale",
-     "casa": "Sporting Cerbaia",
-     "ospite": "Montaione",
-     "casa_id": "sportingcerbaia",
-     "ospite_id": "montaione"
-    }
-   ]
+   "prossimi": []
   },
   "3B": {
    "nome": "Girone 3B",
@@ -3404,38 +3311,7 @@
      "ospite_id": "piaggionevillanova"
     }
    ],
-   "prossimi": [
-    {
-     "giornata": 8,
-     "data": "2026-12-14",
-     "ora": "21:00",
-     "campo": "Lazzeretto",
-     "casa": "Arci Cerreto Guidi",
-     "ospite": "Corniola Calcio",
-     "casa_id": "arcicerretoguidi",
-     "ospite_id": "corniolacalcio"
-    },
-    {
-     "giornata": 8,
-     "data": "2026-12-14",
-     "ora": "21:15",
-     "campo": "A Co",
-     "casa": "Polisportiva Certaldo",
-     "ospite": "Ortimino",
-     "casa_id": "polisportivacertaldo",
-     "ospite_id": "ortimino"
-    },
-    {
-     "giornata": 8,
-     "data": "2026-12-14",
-     "ora": "21:30",
-     "campo": "Villanova",
-     "casa": "Piaggione Villanova",
-     "ospite": "San Pancrazio Luc",
-     "casa_id": "piaggionevillanova",
-     "ospite_id": "sanpancrazioluc"
-    }
-   ]
+   "prossimi": []
   }
  },
  "squadre": {
