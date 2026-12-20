@@ -1,7 +1,7 @@
 {
  "stagione": "2026/27",
  "campionato": "Campionato Nazionale Calcio a 11 UISP Empoli Valdelsa",
- "aggiornato": "2026-12-19T22:20:15+00:00",
+ "aggiornato": "2026-12-20T13:44:47+00:00",
  "comunicato": {
   "numero": 31,
   "data": "2026-12-18",
@@ -1194,16 +1194,6 @@
    "prossimi": [
     {
      "giornata": 14,
-     "data": "2026-12-19",
-     "ora": "14:45",
-     "campo": "La Scala",
-     "casa": "Scalese-La Scala",
-     "ospite": "Montespertoli 50025",
-     "casa_id": "scaleselascala",
-     "ospite_id": "montespertoli50025"
-    },
-    {
-     "giornata": 14,
      "data": "2026-12-20",
      "ora": "10:30",
      "campo": "Massarella",
@@ -2314,36 +2304,6 @@
    "prossimi": [
     {
      "giornata": 14,
-     "data": "2026-12-19",
-     "ora": "14:30",
-     "campo": "Staggia",
-     "casa": "Usap Toscana Lamiere",
-     "ospite": "Molinese",
-     "casa_id": "usaptoscanalamiere",
-     "ospite_id": "molinese"
-    },
-    {
-     "giornata": 14,
-     "data": "2026-12-19",
-     "ora": "14:30",
-     "campo": "La Serra",
-     "casa": "La Serra",
-     "ospite": "4 Mori Empoli",
-     "casa_id": "laserra",
-     "ospite_id": "4moriempoli"
-    },
-    {
-     "giornata": 14,
-     "data": "2026-12-19",
-     "ora": "14:30",
-     "campo": "Ma Nici",
-     "casa": "Virtus Tavarnelle",
-     "ospite": "Le Botteghe",
-     "casa_id": "virtustavarnelle",
-     "ospite_id": "lebotteghe"
-    },
-    {
-     "giornata": 14,
      "data": "2026-12-20",
      "ora": "10:30",
      "campo": "Sussidiario Petroio",
@@ -3077,16 +3037,6 @@
    "prossimi": [
     {
      "giornata": 11,
-     "data": "2026-12-19",
-     "ora": "15:00",
-     "campo": "Comunale Vico D'Elsa C11 - Sintetico",
-     "casa": "Vico D'Elsa",
-     "ospite": "Vinci Calcio",
-     "casa_id": "vicodelsa",
-     "ospite_id": "vincicalcio"
-    },
-    {
-     "giornata": 11,
      "data": "2026-12-21",
      "ora": "21:30",
      "campo": "Malmantile",
@@ -3705,16 +3655,6 @@
     }
    ],
    "prossimi": [
-    {
-     "giornata": 9,
-     "data": "2026-12-19",
-     "ora": "14:30",
-     "campo": "Monterappoli",
-     "casa": "Corniola Calcio",
-     "ospite": "Polisportiva Certaldo",
-     "casa_id": "corniolacalcio",
-     "ospite_id": "polisportivacertaldo"
-    },
     {
      "giornata": 9,
      "data": "2026-12-20",
