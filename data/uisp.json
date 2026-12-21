@@ -1,7 +1,7 @@
 {
  "stagione": "2026/27",
  "campionato": "Campionato Nazionale Calcio a 11 UISP Empoli Valdelsa",
- "aggiornato": "2026-12-20T22:34:49+00:00",
+ "aggiornato": "2026-12-21T17:10:24+00:00",
  "comunicato": {
   "numero": 31,
   "data": "2026-12-18",
@@ -1194,16 +1194,6 @@
    "prossimi": [
     {
      "giornata": 14,
-     "data": "2026-12-20",
-     "ora": "10:30",
-     "campo": "Massarella",
-     "casa": "Ferruzza",
-     "ospite": "Computer Gross",
-     "casa_id": "ferruzza",
-     "ospite_id": "computergross"
-    },
-    {
-     "giornata": 14,
      "data": "2026-12-21",
      "ora": "21:15",
      "campo": "Comunale Vitolini",
@@ -2302,16 +2292,6 @@
     }
    ],
    "prossimi": [
-    {
-     "giornata": 14,
-     "data": "2026-12-20",
-     "ora": "10:30",
-     "campo": "Sussidiario Petroio",
-     "casa": "Sovigliana",
-     "ospite": "Massarella 1974",
-     "casa_id": "sovigliana",
-     "ospite_id": "massarella1974"
-    },
     {
      "giornata": 14,
      "data": "2026-12-21",
@@ -3655,16 +3635,6 @@
     }
    ],
    "prossimi": [
-    {
-     "giornata": 9,
-     "data": "2026-12-20",
-     "ora": "10:00",
-     "campo": "Lucignano",
-     "casa": "San Pancrazio Luc",
-     "ospite": "Monterappoli",
-     "casa_id": "sanpancrazioluc",
-     "ospite_id": "monterappoli"
-    },
     {
      "giornata": 9,
      "data": "2026-12-21",
