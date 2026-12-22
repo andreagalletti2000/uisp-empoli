@@ -1,7 +1,7 @@
 {
  "stagione": "2026/27",
  "campionato": "Campionato Nazionale Calcio a 11 UISP Empoli Valdelsa",
- "aggiornato": "2026-12-21T17:10:24+00:00",
+ "aggiornato": "2026-12-22T01:38:30+00:00",
  "comunicato": {
   "numero": 31,
   "data": "2026-12-18",
@@ -1191,58 +1191,7 @@
      "ospite_id": "limitese"
     }
    ],
-   "prossimi": [
-    {
-     "giornata": 14,
-     "data": "2026-12-21",
-     "ora": "21:15",
-     "campo": "Comunale Vitolini",
-     "casa": "Vitolini Calcio",
-     "ospite": "Fibbiana",
-     "casa_id": "vitolinicalcio",
-     "ospite_id": "fibbiana"
-    },
-    {
-     "giornata": 14,
-     "data": "2026-12-21",
-     "ora": "21:15",
-     "campo": "11 - Co Ia",
-     "casa": "Martignana",
-     "ospite": "Gavena Calcio 1972",
-     "casa_id": "martignana",
-     "ospite_id": "gavenacalcio1972"
-    },
-    {
-     "giornata": 14,
-     "data": "2026-12-21",
-     "ora": "21:15",
-     "campo": "Castelnuovo D'Elsa",
-     "casa": "Castelnuovo D'Elsa",
-     "ospite": "Real Isola",
-     "casa_id": "castelnuovodelsa",
-     "ospite_id": "realisola"
-    },
-    {
-     "giornata": 14,
-     "data": "2026-12-21",
-     "ora": "21:15",
-     "campo": "Em - E Stadio",
-     "casa": "Casa Culturale SMB",
-     "ospite": "Le Cerbaie",
-     "casa_id": "casaculturalesmb",
-     "ospite_id": "lecerbaie"
-    },
-    {
-     "giornata": 14,
-     "data": "2026-12-21",
-     "ora": "21:30",
-     "campo": "Eee",
-     "casa": "Limitese",
-     "ospite": "Unione Valdelsa",
-     "casa_id": "limitese",
-     "ospite_id": "unionevaldelsa"
-    }
-   ]
+   "prossimi": []
   },
   "2A": {
    "nome": "Girone 2A",
@@ -2291,28 +2240,7 @@
      "ospite_id": "sovigliana"
     }
    ],
-   "prossimi": [
-    {
-     "giornata": 14,
-     "data": "2026-12-21",
-     "ora": "21:15",
-     "campo": "Pozzale",
-     "casa": "Valdorme",
-     "ospite": "Boccaccio Calcio",
-     "casa_id": "valdorme",
-     "ospite_id": "boccacciocalcio"
-    },
-    {
-     "giornata": 14,
-     "data": "2026-12-21",
-     "ora": "21:15",
-     "campo": "Chi Sinterico Lan Gimignano",
-     "casa": "San Gimignano",
-     "ospite": "Pizzeria Maroni GS Sciano",
-     "casa_id": "sangimignano",
-     "ospite_id": "pizzeriamaronigssciano"
-    }
-   ]
+   "prossimi": []
   },
   "3A": {
    "nome": "Girone 3A",
@@ -3014,38 +2942,7 @@
      "ospite_id": "montaione"
     }
    ],
-   "prossimi": [
-    {
-     "giornata": 11,
-     "data": "2026-12-21",
-     "ora": "21:30",
-     "campo": "Malmantile",
-     "casa": "Malmantile United",
-     "ospite": "Sporting Cerbaia",
-     "casa_id": "malmantileunited",
-     "ospite_id": "sportingcerbaia"
-    },
-    {
-     "giornata": 11,
-     "data": "2026-12-21",
-     "ora": "21:30",
-     "campo": "Montaione",
-     "casa": "Montaione",
-     "ospite": "Arci San Casciano",
-     "casa_id": "montaione",
-     "ospite_id": "arcisancasciano"
-    },
-    {
-     "giornata": 11,
-     "data": "2026-12-21",
-     "ora": "21:30",
-     "campo": "La Scala C11 - Comunale",
-     "casa": "YBPD United",
-     "ospite": "I Gambassi Vecchio",
-     "casa_id": "ybpdunited",
-     "ospite_id": "igambassivecchio"
-    }
-   ]
+   "prossimi": []
   },
   "3B": {
    "nome": "Girone 3B",
@@ -3634,38 +3531,7 @@
      "ospite_id": "sanpancrazioluc"
     }
    ],
-   "prossimi": [
-    {
-     "giornata": 9,
-     "data": "2026-12-21",
-     "ora": "21:30",
-     "campo": "Iamporecchio",
-     "casa": "Lamporecchio Calcio",
-     "ospite": "Arci Cerreto Guidi",
-     "casa_id": "lamporecchiocalcio",
-     "ospite_id": "arcicerretoguidi"
-    },
-    {
-     "giornata": 9,
-     "data": "2026-12-21",
-     "ora": "21:30",
-     "campo": "Car Do Ntetico",
-     "casa": "Ortimino",
-     "ospite": "Brusciana 1964",
-     "casa_id": "ortimino",
-     "ospite_id": "brusciana1964"
-    },
-    {
-     "giornata": 9,
-     "data": "2026-12-21",
-     "ora": "21:30",
-     "campo": "Villanova",
-     "casa": "Piaggione Villanova",
-     "ospite": "San Quirico",
-     "casa_id": "piaggionevillanova",
-     "ospite_id": "sanquirico"
-    }
-   ]
+   "prossimi": []
   }
  },
  "squadre": {
